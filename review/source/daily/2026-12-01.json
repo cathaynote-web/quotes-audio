@@ -1,0 +1,82 @@
+{
+  "date": "2026-12-01",
+  "conversation": [
+    {
+      "en": "Is it okay if I plug in my phone here? It's almost dead.",
+      "zh": "我可以在這裡插電充手機嗎？快沒電了。",
+      "note": "plug in＝插上電源；dead＝（手機）沒電"
+    },
+    {
+      "en": "Do you guys take Apple Pay, or is it cash only?",
+      "zh": "你們收 Apple Pay 嗎？還是只收現金？",
+      "note": "you guys＝你們（口語，男女皆可用）"
+    },
+    {
+      "en": "Could I pick your brain about something real quick?",
+      "zh": "可以快速請教你一件事嗎？",
+      "note": "pick someone's brain＝向懂行的人請教、討點子"
+    },
+    {
+      "en": "I'm still super jet-lagged. My body thinks it's 3 a.m.",
+      "zh": "我時差還沒調過來，身體以為現在是凌晨三點。",
+      "note": "jet-lagged＝有時差、時差沒調好"
+    },
+    {
+      "en": "No way, you know Jessica too? Small world!",
+      "zh": "不會吧，你也認識 Jessica？世界真小！",
+      "note": "Small world!＝世界真小（巧遇共同朋友時說）"
+    },
+    {
+      "en": "The kitchen sink is clogged again. Do we have a plunger?",
+      "zh": "廚房水槽又塞住了，我們有通馬桶的吸盤嗎？",
+      "note": "clogged＝堵住；plunger＝通水管的吸把"
+    },
+    {
+      "en": "Mmm, this soup really hits the spot on a cold day.",
+      "zh": "嗯～冷天喝這碗湯真是太對味了。",
+      "note": "hit the spot＝（食物飲料）正合心意、剛剛好"
+    },
+    {
+      "en": "He was all set to move abroad, but now he's getting cold feet.",
+      "zh": "他本來都準備好要出國了，現在卻開始打退堂鼓。",
+      "note": "get cold feet＝臨陣退縮、打退堂鼓；all set＝準備好了"
+    },
+    {
+      "en": "Her name is on the tip of my tongue, but I just can't remember it.",
+      "zh": "她的名字就在嘴邊，我就是想不起來。",
+      "note": "on the tip of my tongue＝話到嘴邊卻想不起來"
+    },
+    {
+      "en": "Would you mind turning the heat down a little? It's kind of stuffy in here.",
+      "zh": "可以把暖氣調小一點嗎？這裡有點悶。",
+      "note": "turn down＝調低；stuffy＝空氣不流通、悶"
+    }
+  ],
+  "wisdom": [
+    {
+      "en": "Don't judge each day by the harvest you reap but by the seeds that you plant.",
+      "zh": "別用每天的收穫來評判這一天，而要看你種下了哪些種子。",
+      "note": "常被歸於羅伯特・路易斯・史蒂文森（Robert Louis Stevenson），出處有爭議"
+    },
+    {
+      "en": "When the roots are deep, there is no reason to fear the wind.",
+      "zh": "根扎得深，就不必害怕風吹。",
+      "note": "諺語"
+    },
+    {
+      "en": "A gem cannot be polished without friction, nor a man perfected without trials.",
+      "zh": "寶石不經磨擦無法發亮，人不經考驗無法完善。",
+      "note": "常被歸於孔子，出處有爭議（意近「玉不琢，不成器」）"
+    },
+    {
+      "en": "Tell me what you pay attention to and I will tell you who you are.",
+      "zh": "告訴我你把注意力放在什麼上，我就能告訴你你是怎樣的人。",
+      "note": "José Ortega y Gasset（奧德嘉・賈塞特），西班牙哲學家"
+    },
+    {
+      "en": "In the bleak midwinter, frosty wind made moan.",
+      "zh": "在淒冷的隆冬裡，寒風低聲嗚咽。",
+      "note": "Christina Rossetti（克莉絲蒂娜・羅塞蒂）〈In the Bleak Midwinter〉"
+    }
+  ]
+}

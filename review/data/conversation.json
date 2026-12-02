@@ -1,0 +1,2995 @@
+{
+  "id": "conversation",
+  "zh": "每日會話",
+  "items": [
+    {
+      "id": "conversation:2026-10-17:line:hey-long-time-no-see-what-have-you-been-up-to",
+      "category": "conversation",
+      "date": "2026-10-17",
+      "section": "line",
+      "en": "Hey, long time no see! What have you been up to?",
+      "zh": "嘿，好久不見！你最近都在忙什麼？",
+      "ord": 0
+    },
+    {
+      "id": "conversation:2026-10-17:line:i-m-running-a-little-late-be-there-in-ten",
+      "category": "conversation",
+      "date": "2026-10-17",
+      "section": "line",
+      "en": "I'm running a little late. Be there in ten.",
+      "zh": "我會晚一點到，十分鐘後到。",
+      "ord": 1,
+      "note": "be there in ten = 十分鐘內到"
+    },
+    {
+      "id": "conversation:2026-10-17:line:can-i-get-a-medium-iced-latte-to-go-please",
+      "category": "conversation",
+      "date": "2026-10-17",
+      "section": "line",
+      "en": "Can I get a medium iced latte to go, please?",
+      "zh": "請給我一杯中杯冰拿鐵，外帶。",
+      "ord": 2
+    },
+    {
+      "id": "conversation:2026-10-17:line:no-worries-it-happens-to-the-best-of-us",
+      "category": "conversation",
+      "date": "2026-10-17",
+      "section": "line",
+      "en": "No worries, it happens to the best of us.",
+      "zh": "沒關係啦，誰都會遇到這種事。",
+      "ord": 3
+    },
+    {
+      "id": "conversation:2026-10-17:line:let-s-grab-lunch-sometime-this-week",
+      "category": "conversation",
+      "date": "2026-10-17",
+      "section": "line",
+      "en": "Let's grab lunch sometime this week.",
+      "zh": "這週找個時間一起吃午餐吧。",
+      "ord": 4,
+      "note": "grab lunch = 隨意吃個午餐"
+    },
+    {
+      "id": "conversation:2026-10-18-evening:line:got-any-plans-for-tonight",
+      "category": "conversation",
+      "date": "2026-10-18-evening",
+      "section": "line",
+      "en": "Got any plans for tonight?",
+      "zh": "今晚有什麼計畫嗎？",
+      "ord": 0,
+      "note": "口語常省略開頭的 Have you，直接說 Got any plans...?"
+    },
+    {
+      "id": "conversation:2026-10-18-evening:line:not-really-i-m-just-going-to-chill-at-home-and-b",
+      "category": "conversation",
+      "date": "2026-10-18-evening",
+      "section": "line",
+      "en": "Not really. I'm just going to chill at home and binge-watch a show.",
+      "zh": "沒什麼特別的，我就待在家放鬆、追一部劇。",
+      "ord": 1,
+      "note": "chill = 放鬆、耍廢；binge-watch = 一口氣連看好幾集"
+    },
+    {
+      "id": "conversation:2026-10-18-evening:line:hi-could-we-get-a-table-for-two-please",
+      "category": "conversation",
+      "date": "2026-10-18-evening",
+      "section": "line",
+      "en": "Hi, could we get a table for two, please?",
+      "zh": "你好，請問有兩個人的位子嗎？",
+      "ord": 2,
+      "note": "餐廳帶位時的標準說法"
+    },
+    {
+      "id": "conversation:2026-10-18-evening:line:no-way-that-s-awesome",
+      "category": "conversation",
+      "date": "2026-10-18-evening",
+      "section": "line",
+      "en": "No way! That's awesome!",
+      "zh": "真的假的！太棒了吧！",
+      "ord": 3,
+      "note": "No way! = 不會吧／真的假的，驚喜或驚訝時都能用"
+    },
+    {
+      "id": "conversation:2026-10-18-evening:line:i-m-beat-i-think-i-ll-call-it-a-night",
+      "category": "conversation",
+      "date": "2026-10-18-evening",
+      "section": "line",
+      "en": "I'm beat. I think I'll call it a night.",
+      "zh": "我累壞了，今天就到這裡吧。",
+      "ord": 4,
+      "note": "beat = 累壞了；call it a night = 今晚到此為止、準備休息"
+    },
+    {
+      "id": "conversation:2026-10-18:line:how-s-it-going-did-you-have-a-good-weekend",
+      "category": "conversation",
+      "date": "2026-10-18",
+      "section": "line",
+      "en": "How's it going? Did you have a good weekend?",
+      "zh": "最近好嗎？週末過得愉快嗎？",
+      "ord": 0,
+      "note": "How's it going? = 最常見的隨口問候，回 Pretty good! 即可"
+    },
+    {
+      "id": "conversation:2026-10-18:line:sounds-good-to-me-let-s-do-it",
+      "category": "conversation",
+      "date": "2026-10-18",
+      "section": "line",
+      "en": "Sounds good to me. Let's do it!",
+      "zh": "我覺得不錯，就這麼辦吧！",
+      "ord": 1
+    },
+    {
+      "id": "conversation:2026-10-18:line:could-we-get-the-check-please",
+      "category": "conversation",
+      "date": "2026-10-18",
+      "section": "line",
+      "en": "Could we get the check, please?",
+      "zh": "麻煩幫我們結帳好嗎？",
+      "ord": 2,
+      "note": "check = 餐廳帳單（美式說法）"
+    },
+    {
+      "id": "conversation:2026-10-18:line:i-m-swamped-at-work-today-can-we-talk-tomorrow",
+      "category": "conversation",
+      "date": "2026-10-18",
+      "section": "line",
+      "en": "I'm swamped at work today. Can we talk tomorrow?",
+      "zh": "我今天工作忙翻了，我們明天再聊好嗎？",
+      "ord": 3,
+      "note": "swamped = 忙得不可開交"
+    },
+    {
+      "id": "conversation:2026-10-18:line:that-makes-sense-thanks-for-letting-me-know",
+      "category": "conversation",
+      "date": "2026-10-18",
+      "section": "line",
+      "en": "That makes sense. Thanks for letting me know.",
+      "zh": "有道理，謝謝你告訴我。",
+      "ord": 4
+    },
+    {
+      "id": "conversation:2026-10-19:line:hey-could-you-give-me-a-hand-with-this",
+      "category": "conversation",
+      "date": "2026-10-19",
+      "section": "line",
+      "en": "Hey, could you give me a hand with this?",
+      "zh": "嘿，可以幫我一下嗎？",
+      "ord": 0,
+      "note": "give someone a hand = 幫某人一把"
+    },
+    {
+      "id": "conversation:2026-10-19:line:what-do-you-recommend-it-s-my-first-time-here",
+      "category": "conversation",
+      "date": "2026-10-19",
+      "section": "line",
+      "en": "What do you recommend? It's my first time here.",
+      "zh": "你推薦什麼？我第一次來這裡。",
+      "ord": 1,
+      "note": "點餐時問店員的好用句"
+    },
+    {
+      "id": "conversation:2026-10-19:line:let-s-touch-base-later-this-afternoon",
+      "category": "conversation",
+      "date": "2026-10-19",
+      "section": "line",
+      "en": "Let's touch base later this afternoon.",
+      "zh": "我們今天下午晚點再聯絡一下吧。",
+      "ord": 2,
+      "note": "touch base = 簡短聯絡、確認一下進度（職場常用）"
+    },
+    {
+      "id": "conversation:2026-10-19:line:thanks-but-i-ll-have-to-take-a-rain-check",
+      "category": "conversation",
+      "date": "2026-10-19",
+      "section": "line",
+      "en": "Thanks, but I'll have to take a rain check.",
+      "zh": "謝謝，不過這次我得改天了。",
+      "ord": 3,
+      "note": "take a rain check = 婉拒邀約、表示改天再約"
+    },
+    {
+      "id": "conversation:2026-10-19:line:you-ve-got-to-be-kidding-me",
+      "category": "conversation",
+      "date": "2026-10-19",
+      "section": "line",
+      "en": "You've got to be kidding me!",
+      "zh": "你是在開玩笑吧！",
+      "ord": 4,
+      "note": "表示驚訝或不敢相信，好事壞事都能用"
+    },
+    {
+      "id": "conversation:2026-10-20:line:morning-did-you-sleep-okay",
+      "category": "conversation",
+      "date": "2026-10-20",
+      "section": "line",
+      "en": "Morning! Did you sleep okay?",
+      "zh": "早安！你昨晚睡得好嗎？",
+      "ord": 0,
+      "note": "Morning! = Good morning! 的口語簡短說法"
+    },
+    {
+      "id": "conversation:2026-10-20:line:can-i-get-this-to-go-or-is-it-for-here-only",
+      "category": "conversation",
+      "date": "2026-10-20",
+      "section": "line",
+      "en": "Can I get this to go, or is it for here only?",
+      "zh": "這個可以外帶嗎？還是只能內用？",
+      "ord": 1,
+      "note": "to go = 外帶；for here = 內用"
+    },
+    {
+      "id": "conversation:2026-10-20:line:i-m-on-it-i-ll-let-you-know-when-it-s-done",
+      "category": "conversation",
+      "date": "2026-10-20",
+      "section": "line",
+      "en": "I'm on it. I'll let you know when it's done.",
+      "zh": "我來處理，弄好了再跟你說。",
+      "ord": 2,
+      "note": "I'm on it. = 我馬上處理（職場超常用）"
+    },
+    {
+      "id": "conversation:2026-10-20:line:are-you-free-this-saturday-we-re-thinking-of-hit",
+      "category": "conversation",
+      "date": "2026-10-20",
+      "section": "line",
+      "en": "Are you free this Saturday? We're thinking of hitting the beach.",
+      "zh": "你這週六有空嗎？我們在想要去海邊。",
+      "ord": 3,
+      "note": "hit the beach = 去海邊玩；hit 有「去某地」的口語意思"
+    },
+    {
+      "id": "conversation:2026-10-20:line:that-s-a-bummer-sorry-to-hear-that",
+      "category": "conversation",
+      "date": "2026-10-20",
+      "section": "line",
+      "en": "That's a bummer. Sorry to hear that.",
+      "zh": "那真可惜，聽到這個我很遺憾。",
+      "ord": 4,
+      "note": "bummer = 令人失望、掃興的事"
+    },
+    {
+      "id": "conversation:2026-10-21:line:happy-hump-day-we-re-halfway-through-the-week",
+      "category": "conversation",
+      "date": "2026-10-21",
+      "section": "line",
+      "en": "Happy hump day! We're halfway through the week.",
+      "zh": "週三快樂！這週已經過一半了。",
+      "ord": 0,
+      "note": "hump day = 週三（一週的「駝峰」，過了就輕鬆了）"
+    },
+    {
+      "id": "conversation:2026-10-21:line:could-i-get-the-dressing-on-the-side-please",
+      "category": "conversation",
+      "date": "2026-10-21",
+      "section": "line",
+      "en": "Could I get the dressing on the side, please?",
+      "zh": "請問醬料可以另外放嗎？",
+      "ord": 1,
+      "note": "on the side = 另外附上、不直接加在餐點上"
+    },
+    {
+      "id": "conversation:2026-10-21:line:let-me-sleep-on-it-and-get-back-to-you-tomorrow",
+      "category": "conversation",
+      "date": "2026-10-21",
+      "section": "line",
+      "en": "Let me sleep on it and get back to you tomorrow.",
+      "zh": "讓我考慮一晚，明天再回覆你。",
+      "ord": 2,
+      "note": "sleep on it = 想一晚再決定；get back to you = 之後再回覆你"
+    },
+    {
+      "id": "conversation:2026-10-21:line:i-m-down-for-dinner-on-friday-what-time-works-fo",
+      "category": "conversation",
+      "date": "2026-10-21",
+      "section": "line",
+      "en": "I'm down for dinner on Friday. What time works for you?",
+      "zh": "週五吃晚餐我可以喔，你幾點方便？",
+      "ord": 3,
+      "note": "I'm down (for something) = 我願意、我加入（很口語）"
+    },
+    {
+      "id": "conversation:2026-10-21:line:wow-you-nailed-it-great-job",
+      "category": "conversation",
+      "date": "2026-10-21",
+      "section": "line",
+      "en": "Wow, you nailed it! Great job.",
+      "zh": "哇，你做得太棒了！好厲害。",
+      "ord": 4,
+      "note": "nail it = 把某件事做得非常完美"
+    },
+    {
+      "id": "conversation:2026-10-22:line:is-it-friday-yet-this-week-is-really-dragging",
+      "category": "conversation",
+      "date": "2026-10-22",
+      "section": "line",
+      "en": "Is it Friday yet? This week is really dragging.",
+      "zh": "到週五了沒？這週過得好慢喔。",
+      "ord": 0,
+      "note": "drag = （時間）拖得很慢、過得很漫長"
+    },
+    {
+      "id": "conversation:2026-10-22:line:excuse-me-could-i-get-a-refill-on-my-coffee",
+      "category": "conversation",
+      "date": "2026-10-22",
+      "section": "line",
+      "en": "Excuse me, could I get a refill on my coffee?",
+      "zh": "不好意思，我的咖啡可以續杯嗎？",
+      "ord": 1,
+      "note": "refill = 續杯；美國很多餐廳的咖啡、汽水可以免費續杯"
+    },
+    {
+      "id": "conversation:2026-10-22:line:my-bad-i-totally-forgot-to-text-you-back",
+      "category": "conversation",
+      "date": "2026-10-22",
+      "section": "line",
+      "en": "My bad, I totally forgot to text you back.",
+      "zh": "我的錯，我完全忘了回你訊息。",
+      "ord": 2,
+      "note": "My bad = 我的錯（輕鬆版的 sorry）；text someone back = 回某人訊息"
+    },
+    {
+      "id": "conversation:2026-10-22:line:let-s-just-play-it-by-ear-and-see-how-we-feel",
+      "category": "conversation",
+      "date": "2026-10-22",
+      "section": "line",
+      "en": "Let's just play it by ear and see how we feel.",
+      "zh": "我們就見機行事，看到時候感覺怎樣再說。",
+      "ord": 3,
+      "note": "play it by ear = 不事先計畫、到時再隨機應變"
+    },
+    {
+      "id": "conversation:2026-10-22:line:that-s-a-good-point-i-hadn-t-thought-of-that",
+      "category": "conversation",
+      "date": "2026-10-22",
+      "section": "line",
+      "en": "That's a good point. I hadn't thought of that.",
+      "zh": "你說得很有道理，我之前沒想到這點。",
+      "ord": 4,
+      "note": "That's a good point = 好觀點、說得有道理（討論時很常用）"
+    },
+    {
+      "id": "conversation:2026-10-23:line:tgif-any-big-plans-for-the-weekend",
+      "category": "conversation",
+      "date": "2026-10-23",
+      "section": "line",
+      "en": "TGIF! Any big plans for the weekend?",
+      "zh": "終於星期五了！週末有什麼大計畫嗎？",
+      "ord": 0,
+      "note": "TGIF = Thank God It's Friday（感謝老天，終於週五了）"
+    },
+    {
+      "id": "conversation:2026-10-23:line:i-ll-have-the-usual-please",
+      "category": "conversation",
+      "date": "2026-10-23",
+      "section": "line",
+      "en": "I'll have the usual, please.",
+      "zh": "老樣子，麻煩你。",
+      "ord": 1,
+      "note": "the usual = 平常點的那個（常客跟熟識店員說的話）"
+    },
+    {
+      "id": "conversation:2026-10-23:line:can-you-keep-me-in-the-loop-on-this",
+      "category": "conversation",
+      "date": "2026-10-23",
+      "section": "line",
+      "en": "Can you keep me in the loop on this?",
+      "zh": "這件事可以隨時讓我知道最新進度嗎？",
+      "ord": 2,
+      "note": "keep someone in the loop = 讓某人隨時掌握狀況（職場常用）"
+    },
+    {
+      "id": "conversation:2026-10-23:line:it-s-on-me-tonight-you-got-it-last-time",
+      "category": "conversation",
+      "date": "2026-10-23",
+      "section": "line",
+      "en": "It's on me tonight. You got it last time.",
+      "zh": "今晚我請客，上次是你請的。",
+      "ord": 3,
+      "note": "It's on me = 我請客；You got it last time = 上次你付的"
+    },
+    {
+      "id": "conversation:2026-10-23:line:hang-in-there-things-will-get-better",
+      "category": "conversation",
+      "date": "2026-10-23",
+      "section": "line",
+      "en": "Hang in there. Things will get better.",
+      "zh": "撐住喔，事情會好轉的。",
+      "ord": 4,
+      "note": "Hang in there = 撐下去、加油（安慰人時常用）"
+    },
+    {
+      "id": "conversation:2026-10-24-evening:line:how-was-your-saturday-do-anything-fun",
+      "category": "conversation",
+      "date": "2026-10-24-evening",
+      "section": "line",
+      "en": "How was your Saturday? Do anything fun?",
+      "zh": "你星期六過得怎樣？有做什麼好玩的嗎？",
+      "ord": 0
+    },
+    {
+      "id": "conversation:2026-10-24-evening:line:we-should-hang-out-more-often",
+      "category": "conversation",
+      "date": "2026-10-24-evening",
+      "section": "line",
+      "en": "We should hang out more often.",
+      "zh": "我們應該更常一起出來玩。",
+      "ord": 1,
+      "note": "hang out 是「一起混、出去玩」，朋友之間超常用。"
+    },
+    {
+      "id": "conversation:2026-10-24-evening:line:i-m-craving-pizza-want-to-order-in",
+      "category": "conversation",
+      "date": "2026-10-24-evening",
+      "section": "line",
+      "en": "I'm craving pizza. Want to order in?",
+      "zh": "我好想吃披薩，要不要叫外送？",
+      "ord": 2,
+      "note": "order in 是「叫外送到家吃」；craving 是「很想吃某樣東西」。"
+    },
+    {
+      "id": "conversation:2026-10-24-evening:line:ugh-i-can-t-believe-the-weekend-s-almost-over",
+      "category": "conversation",
+      "date": "2026-10-24-evening",
+      "section": "line",
+      "en": "Ugh, I can't believe the weekend's almost over.",
+      "zh": "唉，真不敢相信週末快結束了。",
+      "ord": 3
+    },
+    {
+      "id": "conversation:2026-10-24-evening:line:let-s-get-together-again-soon-i-had-a-blast",
+      "category": "conversation",
+      "date": "2026-10-24-evening",
+      "section": "line",
+      "en": "Let's get together again soon. I had a blast!",
+      "zh": "我們很快再聚吧，今天玩得超開心！",
+      "ord": 4,
+      "note": "have a blast 是「玩得非常開心」。"
+    },
+    {
+      "id": "conversation:2026-10-24:line:what-are-you-up-to-this-weekend-anything-fun",
+      "category": "conversation",
+      "date": "2026-10-24",
+      "section": "line",
+      "en": "What are you up to this weekend? Anything fun?",
+      "zh": "你這週末要做什麼？有什麼好玩的嗎？",
+      "ord": 0,
+      "note": "What are you up to? = 你在忙什麼／打算做什麼（很口語的問法）"
+    },
+    {
+      "id": "conversation:2026-10-24:line:i-m-just-running-some-errands-this-morning",
+      "category": "conversation",
+      "date": "2026-10-24",
+      "section": "line",
+      "en": "I'm just running some errands this morning.",
+      "zh": "我今天早上只是去辦點雜事。",
+      "ord": 1,
+      "note": "run errands = 跑腿、辦雜事（買東西、寄包裹、繳費等）"
+    },
+    {
+      "id": "conversation:2026-10-24:line:can-we-split-the-bill",
+      "category": "conversation",
+      "date": "2026-10-24",
+      "section": "line",
+      "en": "Can we split the bill?",
+      "zh": "我們可以分開付嗎？",
+      "ord": 2,
+      "note": "split the bill = 平分帳單、各付各的"
+    },
+    {
+      "id": "conversation:2026-10-24:line:i-m-totally-stuffed-i-couldn-t-eat-another-bite",
+      "category": "conversation",
+      "date": "2026-10-24",
+      "section": "line",
+      "en": "I'm totally stuffed. I couldn't eat another bite.",
+      "zh": "我吃得超飽，一口都吃不下了。",
+      "ord": 3,
+      "note": "stuffed = 吃很飽（口語）；couldn't eat another bite = 再也吃不下一口"
+    },
+    {
+      "id": "conversation:2026-10-24:line:take-your-time-there-s-no-rush",
+      "category": "conversation",
+      "date": "2026-10-24",
+      "section": "line",
+      "en": "Take your time. There's no rush.",
+      "zh": "慢慢來，不用急。",
+      "ord": 4,
+      "note": "There's no rush = 不趕時間，讓對方放輕鬆的貼心話"
+    },
+    {
+      "id": "conversation:2026-10-25-evening:line:sunday-scaries-are-kicking-in-i-m-not-ready-for-",
+      "category": "conversation",
+      "date": "2026-10-25-evening",
+      "section": "line",
+      "en": "Sunday scaries are kicking in. I'm not ready for Monday.",
+      "zh": "週日晚上的焦慮來了，我還沒準備好面對星期一。",
+      "ord": 0,
+      "note": "Sunday scaries 是「週日晚上想到要上班就焦慮」，美國人很愛用的說法。"
+    },
+    {
+      "id": "conversation:2026-10-25-evening:line:want-to-come-over-and-watch-a-movie-tonight",
+      "category": "conversation",
+      "date": "2026-10-25-evening",
+      "section": "line",
+      "en": "Want to come over and watch a movie tonight?",
+      "zh": "今晚要不要來我家看電影？",
+      "ord": 1,
+      "note": "come over 是「到某人家裡來」。"
+    },
+    {
+      "id": "conversation:2026-10-25-evening:line:i-m-going-to-turn-in-early-tonight",
+      "category": "conversation",
+      "date": "2026-10-25-evening",
+      "section": "line",
+      "en": "I'm going to turn in early tonight.",
+      "zh": "我今晚要早點睡。",
+      "ord": 2,
+      "note": "turn in 是「上床睡覺」，比 go to bed 更口語。"
+    },
+    {
+      "id": "conversation:2026-10-25-evening:line:mind-if-i-join-you",
+      "category": "conversation",
+      "date": "2026-10-25-evening",
+      "section": "line",
+      "en": "Mind if I join you?",
+      "zh": "介意我加入嗎？",
+      "ord": 3,
+      "note": "完整是 Do you mind if I join you? 口語常省略前面。回答 Not at all 表示「完全不介意」。"
+    },
+    {
+      "id": "conversation:2026-10-25-evening:line:let-me-know-when-you-get-home-safe",
+      "category": "conversation",
+      "date": "2026-10-25-evening",
+      "section": "line",
+      "en": "Let me know when you get home safe.",
+      "zh": "到家平安跟我說一聲喔。",
+      "ord": 4
+    },
+    {
+      "id": "conversation:2026-10-25:line:lazy-sunday-huh-i-m-still-in-my-pajamas",
+      "category": "conversation",
+      "date": "2026-10-25",
+      "section": "line",
+      "en": "Lazy Sunday, huh? I'm still in my pajamas.",
+      "zh": "懶洋洋的星期天對吧？我到現在還穿著睡衣。",
+      "ord": 0,
+      "note": "Lazy Sunday = 懶散悠閒的星期天；huh 放句尾表示「對吧？」"
+    },
+    {
+      "id": "conversation:2026-10-25:line:want-to-grab-brunch-i-know-a-great-spot-nearby",
+      "category": "conversation",
+      "date": "2026-10-25",
+      "section": "line",
+      "en": "Want to grab brunch? I know a great spot nearby.",
+      "zh": "要不要去吃早午餐？我知道附近有家很棒的店。",
+      "ord": 1,
+      "note": "grab = 隨便吃／買一下（口語）；spot = 地方、店"
+    },
+    {
+      "id": "conversation:2026-10-25:line:i-m-good-thanks-i-just-ate",
+      "category": "conversation",
+      "date": "2026-10-25",
+      "section": "line",
+      "en": "I'm good, thanks. I just ate.",
+      "zh": "不用了，謝謝，我剛吃過。",
+      "ord": 2,
+      "note": "I'm good = 婉拒時的「不用了」，不是「我很好」"
+    },
+    {
+      "id": "conversation:2026-10-25:line:it-s-been-a-long-week-i-really-needed-this",
+      "category": "conversation",
+      "date": "2026-10-25",
+      "section": "line",
+      "en": "It's been a long week. I really needed this.",
+      "zh": "這週好漫長，我真的很需要這樣放鬆一下。",
+      "ord": 3,
+      "note": "I needed this = 這正是我需要的（享受休息時常說）"
+    },
+    {
+      "id": "conversation:2026-10-25:line:let-s-call-it-a-day-and-pick-it-up-tomorrow",
+      "category": "conversation",
+      "date": "2026-10-25",
+      "section": "line",
+      "en": "Let's call it a day and pick it up tomorrow.",
+      "zh": "今天就到這裡吧，明天再繼續。",
+      "ord": 4,
+      "note": "call it a day = 今天收工；pick it up = 接著做"
+    },
+    {
+      "id": "conversation:2026-10-26:line:ugh-mondays-i-need-another-coffee",
+      "category": "conversation",
+      "date": "2026-10-26",
+      "section": "line",
+      "en": "Ugh, Mondays. I need another coffee.",
+      "zh": "唉，又是星期一。我需要再來一杯咖啡。",
+      "ord": 0,
+      "note": "\"Ugh, Mondays.\" 是美國人週一常見的抱怨，語氣輕鬆，大家一聽就懂。"
+    },
+    {
+      "id": "conversation:2026-10-26:line:do-you-have-a-sec-i-ve-got-a-quick-question",
+      "category": "conversation",
+      "date": "2026-10-26",
+      "section": "line",
+      "en": "Do you have a sec? I've got a quick question.",
+      "zh": "你有空一下嗎？我有個小問題想問。",
+      "ord": 1,
+      "note": "\"a sec\" = a second，口語裡表示「一下下」。"
+    },
+    {
+      "id": "conversation:2026-10-26:line:could-i-get-a-breakfast-sandwich-and-a-small-bla",
+      "category": "conversation",
+      "date": "2026-10-26",
+      "section": "line",
+      "en": "Could I get a breakfast sandwich and a small black coffee?",
+      "zh": "我可以點一份早餐三明治和一杯小杯黑咖啡嗎？",
+      "ord": 2,
+      "note": "\"black coffee\" 就是不加奶不加糖的黑咖啡。"
+    },
+    {
+      "id": "conversation:2026-10-26:line:let-s-circle-back-on-this-after-the-meeting",
+      "category": "conversation",
+      "date": "2026-10-26",
+      "section": "line",
+      "en": "Let's circle back on this after the meeting.",
+      "zh": "這件事我們開完會再回頭討論吧。",
+      "ord": 3,
+      "note": "\"circle back\" 是職場常用語，意思是「之後再回來談」。"
+    },
+    {
+      "id": "conversation:2026-10-26:line:i-m-counting-down-the-days-until-vacation",
+      "category": "conversation",
+      "date": "2026-10-26",
+      "section": "line",
+      "en": "I'm counting down the days until vacation.",
+      "zh": "我在倒數放假的日子。",
+      "ord": 4,
+      "note": "\"count down the days\" 表示很期待某件事，一天一天倒數。"
+    },
+    {
+      "id": "conversation:2026-10-27:line:how-s-your-week-going-so-far",
+      "category": "conversation",
+      "date": "2026-10-27",
+      "section": "line",
+      "en": "How's your week going so far?",
+      "zh": "你這週到目前為止過得怎麼樣？",
+      "ord": 0,
+      "note": "\"so far\" = 到目前為止，週間閒聊的好開場。"
+    },
+    {
+      "id": "conversation:2026-10-27:line:i-m-stuck-in-traffic-go-ahead-and-start-without-",
+      "category": "conversation",
+      "date": "2026-10-27",
+      "section": "line",
+      "en": "I'm stuck in traffic. Go ahead and start without me.",
+      "zh": "我塞在車陣裡了。你們先開始，不用等我。",
+      "ord": 1,
+      "note": "\"stuck in traffic\" = 塞車；\"go ahead\" = 請便、先做吧。"
+    },
+    {
+      "id": "conversation:2026-10-27:line:could-i-get-that-with-no-ice-please",
+      "category": "conversation",
+      "date": "2026-10-27",
+      "section": "line",
+      "en": "Could I get that with no ice, please?",
+      "zh": "請問可以幫我去冰嗎？",
+      "ord": 2,
+      "note": "點飲料說 \"no ice\"（去冰）或 \"light ice\"（少冰）。"
+    },
+    {
+      "id": "conversation:2026-10-27:line:let-s-get-the-ball-rolling-on-this-project",
+      "category": "conversation",
+      "date": "2026-10-27",
+      "section": "line",
+      "en": "Let's get the ball rolling on this project.",
+      "zh": "我們開始動手做這個專案吧。",
+      "ord": 3,
+      "note": "\"get the ball rolling\" = 讓事情開始動起來，職場常用。"
+    },
+    {
+      "id": "conversation:2026-10-27:line:seriously-that-s-hilarious",
+      "category": "conversation",
+      "date": "2026-10-27",
+      "section": "line",
+      "en": "Seriously? That's hilarious!",
+      "zh": "真的假的？太好笑了吧！",
+      "ord": 4,
+      "note": "\"hilarious\" = 超好笑，比 funny 更強烈。"
+    },
+    {
+      "id": "conversation:2026-10-28:line:hey-what-s-new-with-you",
+      "category": "conversation",
+      "date": "2026-10-28",
+      "section": "line",
+      "en": "Hey, what's new with you?",
+      "zh": "嘿，最近有什麼新鮮事嗎？",
+      "ord": 0,
+      "note": "\"What's new?\" 是很常見的打招呼，回答 \"Not much, you?\"（沒什麼，你呢？）就很自然。"
+    },
+    {
+      "id": "conversation:2026-10-28:line:can-i-get-a-blueberry-muffin-and-a-hot-tea-pleas",
+      "category": "conversation",
+      "date": "2026-10-28",
+      "section": "line",
+      "en": "Can I get a blueberry muffin and a hot tea, please?",
+      "zh": "請給我一個藍莓馬芬和一杯熱茶，謝謝。",
+      "ord": 1,
+      "note": "點餐用 \"Can I get...?\" 比 \"I want...\" 更自然、有禮貌。"
+    },
+    {
+      "id": "conversation:2026-10-28:line:i-ll-be-out-of-the-office-tomorrow-so-just-shoot",
+      "category": "conversation",
+      "date": "2026-10-28",
+      "section": "line",
+      "en": "I'll be out of the office tomorrow, so just shoot me an email.",
+      "zh": "我明天不在辦公室，有事就寄封信給我吧。",
+      "ord": 2,
+      "note": "\"shoot me an email/text\" = 寄信／傳訊息給我，很口語的說法。"
+    },
+    {
+      "id": "conversation:2026-10-28:line:count-me-in-what-time-should-i-be-there",
+      "category": "conversation",
+      "date": "2026-10-28",
+      "section": "line",
+      "en": "Count me in! What time should I be there?",
+      "zh": "算我一份！我幾點要到？",
+      "ord": 3,
+      "note": "\"Count me in\" = 我要參加；相反是 \"Count me out\"（我不參加）。"
+    },
+    {
+      "id": "conversation:2026-10-28:line:oh-that-s-a-relief-i-was-really-worried",
+      "category": "conversation",
+      "date": "2026-10-28",
+      "section": "line",
+      "en": "Oh, that's a relief. I was really worried.",
+      "zh": "喔，那就放心了。我剛剛真的很擔心。",
+      "ord": 4,
+      "note": "\"That's a relief\" = 鬆了一口氣、放心了。"
+    },
+    {
+      "id": "conversation:2026-10-29:line:almost-there-just-one-more-day-until-friday",
+      "category": "conversation",
+      "date": "2026-10-29",
+      "section": "line",
+      "en": "Almost there! Just one more day until Friday.",
+      "zh": "快到了！再一天就星期五了。",
+      "ord": 0,
+      "note": "Almost there 原指「快到目的地了」，也常用來形容事情或一週快熬完了。"
+    },
+    {
+      "id": "conversation:2026-10-29:line:could-i-get-a-to-go-box-for-this-please",
+      "category": "conversation",
+      "date": "2026-10-29",
+      "section": "line",
+      "en": "Could I get a to-go box for this, please?",
+      "zh": "可以給我一個外帶盒裝這個嗎？",
+      "ord": 1,
+      "note": "在餐廳吃不完想打包時說的話；to-go box 就是外帶盒。"
+    },
+    {
+      "id": "conversation:2026-10-29:line:i-m-wrapping-things-up-here-i-ll-call-you-in-a-b",
+      "category": "conversation",
+      "date": "2026-10-29",
+      "section": "line",
+      "en": "I'm wrapping things up here. I'll call you in a bit.",
+      "zh": "我這邊快收尾了，等一下打給你。",
+      "ord": 2,
+      "note": "wrap up 是「收尾、結束」；in a bit 是「等一下、一會兒」。"
+    },
+    {
+      "id": "conversation:2026-10-29:line:what-do-you-feel-like-eating-tonight",
+      "category": "conversation",
+      "date": "2026-10-29",
+      "section": "line",
+      "en": "What do you feel like eating tonight?",
+      "zh": "你今晚想吃什麼？",
+      "ord": 3,
+      "note": "feel like + 名詞／動名詞 = 想要（做）某事，比 want 更口語自然。"
+    },
+    {
+      "id": "conversation:2026-10-29:line:good-for-you-you-totally-deserve-it",
+      "category": "conversation",
+      "date": "2026-10-29",
+      "section": "line",
+      "en": "Good for you! You totally deserve it.",
+      "zh": "真替你高興！這是你應得的。",
+      "ord": 4,
+      "note": "Good for you 是真心替對方高興的說法；deserve 是「值得、應得」。"
+    },
+    {
+      "id": "conversation:2026-10-30:line:finally-it-s-friday-i-made-it-through-the-week",
+      "category": "conversation",
+      "date": "2026-10-30",
+      "section": "line",
+      "en": "Finally, it's Friday! I made it through the week.",
+      "zh": "終於星期五了！我撐過這一週了。",
+      "ord": 0,
+      "note": "make it through 是「撐過、熬過」某段辛苦的時間。"
+    },
+    {
+      "id": "conversation:2026-10-30:line:are-you-dressing-up-for-halloween-tomorrow",
+      "category": "conversation",
+      "date": "2026-10-30",
+      "section": "line",
+      "en": "Are you dressing up for Halloween tomorrow?",
+      "zh": "你明天萬聖節要變裝嗎？",
+      "ord": 1,
+      "note": "dress up 在萬聖節的語境是「穿上變裝服裝」；明天 10/31 就是萬聖節。"
+    },
+    {
+      "id": "conversation:2026-10-30:line:i-m-heading-out-now-have-a-great-weekend",
+      "category": "conversation",
+      "date": "2026-10-30",
+      "section": "line",
+      "en": "I'm heading out now. Have a great weekend!",
+      "zh": "我要先走了，祝你週末愉快！",
+      "ord": 2,
+      "note": "head out 是「出發、離開」，下班道別時很常用。"
+    },
+    {
+      "id": "conversation:2026-10-30:line:could-you-hold-the-onions-please",
+      "category": "conversation",
+      "date": "2026-10-30",
+      "section": "line",
+      "en": "Could you hold the onions, please?",
+      "zh": "可以不要加洋蔥嗎？",
+      "ord": 3,
+      "note": "點餐時 hold the + 食材 = 「不要加某樣東西」，是很道地的說法。"
+    },
+    {
+      "id": "conversation:2026-10-30:line:sorry-i-didn-t-catch-that-could-you-say-it-again",
+      "category": "conversation",
+      "date": "2026-10-30",
+      "section": "line",
+      "en": "Sorry, I didn't catch that. Could you say it again?",
+      "zh": "抱歉，我沒聽清楚，可以再說一次嗎？",
+      "ord": 4,
+      "note": "catch 在這裡是「聽清楚、聽懂」，比 I don't understand 更自然客氣。"
+    },
+    {
+      "id": "conversation:2026-10-31-evening:line:we-ran-out-of-candy-already-the-kids-came-in-wav",
+      "category": "conversation",
+      "date": "2026-10-31-evening",
+      "section": "line",
+      "en": "We ran out of candy already! The kids came in waves.",
+      "zh": "糖果已經發完了！小朋友一波一波地來。",
+      "ord": 0,
+      "note": "run out of = 用完；in waves = 一波接一波。萬聖節晚上發糖的常見對話。"
+    },
+    {
+      "id": "conversation:2026-10-31-evening:line:want-to-come-to-our-halloween-party-tonight-it-s",
+      "category": "conversation",
+      "date": "2026-10-31-evening",
+      "section": "line",
+      "en": "Want to come to our Halloween party tonight? It's going to be a lot of fun.",
+      "zh": "今晚要不要來我們的萬聖節派對？一定會很好玩。",
+      "ord": 1,
+      "note": "Want to...? 是 Do you want to...? 的口語省略，邀約時超常用。"
+    },
+    {
+      "id": "conversation:2026-10-31-evening:line:i-m-so-full-i-think-i-need-to-go-for-a-walk",
+      "category": "conversation",
+      "date": "2026-10-31-evening",
+      "section": "line",
+      "en": "I'm so full. I think I need to go for a walk.",
+      "zh": "我好飽，我想我得去散散步。",
+      "ord": 2,
+      "note": "go for a walk = 去散步；go for a + 名詞（run、drive、swim）是很常見的句型。"
+    },
+    {
+      "id": "conversation:2026-10-31-evening:line:it-s-getting-chilly-you-might-want-to-bring-a-ja",
+      "category": "conversation",
+      "date": "2026-10-31-evening",
+      "section": "line",
+      "en": "It's getting chilly. You might want to bring a jacket.",
+      "zh": "天氣變涼了，你最好帶件外套。",
+      "ord": 3,
+      "note": "chilly = 有點冷、涼颼颼；You might want to... 是很委婉的建議說法。"
+    },
+    {
+      "id": "conversation:2026-10-31-evening:line:i-m-totally-with-you-on-that",
+      "category": "conversation",
+      "date": "2026-10-31-evening",
+      "section": "line",
+      "en": "I'm totally with you on that.",
+      "zh": "這點我完全同意你。",
+      "ord": 4,
+      "note": "I'm with you on that = 我同意你的看法，比 I agree 更口語。"
+    },
+    {
+      "id": "conversation:2026-10-31:line:happy-halloween-trick-or-treat",
+      "category": "conversation",
+      "date": "2026-10-31",
+      "section": "line",
+      "en": "Happy Halloween! Trick or treat!",
+      "zh": "萬聖節快樂！不給糖就搗蛋！",
+      "ord": 0,
+      "note": "Trick or treat 是小孩萬聖節挨家挨戶要糖時說的經典台詞。"
+    },
+    {
+      "id": "conversation:2026-10-31:line:what-are-you-going-as-this-year",
+      "category": "conversation",
+      "date": "2026-10-31",
+      "section": "line",
+      "en": "What are you going as this year?",
+      "zh": "你今年要扮成什麼？",
+      "ord": 1,
+      "note": "go as + 角色 是「扮成…」，萬聖節最常聽到的問法。"
+    },
+    {
+      "id": "conversation:2026-10-31:line:i-m-not-a-morning-person-let-me-grab-some-coffee",
+      "category": "conversation",
+      "date": "2026-10-31",
+      "section": "line",
+      "en": "I'm not a morning person. Let me grab some coffee first.",
+      "zh": "我不是早起型的人，先讓我去拿杯咖啡。",
+      "ord": 2,
+      "note": "a morning person 指「早上精神好的人」；反過來是 a night owl（夜貓子）。"
+    },
+    {
+      "id": "conversation:2026-10-31:line:that-costume-is-so-creepy-i-love-it",
+      "category": "conversation",
+      "date": "2026-10-31",
+      "section": "line",
+      "en": "That costume is so creepy! I love it.",
+      "zh": "那套裝扮好恐怖喔！我超愛。",
+      "ord": 3,
+      "note": "creepy 是「毛骨悚然的」，萬聖節時常拿來當稱讚。"
+    },
+    {
+      "id": "conversation:2026-10-31:line:i-m-easy-whatever-you-want-is-fine-with-me",
+      "category": "conversation",
+      "date": "2026-10-31",
+      "section": "line",
+      "en": "I'm easy. Whatever you want is fine with me.",
+      "zh": "我都可以，你想怎樣我都沒問題。",
+      "ord": 4,
+      "note": "I'm easy 在這裡是「我很好配合、都可以」，不是字面上的「我很簡單」。"
+    },
+    {
+      "id": "conversation:2026-11-01-evening:line:did-you-remember-to-set-your-clocks-back-dayligh",
+      "category": "conversation",
+      "date": "2026-11-01-evening",
+      "section": "line",
+      "en": "Did you remember to set your clocks back? Daylight saving time ended last night.",
+      "zh": "你記得把時鐘調回來了嗎？夏令時間昨晚結束了。",
+      "ord": 0,
+      "note": "set the clocks back = 把時鐘往回調一小時。美國每年十一月第一個週日結束夏令時間，今天正好是！"
+    },
+    {
+      "id": "conversation:2026-11-01-evening:line:i-got-an-extra-hour-of-sleep-and-i-still-feel-ti",
+      "category": "conversation",
+      "date": "2026-11-01-evening",
+      "section": "line",
+      "en": "I got an extra hour of sleep, and I still feel tired.",
+      "zh": "我多睡了一個小時，結果還是覺得好累。",
+      "ord": 1,
+      "note": "an extra hour = 多出來的一小時，接著上一句的時間調整話題。"
+    },
+    {
+      "id": "conversation:2026-11-01-evening:line:can-you-pick-up-some-milk-on-your-way-home",
+      "category": "conversation",
+      "date": "2026-11-01-evening",
+      "section": "line",
+      "en": "Can you pick up some milk on your way home?",
+      "zh": "你回家的路上可以順便買點牛奶嗎？",
+      "ord": 2,
+      "note": "pick up = 順便買／拿；on your way home = 回家途中。家人之間超常用。"
+    },
+    {
+      "id": "conversation:2026-11-01-evening:line:i-m-meal-prepping-for-the-week-want-some-leftove",
+      "category": "conversation",
+      "date": "2026-11-01-evening",
+      "section": "line",
+      "en": "I'm meal prepping for the week. Want some leftovers?",
+      "zh": "我在準備這週的便當，要不要吃點剩菜？",
+      "ord": 3,
+      "note": "meal prep = 一次備好一週的餐點，美國上班族週日晚上的日常。"
+    },
+    {
+      "id": "conversation:2026-11-01-evening:line:don-t-stay-up-too-late-you-ve-got-work-tomorrow",
+      "category": "conversation",
+      "date": "2026-11-01-evening",
+      "section": "line",
+      "en": "Don't stay up too late. You've got work tomorrow.",
+      "zh": "別熬夜太晚喔，你明天還要上班。",
+      "ord": 4,
+      "note": "stay up late = 熬夜；You've got = You have 的口語說法。"
+    },
+    {
+      "id": "conversation:2026-11-01:line:can-you-believe-it-s-already-november-this-year-",
+      "category": "conversation",
+      "date": "2026-11-01",
+      "section": "line",
+      "en": "Can you believe it's already November? This year flew by.",
+      "zh": "你能相信已經十一月了嗎？今年過得好快。",
+      "ord": 0,
+      "note": "flew by 是「（時間）飛逝」，fly by 的過去式，聊時間過很快時超常用。"
+    },
+    {
+      "id": "conversation:2026-11-01:line:i-m-still-recovering-from-last-night-s-party",
+      "category": "conversation",
+      "date": "2026-11-01",
+      "section": "line",
+      "en": "I'm still recovering from last night's party.",
+      "zh": "我還在從昨晚的派對中恢復元氣。",
+      "ord": 1,
+      "note": "recover from 原意是「從（病）中康復」，口語常拿來誇張地說玩太累還沒回神。"
+    },
+    {
+      "id": "conversation:2026-11-01:line:do-you-want-to-go-for-a-bike-ride-the-weather-s-",
+      "category": "conversation",
+      "date": "2026-11-01",
+      "section": "line",
+      "en": "Do you want to go for a bike ride? The weather's perfect today.",
+      "zh": "要不要去騎個腳踏車？今天天氣超棒的。",
+      "ord": 2,
+      "note": "go for a + 活動（walk / ride / run / swim）是「去…一下」的自然說法。"
+    },
+    {
+      "id": "conversation:2026-11-01:line:could-i-get-a-stack-of-pancakes-and-a-side-of-ba",
+      "category": "conversation",
+      "date": "2026-11-01",
+      "section": "line",
+      "en": "Could I get a stack of pancakes and a side of bacon?",
+      "zh": "可以給我一份鬆餅和一份培根配菜嗎？",
+      "ord": 3,
+      "note": "a stack of pancakes 是「一疊鬆餅」；a side of 是「一份配菜」，美式早午餐點餐常用。"
+    },
+    {
+      "id": "conversation:2026-11-01:line:no-pressure-but-let-me-know-by-tonight-if-you-ca",
+      "category": "conversation",
+      "date": "2026-11-01",
+      "section": "line",
+      "en": "No pressure, but let me know by tonight if you can make it.",
+      "zh": "不勉強啦，但能不能來今晚前跟我說一聲。",
+      "ord": 4,
+      "note": "No pressure 是「沒壓力、不勉強」；make it 在這裡是「能到場、趕得上」。"
+    },
+    {
+      "id": "conversation:2026-11-02:line:back-to-the-grind-huh-how-was-your-weekend",
+      "category": "conversation",
+      "date": "2026-11-02",
+      "section": "line",
+      "en": "Back to the grind, huh? How was your weekend?",
+      "zh": "又回到忙碌的日常啦？你週末過得怎樣？",
+      "ord": 0,
+      "note": "back to the grind 是「回到每天辛苦的工作／例行公事」，週一上班打招呼超常聽到。"
+    },
+    {
+      "id": "conversation:2026-11-02:line:could-i-get-a-hot-chocolate-with-whipped-cream-o",
+      "category": "conversation",
+      "date": "2026-11-02",
+      "section": "line",
+      "en": "Could I get a hot chocolate with whipped cream on top?",
+      "zh": "可以給我一杯上面加鮮奶油的熱可可嗎？",
+      "ord": 1,
+      "note": "whipped cream 是「打發的鮮奶油」；on top 是「加在上面」，點飲料常用。"
+    },
+    {
+      "id": "conversation:2026-11-02:line:i-ll-get-back-to-you-by-end-of-day",
+      "category": "conversation",
+      "date": "2026-11-02",
+      "section": "line",
+      "en": "I'll get back to you by end of day.",
+      "zh": "我今天下班前會回覆你。",
+      "ord": 2,
+      "note": "get back to you 是「之後回覆你」；end of day（常寫成 EOD）是「今天下班前」，職場超常用。"
+    },
+    {
+      "id": "conversation:2026-11-02:line:let-s-not-cut-it-too-close-we-should-leave-by-si",
+      "category": "conversation",
+      "date": "2026-11-02",
+      "section": "line",
+      "en": "Let's not cut it too close. We should leave by six.",
+      "zh": "別把時間抓得太緊，我們六點前就該出門。",
+      "ord": 3,
+      "note": "cut it close 是「時間抓得很緊、差點來不及」。"
+    },
+    {
+      "id": "conversation:2026-11-02:line:thanks-so-much-that-s-a-huge-weight-off-my-shoul",
+      "category": "conversation",
+      "date": "2026-11-02",
+      "section": "line",
+      "en": "Thanks so much. That's a huge weight off my shoulders.",
+      "zh": "真的很謝謝你，我心裡的大石頭終於放下了。",
+      "ord": 4,
+      "note": "a weight off my shoulders 是「卸下肩上的重擔」，表示鬆了一口氣。"
+    },
+    {
+      "id": "conversation:2026-11-03:line:how-s-your-tuesday-going-so-far",
+      "category": "conversation",
+      "date": "2026-11-03",
+      "section": "line",
+      "en": "How's your Tuesday going so far?",
+      "zh": "你這週二過得怎麼樣？",
+      "ord": 0,
+      "note": "so far 是「到目前為止」，問對方今天／這週進度很自然。"
+    },
+    {
+      "id": "conversation:2026-11-03:line:could-i-get-a-caesar-salad-with-grilled-chicken-",
+      "category": "conversation",
+      "date": "2026-11-03",
+      "section": "line",
+      "en": "Could I get a Caesar salad with grilled chicken, please?",
+      "zh": "可以給我一份加烤雞的凱撒沙拉嗎？",
+      "ord": 1,
+      "note": "Caesar salad 是凱撒沙拉；grilled chicken 是「烤雞」，點餐時常加蛋白質。"
+    },
+    {
+      "id": "conversation:2026-11-03:line:i-need-to-run-something-by-you-real-quick",
+      "category": "conversation",
+      "date": "2026-11-03",
+      "section": "line",
+      "en": "I need to run something by you real quick.",
+      "zh": "我有件事想很快跟你商量一下。",
+      "ord": 2,
+      "note": "run something by someone 是「先跟某人過目／徵求意見」；real quick 是口語「很快地」。"
+    },
+    {
+      "id": "conversation:2026-11-03:line:that-sounds-like-a-plan-let-s-lock-it-in",
+      "category": "conversation",
+      "date": "2026-11-03",
+      "section": "line",
+      "en": "That sounds like a plan. Let's lock it in.",
+      "zh": "聽起來不錯，那就這麼定了。",
+      "ord": 3,
+      "note": "sounds like a plan 表示「就這麼辦」；lock it in 是「敲定、確認下來」。"
+    },
+    {
+      "id": "conversation:2026-11-03:line:don-t-sweat-it-we-ve-got-plenty-of-time",
+      "category": "conversation",
+      "date": "2026-11-03",
+      "section": "line",
+      "en": "Don't sweat it. We've got plenty of time.",
+      "zh": "別緊張，我們時間很充裕。",
+      "ord": 4,
+      "note": "Don't sweat it 等於「別擔心／沒關係」，安慰別人超常用。"
+    },
+    {
+      "id": "conversation:2026-11-04:line:mind-if-i-sit-here-all-the-other-tables-are-take",
+      "category": "conversation",
+      "date": "2026-11-04",
+      "section": "line",
+      "en": "Mind if I sit here? All the other tables are taken.",
+      "zh": "可以坐這裡嗎？其他桌子都滿了。",
+      "ord": 0,
+      "note": "Mind if I...? 是客氣地徵求同意；tables are taken 表示「位子都被佔了」。"
+    },
+    {
+      "id": "conversation:2026-11-04:line:i-m-starving-let-s-order-some-appetizers-while-w",
+      "category": "conversation",
+      "date": "2026-11-04",
+      "section": "line",
+      "en": "I'm starving. Let's order some appetizers while we wait.",
+      "zh": "我餓壞了。等主餐的時候先點些開胃菜吧。",
+      "ord": 1,
+      "note": "starving 口語常誇張成「超餓」；appetizers 是開胃菜／前菜。"
+    },
+    {
+      "id": "conversation:2026-11-04:line:could-you-bump-up-the-heat-a-little-it-s-freezin",
+      "category": "conversation",
+      "date": "2026-11-04",
+      "section": "line",
+      "en": "Could you bump up the heat a little? It's freezing in here.",
+      "zh": "可以把暖氣調高一點嗎？這裡超冷。",
+      "ord": 2,
+      "note": "bump up 是「調高、增加」；freezing 口語常用來誇張「很冷」。"
+    },
+    {
+      "id": "conversation:2026-11-04:line:i-ll-shoot-you-a-text-when-i-m-on-my-way",
+      "category": "conversation",
+      "date": "2026-11-04",
+      "section": "line",
+      "en": "I'll shoot you a text when I'm on my way.",
+      "zh": "我出門的時候會傳簡訊給你。",
+      "ord": 3,
+      "note": "shoot someone a text 是口語「傳簡訊給某人」；on my way 表示「在路上／出發了」。"
+    },
+    {
+      "id": "conversation:2026-11-04:line:that-works-for-me-see-you-then",
+      "category": "conversation",
+      "date": "2026-11-04",
+      "section": "line",
+      "en": "That works for me. See you then!",
+      "zh": "我沒問題，到時候見！",
+      "ord": 4,
+      "note": "That works for me 表示「這樣可以／對我來說沒問題」，約時間超常用。"
+    },
+    {
+      "id": "conversation:2026-11-05:line:could-you-turn-it-down-a-notch-i-m-trying-to-foc",
+      "category": "conversation",
+      "date": "2026-11-05",
+      "section": "line",
+      "en": "Could you turn it down a notch? I'm trying to focus.",
+      "zh": "可以調小聲一點嗎？我正在專心做事。",
+      "ord": 0,
+      "note": "turn it down a notch 是口語「調低一點」；notch 原指刻度，這裡指程度。"
+    },
+    {
+      "id": "conversation:2026-11-05:line:i-m-craving-thai-food-want-to-order-takeout",
+      "category": "conversation",
+      "date": "2026-11-05",
+      "section": "line",
+      "en": "I'm craving Thai food. Want to order takeout?",
+      "zh": "我好想吃泰式料理。要不要叫外帶？",
+      "ord": 1,
+      "note": "craving 表示「突然超想吃／渴望」；takeout 是美式「外帶」。"
+    },
+    {
+      "id": "conversation:2026-11-05:line:i-ll-swing-by-around-seven-if-that-still-works",
+      "category": "conversation",
+      "date": "2026-11-05",
+      "section": "line",
+      "en": "I'll swing by around seven if that still works.",
+      "zh": "如果時間還可以，我大概七點左右過來。",
+      "ord": 2,
+      "note": "swing by 是口語「順路過來一下」；if that still works 確認對方時間是否仍方便。"
+    },
+    {
+      "id": "conversation:2026-11-05:line:fair-enough-i-see-where-you-re-coming-from",
+      "category": "conversation",
+      "date": "2026-11-05",
+      "section": "line",
+      "en": "Fair enough. I see where you're coming from.",
+      "zh": "說得也有道理。我懂你的意思了。",
+      "ord": 3,
+      "note": "Fair enough 表示「好吧／可以理解」；see where you're coming from 是「理解你的立場／想法」。"
+    },
+    {
+      "id": "conversation:2026-11-05:line:don-t-wait-up-i-might-be-home-late-tonight",
+      "category": "conversation",
+      "date": "2026-11-05",
+      "section": "line",
+      "en": "Don't wait up. I might be home late tonight.",
+      "zh": "別等我了，今晚可能會晚點回家。",
+      "ord": 4,
+      "note": "Don't wait up 常用於告訴家人／室友「別熬夜等我」。"
+    },
+    {
+      "id": "conversation:2026-11-06:line:want-to-hit-happy-hour-after-work-first-round-s-",
+      "category": "conversation",
+      "date": "2026-11-06",
+      "section": "line",
+      "en": "Want to hit happy hour after work? First round's on me.",
+      "zh": "下班後要不要去歡樂時光？第一輪我請。",
+      "ord": 0,
+      "note": "hit happy hour 是口語「去酒吧的歡樂時段」；First round's on me 表示「第一輪酒我請客」。"
+    },
+    {
+      "id": "conversation:2026-11-06:line:that-meeting-dragged-on-forever-i-m-wiped",
+      "category": "conversation",
+      "date": "2026-11-06",
+      "section": "line",
+      "en": "That meeting dragged on forever. I'm wiped.",
+      "zh": "那場會議拖好久，我累慘了。",
+      "ord": 1,
+      "note": "dragged on 是「拖很久」；I'm wiped 是美式口語「累壞了」。"
+    },
+    {
+      "id": "conversation:2026-11-06:line:could-i-get-a-bacon-cheeseburger-and-a-side-sala",
+      "category": "conversation",
+      "date": "2026-11-06",
+      "section": "line",
+      "en": "Could I get a bacon cheeseburger and a side salad, please?",
+      "zh": "請給我一份培根起司漢堡，再加一份配菜沙拉。",
+      "ord": 2,
+      "note": "side salad 指「附餐沙拉」，美式點餐很常見。"
+    },
+    {
+      "id": "conversation:2026-11-06:line:i-ll-cover-for-you-if-you-need-to-duck-out-early",
+      "category": "conversation",
+      "date": "2026-11-06",
+      "section": "line",
+      "en": "I'll cover for you if you need to duck out early.",
+      "zh": "如果你要提早溜走，我可以幫你頂一下。",
+      "ord": 3,
+      "note": "cover for you 是「幫你打掩護／代班」；duck out 是口語「偷偷提早離開」。"
+    },
+    {
+      "id": "conversation:2026-11-06:line:traffic-s-a-nightmare-today-i-might-work-from-ho",
+      "category": "conversation",
+      "date": "2026-11-06",
+      "section": "line",
+      "en": "Traffic's a nightmare today. I might work from home tomorrow.",
+      "zh": "今天塞車塞到爆，明天我可能在家上班。",
+      "ord": 4,
+      "note": "a nightmare 這裡不是夢魘，而是誇張說「糟透了」；work from home 是「在家工作」。"
+    },
+    {
+      "id": "conversation:2026-11-07-evening:line:what-sounds-good-for-dinner-i-m-open-to-anything",
+      "category": "conversation",
+      "date": "2026-11-07-evening",
+      "section": "line",
+      "en": "What sounds good for dinner? I'm open to anything.",
+      "zh": "晚餐想吃什麼？我什麼都行。",
+      "ord": 0,
+      "note": "What sounds good 是問「想吃什麼／哪個聽起來不錯」；I'm open to anything 是「我都可以／沒意見」。"
+    },
+    {
+      "id": "conversation:2026-11-07-evening:line:want-to-take-a-drive-and-watch-the-sunset",
+      "category": "conversation",
+      "date": "2026-11-07-evening",
+      "section": "line",
+      "en": "Want to take a drive and watch the sunset?",
+      "zh": "要不要開車出去看日落？",
+      "ord": 1,
+      "note": "take a drive 是「開車兜風」；watch the sunset 是看日落，週末傍晚很常聽到。"
+    },
+    {
+      "id": "conversation:2026-11-07-evening:line:i-already-showered-i-m-not-going-back-out-tonigh",
+      "category": "conversation",
+      "date": "2026-11-07-evening",
+      "section": "line",
+      "en": "I already showered. I'm not going back out tonight.",
+      "zh": "我已經洗過澡了，今晚不打算再出門。",
+      "ord": 2,
+      "note": "going back out 是「再出門」；美國人常拿「洗完澡」當今晚待在家的理由。"
+    },
+    {
+      "id": "conversation:2026-11-07-evening:line:can-you-pass-the-remote-i-can-t-find-anything-go",
+      "category": "conversation",
+      "date": "2026-11-07-evening",
+      "section": "line",
+      "en": "Can you pass the remote? I can't find anything good.",
+      "zh": "可以把遙控器遞給我嗎？我找不到好看的節目。",
+      "ord": 3,
+      "note": "pass the remote = 把遙控器遞給我；can't find anything good 指電視／串流找不到好看的。"
+    },
+    {
+      "id": "conversation:2026-11-07-evening:line:let-s-make-sunday-a-no-plans-day",
+      "category": "conversation",
+      "date": "2026-11-07-evening",
+      "section": "line",
+      "en": "Let's make Sunday a no-plans day.",
+      "zh": "我們把星期天訂成什麼都不安排的一天吧。",
+      "ord": 4,
+      "note": "a no-plans day 是口語「什麼都不排程的一天」，週末晚上決定明天放空很常見。"
+    },
+    {
+      "id": "conversation:2026-11-07:line:rise-and-shine-coffee-s-ready-if-you-want-some",
+      "category": "conversation",
+      "date": "2026-11-07",
+      "section": "line",
+      "en": "Rise and shine! Coffee's ready if you want some.",
+      "zh": "起床囉！咖啡好了，想喝就來拿。",
+      "ord": 0,
+      "note": "Rise and shine 是叫醒別人時的輕鬆說法，像「該起床了」；Coffee's ready 是「咖啡好了」。"
+    },
+    {
+      "id": "conversation:2026-11-07:line:could-i-get-an-avocado-toast-and-an-iced-america",
+      "category": "conversation",
+      "date": "2026-11-07",
+      "section": "line",
+      "en": "Could I get an avocado toast and an iced Americano?",
+      "zh": "可以給我一份酪梨吐司和一杯冰美式嗎？",
+      "ord": 1,
+      "note": "avocado toast 是近年美式早午餐很常見的「酪梨吐司」；iced Americano 是「冰美式」。"
+    },
+    {
+      "id": "conversation:2026-11-07:line:there-s-a-new-caf-that-just-opened-want-to-check",
+      "category": "conversation",
+      "date": "2026-11-07",
+      "section": "line",
+      "en": "There's a new café that just opened. Want to check it out?",
+      "zh": "附近新開了一間咖啡店，要不要去看看？",
+      "ord": 2,
+      "note": "check it out 是口語「去看看／試試看」，邀人一起探索新地方很常用。"
+    },
+    {
+      "id": "conversation:2026-11-07:line:i-slept-in-for-once-it-felt-amazing",
+      "category": "conversation",
+      "date": "2026-11-07",
+      "section": "line",
+      "en": "I slept in for once. It felt amazing.",
+      "zh": "我難得睡到自然醒，感覺超棒。",
+      "ord": 3,
+      "note": "sleep in 是「睡過頭／故意晚起」；for once 是「難得一次」。"
+    },
+    {
+      "id": "conversation:2026-11-07:line:don-t-forget-your-umbrella-it-looks-like-rain-la",
+      "category": "conversation",
+      "date": "2026-11-07",
+      "section": "line",
+      "en": "Don't forget your umbrella. It looks like rain later.",
+      "zh": "別忘了帶傘，看起來等一下會下雨。",
+      "ord": 4,
+      "note": "It looks like rain 是「看起來要下雨了」，美式口語預測天氣很自然。"
+    },
+    {
+      "id": "conversation:2026-11-08:line:i-m-thinking-of-going-for-a-hike-this-morning-wa",
+      "category": "conversation",
+      "date": "2026-11-08",
+      "section": "line",
+      "en": "I'm thinking of going for a hike this morning. Want to tag along?",
+      "zh": "我早上想去爬個山，要不要一起來？",
+      "ord": 0,
+      "note": "tag along 是「跟著一起去」，邀朋友加入行程時很常用，語氣很隨意。"
+    },
+    {
+      "id": "conversation:2026-11-08:line:could-i-get-a-toasted-bagel-with-cream-cheese-pl",
+      "category": "conversation",
+      "date": "2026-11-08",
+      "section": "line",
+      "en": "Could I get a toasted bagel with cream cheese, please?",
+      "zh": "可以給我一個烤過的貝果，抹奶油乳酪嗎？",
+      "ord": 1,
+      "note": "bagel with cream cheese 是美國超經典的早餐；toasted 是「烤過的」。"
+    },
+    {
+      "id": "conversation:2026-11-08:line:let-s-take-it-easy-today-no-alarms-no-rush",
+      "category": "conversation",
+      "date": "2026-11-08",
+      "section": "line",
+      "en": "Let's take it easy today. No alarms, no rush.",
+      "zh": "今天就放輕鬆吧，不設鬧鐘、不趕時間。",
+      "ord": 2,
+      "note": "take it easy 是「放輕鬆、慢慢來」，週末很適合說。"
+    },
+    {
+      "id": "conversation:2026-11-08:line:i-m-just-going-to-do-some-laundry-and-tidy-up-a-",
+      "category": "conversation",
+      "date": "2026-11-08",
+      "section": "line",
+      "en": "I'm just going to do some laundry and tidy up a bit.",
+      "zh": "我只是要洗個衣服、稍微整理一下。",
+      "ord": 3,
+      "note": "do laundry 是「洗衣服」；tidy up 是「收拾、整理」。"
+    },
+    {
+      "id": "conversation:2026-11-08:line:sounds-like-fun-keep-me-posted",
+      "category": "conversation",
+      "date": "2026-11-08",
+      "section": "line",
+      "en": "Sounds like fun! Keep me posted.",
+      "zh": "聽起來很好玩！有消息再跟我說。",
+      "ord": 4,
+      "note": "keep me posted 是「隨時告訴我最新狀況」，比 tell me 更口語自然。"
+    },
+    {
+      "id": "conversation:2026-11-09:line:happy-monday-how-was-your-weekend",
+      "category": "conversation",
+      "date": "2026-11-09",
+      "section": "line",
+      "en": "Happy Monday! How was your weekend?",
+      "zh": "星期一快樂！週末過得如何？",
+      "ord": 0,
+      "note": "週一早上同事間最常見的開場問候。"
+    },
+    {
+      "id": "conversation:2026-11-09:line:i-m-swamped-at-work-this-week-can-we-catch-up-la",
+      "category": "conversation",
+      "date": "2026-11-09",
+      "section": "line",
+      "en": "I'm swamped at work this week. Can we catch up later?",
+      "zh": "我這週工作忙翻了，我們晚點再聊好嗎？",
+      "ord": 1,
+      "note": "swamped 是「忙得不可開交」；catch up 是「敘舊、聊聊近況」。"
+    },
+    {
+      "id": "conversation:2026-11-09:line:do-you-mind-if-i-sit-here",
+      "category": "conversation",
+      "date": "2026-11-09",
+      "section": "line",
+      "en": "Do you mind if I sit here?",
+      "zh": "你介意我坐這裡嗎？",
+      "ord": 2,
+      "note": "回答「不介意」要說 Not at all，而不是 Yes。"
+    },
+    {
+      "id": "conversation:2026-11-09:line:i-ll-have-the-grilled-chicken-salad-and-dressing",
+      "category": "conversation",
+      "date": "2026-11-09",
+      "section": "line",
+      "en": "I'll have the grilled chicken salad, and dressing on the side, please.",
+      "zh": "我要烤雞沙拉，醬料另外放旁邊，謝謝。",
+      "ord": 3,
+      "note": "on the side 是「另外附上」，點餐很實用。"
+    },
+    {
+      "id": "conversation:2026-11-09:line:no-worries-take-your-time-i-m-in-no-hurry",
+      "category": "conversation",
+      "date": "2026-11-09",
+      "section": "line",
+      "en": "No worries, take your time. I'm in no hurry.",
+      "zh": "沒關係，慢慢來，我不趕。",
+      "ord": 4,
+      "note": "No worries 是「別擔心、沒關係」，很口語。"
+    },
+    {
+      "id": "conversation:2026-11-10:line:how-s-your-tuesday-treating-you",
+      "category": "conversation",
+      "date": "2026-11-10",
+      "section": "line",
+      "en": "How's your Tuesday treating you?",
+      "zh": "你的星期二過得還順利嗎？",
+      "ord": 0,
+      "note": "treat 在這裡是「對待」，是輕鬆的打招呼說法。"
+    },
+    {
+      "id": "conversation:2026-11-10:line:i-m-running-on-fumes-today-i-barely-slept-last-n",
+      "category": "conversation",
+      "date": "2026-11-10",
+      "section": "line",
+      "en": "I'm running on fumes today. I barely slept last night.",
+      "zh": "我今天快撐不住了，昨晚幾乎沒睡。",
+      "ord": 1,
+      "note": "running on fumes 是「靠最後一點力氣硬撐」，原指油快用完。"
+    },
+    {
+      "id": "conversation:2026-11-10:line:could-i-get-a-medium-hot-latte-with-oat-milk-ple",
+      "category": "conversation",
+      "date": "2026-11-10",
+      "section": "line",
+      "en": "Could I get a medium hot latte with oat milk, please?",
+      "zh": "請給我一杯中杯熱拿鐵，用燕麥奶。",
+      "ord": 2,
+      "note": "點咖啡時可加 with oat milk / almond milk 換奶類。"
+    },
+    {
+      "id": "conversation:2026-11-10:line:heads-up-the-meeting-got-moved-to-three-o-clock",
+      "category": "conversation",
+      "date": "2026-11-10",
+      "section": "line",
+      "en": "Heads up, the meeting got moved to three o'clock.",
+      "zh": "先提醒你一下，會議改到三點了。",
+      "ord": 3,
+      "note": "Heads up 是「提醒、先知會一聲」，工作中很常用。"
+    },
+    {
+      "id": "conversation:2026-11-10:line:i-couldn-t-have-done-it-without-you-thanks-a-mil",
+      "category": "conversation",
+      "date": "2026-11-10",
+      "section": "line",
+      "en": "I couldn't have done it without you. Thanks a million!",
+      "zh": "沒有你我做不到，真的太感謝了！",
+      "ord": 4,
+      "note": "Thanks a million 是「萬分感謝」，語氣親切。"
+    },
+    {
+      "id": "conversation:2026-11-11:line:long-time-no-see-how-have-you-been",
+      "category": "conversation",
+      "date": "2026-11-11",
+      "section": "line",
+      "en": "Long time no see! How have you been?",
+      "zh": "好久不見！你最近好嗎？",
+      "ord": 0,
+      "note": "Long time no see 是很口語的「好久不見」。"
+    },
+    {
+      "id": "conversation:2026-11-11:line:i-m-swamped-at-work-this-week-but-it-should-calm",
+      "category": "conversation",
+      "date": "2026-11-11",
+      "section": "line",
+      "en": "I'm swamped at work this week, but it should calm down soon.",
+      "zh": "我這週工作忙翻了，不過應該很快就會緩下來。",
+      "ord": 1,
+      "note": "swamped 是「被工作淹沒、忙翻了」。"
+    },
+    {
+      "id": "conversation:2026-11-11:line:do-you-want-to-grab-lunch-together-on-friday",
+      "category": "conversation",
+      "date": "2026-11-11",
+      "section": "line",
+      "en": "Do you want to grab lunch together on Friday?",
+      "zh": "星期五要不要一起吃個午餐？",
+      "ord": 2,
+      "note": "grab lunch 是「隨意去吃個飯」，語氣輕鬆。"
+    },
+    {
+      "id": "conversation:2026-11-11:line:no-worries-take-your-time-i-m-not-in-a-rush",
+      "category": "conversation",
+      "date": "2026-11-11",
+      "section": "line",
+      "en": "No worries, take your time. I'm not in a rush.",
+      "zh": "別擔心，慢慢來，我不趕。",
+      "ord": 3,
+      "note": "No worries 表示「沒關係、不用擔心」。"
+    },
+    {
+      "id": "conversation:2026-11-11:line:that-s-a-bummer-i-was-really-looking-forward-to-",
+      "category": "conversation",
+      "date": "2026-11-11",
+      "section": "line",
+      "en": "That's a bummer. I was really looking forward to it.",
+      "zh": "真掃興，我本來好期待的。",
+      "ord": 4,
+      "note": "bummer 指「令人失望的事」，是口語用法。"
+    },
+    {
+      "id": "conversation:2026-11-12:line:do-you-have-a-minute-i-wanted-to-ask-you-somethi",
+      "category": "conversation",
+      "date": "2026-11-12",
+      "section": "line",
+      "en": "Do you have a minute? I wanted to ask you something.",
+      "zh": "你有空嗎？我想問你一件事。",
+      "ord": 0,
+      "note": "Do you have a minute? 是開口請對方撥空的客氣說法。"
+    },
+    {
+      "id": "conversation:2026-11-12:line:i-m-up-for-anything-you-pick-the-place",
+      "category": "conversation",
+      "date": "2026-11-12",
+      "section": "line",
+      "en": "I'm up for anything. You pick the place.",
+      "zh": "我都可以，你來挑地方。",
+      "ord": 1,
+      "note": "I'm up for anything 是「我都行、都有興趣」。"
+    },
+    {
+      "id": "conversation:2026-11-12:line:let-me-know-if-anything-changes-and-we-ll-figure",
+      "category": "conversation",
+      "date": "2026-11-12",
+      "section": "line",
+      "en": "Let me know if anything changes and we'll figure it out.",
+      "zh": "如果有變動再告訴我，我們再想辦法。",
+      "ord": 2,
+      "note": "figure it out 是「想辦法解決」。"
+    },
+    {
+      "id": "conversation:2026-11-12:line:i-m-running-a-little-behind-can-we-push-the-meet",
+      "category": "conversation",
+      "date": "2026-11-12",
+      "section": "line",
+      "en": "I'm running a little behind. Can we push the meeting back fifteen minutes?",
+      "zh": "我會晚一點到。會議可以延後十五分鐘嗎？",
+      "ord": 3,
+      "note": "push back 是「往後延」；run behind 是「進度落後、晚到」。"
+    },
+    {
+      "id": "conversation:2026-11-12:line:you-re-kidding-that-s-amazing-news",
+      "category": "conversation",
+      "date": "2026-11-12",
+      "section": "line",
+      "en": "You're kidding! That's amazing news!",
+      "zh": "你開玩笑吧！這消息太棒了！",
+      "ord": 4,
+      "note": "You're kidding 表示驚訝，不是真的說對方開玩笑。"
+    },
+    {
+      "id": "conversation:2026-11-13:line:happy-friday-any-plans-for-the-weekend",
+      "category": "conversation",
+      "date": "2026-11-13",
+      "section": "line",
+      "en": "Happy Friday! Any plans for the weekend?",
+      "zh": "星期五快樂！週末有什麼計畫嗎？",
+      "ord": 0,
+      "note": "Any plans for...? 是閒聊時最常見的開場問句。"
+    },
+    {
+      "id": "conversation:2026-11-13:line:i-m-dead-tired-i-can-t-wait-to-crash-on-the-couc",
+      "category": "conversation",
+      "date": "2026-11-13",
+      "section": "line",
+      "en": "I'm dead tired. I can't wait to crash on the couch.",
+      "zh": "我累死了，等不及要癱在沙發上。",
+      "ord": 1,
+      "note": "dead tired 是「累翻了」；crash 在這裡是「倒下休息」。"
+    },
+    {
+      "id": "conversation:2026-11-13:line:why-don-t-we-play-it-safe-and-book-a-table-ahead",
+      "category": "conversation",
+      "date": "2026-11-13",
+      "section": "line",
+      "en": "Why don't we play it safe and book a table ahead of time?",
+      "zh": "我們何不保險一點，先訂位？",
+      "ord": 2,
+      "note": "play it safe 是「求穩、不冒險」。"
+    },
+    {
+      "id": "conversation:2026-11-13:line:thanks-for-having-me-i-had-a-great-time-tonight",
+      "category": "conversation",
+      "date": "2026-11-13",
+      "section": "line",
+      "en": "Thanks for having me. I had a great time tonight.",
+      "zh": "謝謝你的招待，今晚我玩得很開心。",
+      "ord": 3,
+      "note": "Thanks for having me 是受邀作客後的客氣說法。"
+    },
+    {
+      "id": "conversation:2026-11-13:line:drive-safe-and-text-me-when-you-get-there",
+      "category": "conversation",
+      "date": "2026-11-13",
+      "section": "line",
+      "en": "Drive safe, and text me when you get there.",
+      "zh": "路上小心，到了傳訊息給我。",
+      "ord": 4,
+      "note": "Drive safe 是口語的「開車小心」。"
+    },
+    {
+      "id": "conversation:2026-11-14-evening:line:any-big-plans-for-tonight",
+      "category": "conversation",
+      "date": "2026-11-14-evening",
+      "section": "line",
+      "en": "Any big plans for tonight?",
+      "zh": "今晚有什麼大計畫嗎？",
+      "ord": 0,
+      "note": "週末晚上常見的閒聊開場。"
+    },
+    {
+      "id": "conversation:2026-11-14-evening:line:i-m-craving-pizza-are-you-in",
+      "category": "conversation",
+      "date": "2026-11-14-evening",
+      "section": "line",
+      "en": "I'm craving pizza. Are you in?",
+      "zh": "我好想吃披薩，你要一起嗎？",
+      "ord": 1,
+      "note": "be in = 參加、算我一份；craving = 很想吃。"
+    },
+    {
+      "id": "conversation:2026-11-14-evening:line:let-s-binge-watch-something-tonight",
+      "category": "conversation",
+      "date": "2026-11-14-evening",
+      "section": "line",
+      "en": "Let's binge-watch something tonight.",
+      "zh": "今晚來追個劇吧。",
+      "ord": 2,
+      "note": "binge-watch = 一口氣連續看很多集。"
+    },
+    {
+      "id": "conversation:2026-11-14-evening:line:sorry-i-m-late-traffic-was-a-nightmare",
+      "category": "conversation",
+      "date": "2026-11-14-evening",
+      "section": "line",
+      "en": "Sorry I'm late. Traffic was a nightmare.",
+      "zh": "抱歉我遲到了，塞車塞得超誇張。",
+      "ord": 3,
+      "note": "a nightmare 形容事情糟透了。"
+    },
+    {
+      "id": "conversation:2026-11-14-evening:line:keep-me-posted-okay",
+      "category": "conversation",
+      "date": "2026-11-14-evening",
+      "section": "line",
+      "en": "Keep me posted, okay?",
+      "zh": "有消息要告訴我喔。",
+      "ord": 4,
+      "note": "keep someone posted = 隨時讓某人知道最新進度。"
+    },
+    {
+      "id": "conversation:2026-11-14:line:what-have-you-been-up-to-lately",
+      "category": "conversation",
+      "date": "2026-11-14",
+      "section": "line",
+      "en": "What have you been up to lately?",
+      "zh": "你最近都在忙些什麼？",
+      "ord": 0,
+      "note": "What have you been up to 是朋友間關心近況的常見問法。"
+    },
+    {
+      "id": "conversation:2026-11-14:line:let-s-grab-a-bite-after-work-my-treat",
+      "category": "conversation",
+      "date": "2026-11-14",
+      "section": "line",
+      "en": "Let's grab a bite after work. My treat!",
+      "zh": "下班後去吃點東西吧，我請客！",
+      "ord": 1,
+      "note": "grab a bite 是「隨便吃點東西」；my treat 是「我請客」。"
+    },
+    {
+      "id": "conversation:2026-11-14:line:could-i-get-a-medium-latte-with-oat-milk-please",
+      "category": "conversation",
+      "date": "2026-11-14",
+      "section": "line",
+      "en": "Could I get a medium latte with oat milk, please?",
+      "zh": "請給我一杯中杯燕麥奶拿鐵，謝謝。",
+      "ord": 2,
+      "note": "Could I get...? 是點餐最自然的說法。"
+    },
+    {
+      "id": "conversation:2026-11-14:line:i-ll-get-back-to-you-by-the-end-of-the-day",
+      "category": "conversation",
+      "date": "2026-11-14",
+      "section": "line",
+      "en": "I'll get back to you by the end of the day.",
+      "zh": "我今天下班前回覆你。",
+      "ord": 3,
+      "note": "get back to you 是「晚點回覆你」，職場常用。"
+    },
+    {
+      "id": "conversation:2026-11-14:line:no-way-that-s-awesome-news",
+      "category": "conversation",
+      "date": "2026-11-14",
+      "section": "line",
+      "en": "No way! That's awesome news!",
+      "zh": "不會吧！這消息太棒了！",
+      "ord": 4,
+      "note": "No way! 表示驚訝，可以是好的或壞的意外。"
+    },
+    {
+      "id": "conversation:2026-11-15:line:how-was-your-weekend",
+      "category": "conversation",
+      "date": "2026-11-15",
+      "section": "line",
+      "en": "How was your weekend?",
+      "zh": "你週末過得如何？",
+      "ord": 0,
+      "note": "週一見面最常見的寒暄。"
+    },
+    {
+      "id": "conversation:2026-11-15:line:i-m-running-a-little-late-be-there-in-ten",
+      "category": "conversation",
+      "date": "2026-11-15",
+      "section": "line",
+      "en": "I'm running a little late. Be there in ten!",
+      "zh": "我會晚一點到，十分鐘後到！",
+      "ord": 1,
+      "note": "running late 是「會遲到」；Be there in ten 是口語省略。"
+    },
+    {
+      "id": "conversation:2026-11-15:line:i-m-starving-what-are-you-in-the-mood-for",
+      "category": "conversation",
+      "date": "2026-11-15",
+      "section": "line",
+      "en": "I'm starving. What are you in the mood for?",
+      "zh": "我餓死了。你想吃什麼？",
+      "ord": 2,
+      "note": "starving 是「超餓」；in the mood for 是「想要…的心情」。"
+    },
+    {
+      "id": "conversation:2026-11-15:line:let-me-know-if-you-need-anything",
+      "category": "conversation",
+      "date": "2026-11-15",
+      "section": "line",
+      "en": "Let me know if you need anything.",
+      "zh": "需要什麼就跟我說。",
+      "ord": 3,
+      "note": "友善又不強迫的客套話。"
+    },
+    {
+      "id": "conversation:2026-11-15:line:don-t-worry-about-it-it-s-no-big-deal",
+      "category": "conversation",
+      "date": "2026-11-15",
+      "section": "line",
+      "en": "Don't worry about it. It's no big deal.",
+      "zh": "別擔心，沒什麼大不了。",
+      "ord": 4,
+      "note": "no big deal 用來安撫對方或表示不介意。"
+    },
+    {
+      "id": "conversation:2026-11-16:line:ugh-i-can-t-believe-it-s-monday-already",
+      "category": "conversation",
+      "date": "2026-11-16",
+      "section": "line",
+      "en": "Ugh, I can't believe it's Monday already.",
+      "zh": "唉，真不敢相信已經星期一了。",
+      "ord": 0,
+      "note": "Ugh 表示無奈、厭煩的語氣詞。"
+    },
+    {
+      "id": "conversation:2026-11-16:line:do-you-want-to-split-an-appetizer",
+      "category": "conversation",
+      "date": "2026-11-16",
+      "section": "line",
+      "en": "Do you want to split an appetizer?",
+      "zh": "你想一起分一份開胃菜嗎？",
+      "ord": 1,
+      "note": "split 是「分著吃／分攤」，點餐時很常用。"
+    },
+    {
+      "id": "conversation:2026-11-16:line:i-ll-be-right-back-i-need-to-grab-something-from",
+      "category": "conversation",
+      "date": "2026-11-16",
+      "section": "line",
+      "en": "I'll be right back. I need to grab something from my car.",
+      "zh": "我馬上回來，我要去車上拿個東西。",
+      "ord": 2,
+      "note": "grab 在口語中是「快速拿／去弄」的意思。"
+    },
+    {
+      "id": "conversation:2026-11-16:line:sorry-to-keep-you-waiting-thanks-for-your-patien",
+      "category": "conversation",
+      "date": "2026-11-16",
+      "section": "line",
+      "en": "Sorry to keep you waiting. Thanks for your patience.",
+      "zh": "抱歉讓你久等了，謝謝你的耐心。",
+      "ord": 3,
+      "note": "客服與職場常用的禮貌說法。"
+    },
+    {
+      "id": "conversation:2026-11-16:line:that-s-the-last-thing-i-expected-i-m-speechless",
+      "category": "conversation",
+      "date": "2026-11-16",
+      "section": "line",
+      "en": "That's the last thing I expected. I'm speechless!",
+      "zh": "這完全出乎我意料，我說不出話來了！",
+      "ord": 4,
+      "note": "the last thing I expected 是「最意想不到的事」；speechless 是驚訝到說不出話。"
+    },
+    {
+      "id": "conversation:2026-11-17:line:hey-how-s-your-week-going-so-far",
+      "category": "conversation",
+      "date": "2026-11-17",
+      "section": "line",
+      "en": "Hey, how's your week going so far?",
+      "zh": "嘿，你這週到目前過得怎麼樣？",
+      "ord": 0,
+      "note": "熟人間的開場小聊。"
+    },
+    {
+      "id": "conversation:2026-11-17:line:let-s-grab-lunch-sometime-this-week",
+      "category": "conversation",
+      "date": "2026-11-17",
+      "section": "line",
+      "en": "Let's grab lunch sometime this week.",
+      "zh": "這週找個時間一起吃午餐吧。",
+      "ord": 1,
+      "note": "grab lunch 是「簡單吃個飯」，語氣輕鬆。"
+    },
+    {
+      "id": "conversation:2026-11-17:line:i-m-swamped-at-work-right-now",
+      "category": "conversation",
+      "date": "2026-11-17",
+      "section": "line",
+      "en": "I'm swamped at work right now.",
+      "zh": "我現在工作忙翻了。",
+      "ord": 2,
+      "note": "swamped 原意是被淹沒，口語指忙不過來。"
+    },
+    {
+      "id": "conversation:2026-11-17:line:could-you-give-me-a-rain-check",
+      "category": "conversation",
+      "date": "2026-11-17",
+      "section": "line",
+      "en": "Could you give me a rain check?",
+      "zh": "可以改天再約嗎？",
+      "ord": 3,
+      "note": "rain check 是「改天再約」的慣用語，源自棒球賽因雨延期的票。"
+    },
+    {
+      "id": "conversation:2026-11-17:line:no-worries-take-your-time",
+      "category": "conversation",
+      "date": "2026-11-17",
+      "section": "line",
+      "en": "No worries, take your time.",
+      "zh": "別擔心，慢慢來。",
+      "ord": 4,
+      "note": "No worries 是「沒關係」的常用回應。"
+    },
+    {
+      "id": "conversation:2026-11-18:line:hey-you-got-a-sec-i-need-a-second-pair-of-eyes-o",
+      "category": "conversation",
+      "date": "2026-11-18",
+      "section": "line",
+      "en": "Hey, you got a sec? I need a second pair of eyes on this.",
+      "zh": "嘿,你有空嗎?我想請你幫我看一下這個。",
+      "ord": 0,
+      "note": "a second pair of eyes = 請別人幫忙檢查;you got a sec? 是 do you have a second? 的口語說法。"
+    },
+    {
+      "id": "conversation:2026-11-18:line:i-ll-have-what-she-s-having",
+      "category": "conversation",
+      "date": "2026-11-18",
+      "section": "line",
+      "en": "I'll have what she's having.",
+      "zh": "我要跟她點一樣的。",
+      "ord": 1,
+      "note": "點餐時很常用,也是電影《當哈利碰上莎莉》的名句。"
+    },
+    {
+      "id": "conversation:2026-11-18:line:don-t-sweat-it-it-happens-to-everyone",
+      "category": "conversation",
+      "date": "2026-11-18",
+      "section": "line",
+      "en": "Don't sweat it. It happens to everyone.",
+      "zh": "別放在心上,每個人都會碰到。",
+      "ord": 2,
+      "note": "sweat it = 為小事煩惱,don't sweat it 是安慰人的慣用語。"
+    },
+    {
+      "id": "conversation:2026-11-18:line:let-s-call-it-a-day-i-m-beat",
+      "category": "conversation",
+      "date": "2026-11-18",
+      "section": "line",
+      "en": "Let's call it a day. I'm beat.",
+      "zh": "今天就到這裡吧,我累癱了。",
+      "ord": 3,
+      "note": "call it a day = 收工;beat = 非常累。"
+    },
+    {
+      "id": "conversation:2026-11-18:line:what-do-you-say-we-order-takeout-tonight",
+      "category": "conversation",
+      "date": "2026-11-18",
+      "section": "line",
+      "en": "What do you say we order takeout tonight?",
+      "zh": "我們今晚叫外賣好不好?",
+      "ord": 4,
+      "note": "What do you say...? 用來委婉提議。"
+    },
+    {
+      "id": "conversation:2026-11-19:line:hey-what-s-new-anything-fun-this-week",
+      "category": "conversation",
+      "date": "2026-11-19",
+      "section": "line",
+      "en": "Hey, what's new? Anything fun this week?",
+      "zh": "嘿,有什麼新鮮事嗎?這週有什麼好玩的?",
+      "ord": 0,
+      "note": "What's new? 是輕鬆的問候,等於 How are things?"
+    },
+    {
+      "id": "conversation:2026-11-19:line:i-m-running-a-little-late-be-there-in-ten",
+      "category": "conversation",
+      "date": "2026-11-19",
+      "section": "line",
+      "en": "I'm running a little late. Be there in ten.",
+      "zh": "我會晚一點到,十分鐘後到。",
+      "ord": 1,
+      "note": "running late = 快遲到了;Be there in ten 是省略說法。"
+    },
+    {
+      "id": "conversation:2026-11-19:line:could-i-get-a-refill-please",
+      "category": "conversation",
+      "date": "2026-11-19",
+      "section": "line",
+      "en": "Could I get a refill, please?",
+      "zh": "可以幫我續杯嗎?",
+      "ord": 2,
+      "note": "refill = 續杯,餐廳咖啡、飲料常用。"
+    },
+    {
+      "id": "conversation:2026-11-19:line:that-totally-slipped-my-mind-sorry-about-that",
+      "category": "conversation",
+      "date": "2026-11-19",
+      "section": "line",
+      "en": "That totally slipped my mind. Sorry about that!",
+      "zh": "我完全忘了,抱歉!",
+      "ord": 3,
+      "note": "slip one's mind = 忘記、一時沒想到。"
+    },
+    {
+      "id": "conversation:2026-11-19:line:let-me-know-if-anything-changes",
+      "category": "conversation",
+      "date": "2026-11-19",
+      "section": "line",
+      "en": "Let me know if anything changes.",
+      "zh": "如果有任何變動請告訴我。",
+      "ord": 4,
+      "note": "工作與約會都很常用的收尾句。"
+    },
+    {
+      "id": "conversation:2026-11-20:line:i-m-swamped-at-work-this-week-but-let-s-catch-up",
+      "category": "conversation",
+      "date": "2026-11-20",
+      "section": "line",
+      "en": "I'm swamped at work this week, but let's catch up soon.",
+      "zh": "我這週工作忙翻了,不過我們找時間聊聊吧。",
+      "ord": 0,
+      "note": "swamped = 忙得不可開交;catch up = 敘舊、聊近況。"
+    },
+    {
+      "id": "conversation:2026-11-20:line:is-this-seat-taken",
+      "category": "conversation",
+      "date": "2026-11-20",
+      "section": "line",
+      "en": "Is this seat taken?",
+      "zh": "這個位子有人坐嗎?",
+      "ord": 1,
+      "note": "入座前的禮貌問法,回 'Nope, it's all yours.'"
+    },
+    {
+      "id": "conversation:2026-11-20:line:i-ll-have-the-same-but-with-no-onions",
+      "category": "conversation",
+      "date": "2026-11-20",
+      "section": "line",
+      "en": "I'll have the same, but with no onions.",
+      "zh": "我要一樣的,但不要洋蔥。",
+      "ord": 2,
+      "note": "點餐時 the same 表示跟前面的人一樣。"
+    },
+    {
+      "id": "conversation:2026-11-20:line:sounds-like-a-plan-see-you-saturday",
+      "category": "conversation",
+      "date": "2026-11-20",
+      "section": "line",
+      "en": "Sounds like a plan. See you Saturday!",
+      "zh": "聽起來不錯,週六見!",
+      "ord": 3,
+      "note": "Sounds like a plan = 就這麼說定了。"
+    },
+    {
+      "id": "conversation:2026-11-20:line:heads-up-the-meeting-got-moved-to-three",
+      "category": "conversation",
+      "date": "2026-11-20",
+      "section": "line",
+      "en": "Heads up, the meeting got moved to three.",
+      "zh": "先跟你說一聲,會議改到三點了。",
+      "ord": 4,
+      "note": "Heads up = 事先提醒。"
+    },
+    {
+      "id": "conversation:2026-11-21:line:i-could-really-go-for-a-coffee-right-now",
+      "category": "conversation",
+      "date": "2026-11-21",
+      "section": "line",
+      "en": "I could really go for a coffee right now.",
+      "zh": "我現在超想來杯咖啡。",
+      "ord": 0,
+      "note": "go for = 很想要某物。"
+    },
+    {
+      "id": "conversation:2026-11-21:line:mind-if-i-squeeze-past-you",
+      "category": "conversation",
+      "date": "2026-11-21",
+      "section": "line",
+      "en": "Mind if I squeeze past you?",
+      "zh": "介意我從你旁邊擠過去嗎？",
+      "ord": 1,
+      "note": "Mind if I…? 是禮貌請求，回 \"Go ahead.\""
+    },
+    {
+      "id": "conversation:2026-11-21:line:could-you-bag-these-separately-please",
+      "category": "conversation",
+      "date": "2026-11-21",
+      "section": "line",
+      "en": "Could you bag these separately, please?",
+      "zh": "可以請你分開裝袋嗎？",
+      "ord": 2,
+      "note": "separately = 分開。"
+    },
+    {
+      "id": "conversation:2026-11-21:line:give-me-a-second-to-wrap-this-up-then-i-m-all-yo",
+      "category": "conversation",
+      "date": "2026-11-21",
+      "section": "line",
+      "en": "Give me a second to wrap this up, then I'm all yours.",
+      "zh": "讓我先把手邊的事收個尾，接著就交給你了。",
+      "ord": 3,
+      "note": "wrap up = 收尾、結束。"
+    },
+    {
+      "id": "conversation:2026-11-21:line:whenever-you-re-free-works-for-me",
+      "category": "conversation",
+      "date": "2026-11-21",
+      "section": "line",
+      "en": "Whenever you're free works for me.",
+      "zh": "你什麼時候有空都可以。",
+      "ord": 4,
+      "note": "works for me = 對我來說沒問題。"
+    },
+    {
+      "id": "conversation:2026-11-22:line:sorry-i-got-held-up-at-the-front-desk",
+      "category": "conversation",
+      "date": "2026-11-22",
+      "section": "line",
+      "en": "Sorry, I got held up at the front desk.",
+      "zh": "抱歉，我被櫃台那邊耽擱了。",
+      "ord": 0,
+      "note": "get held up = 被耽擱。"
+    },
+    {
+      "id": "conversation:2026-11-22:line:what-time-do-you-close-today",
+      "category": "conversation",
+      "date": "2026-11-22",
+      "section": "line",
+      "en": "What time do you close today?",
+      "zh": "你們今天幾點打烊？",
+      "ord": 1,
+      "note": "問商店或餐廳的打烊時間。"
+    },
+    {
+      "id": "conversation:2026-11-22:line:my-brain-is-fried-after-that-meeting",
+      "category": "conversation",
+      "date": "2026-11-22",
+      "section": "line",
+      "en": "My brain is fried after that meeting.",
+      "zh": "開完那個會，我腦子已經燒焦了。",
+      "ord": 2,
+      "note": "fried = 累到轉不動。"
+    },
+    {
+      "id": "conversation:2026-11-22:line:could-you-keep-an-eye-on-my-bag-for-a-minute",
+      "category": "conversation",
+      "date": "2026-11-22",
+      "section": "line",
+      "en": "Could you keep an eye on my bag for a minute?",
+      "zh": "可以幫忙看一下我的包包嗎？",
+      "ord": 3,
+      "note": "keep an eye on = 幫忙照看。"
+    },
+    {
+      "id": "conversation:2026-11-22:line:that-s-a-load-off-my-mind",
+      "category": "conversation",
+      "date": "2026-11-22",
+      "section": "line",
+      "en": "That's a load off my mind.",
+      "zh": "這下我心裡的大石頭放下了。",
+      "ord": 4,
+      "note": "a load off my mind = 如釋重負。"
+    },
+    {
+      "id": "conversation:2026-11-23:line:i-ll-loop-you-in-as-soon-as-i-hear-back",
+      "category": "conversation",
+      "date": "2026-11-23",
+      "section": "line",
+      "en": "I'll loop you in as soon as I hear back.",
+      "zh": "我一有消息就立刻讓你知道。",
+      "ord": 0,
+      "note": "loop someone in = 把某人拉進進度、同步給他。"
+    },
+    {
+      "id": "conversation:2026-11-23:line:do-you-happen-to-have-a-charger-i-could-borrow",
+      "category": "conversation",
+      "date": "2026-11-23",
+      "section": "line",
+      "en": "Do you happen to have a charger I could borrow?",
+      "zh": "你剛好有充電器可以借我嗎？",
+      "ord": 1,
+      "note": "Do you happen to… 是客氣的詢問方式。"
+    },
+    {
+      "id": "conversation:2026-11-23:line:let-s-pencil-it-in-for-next-week",
+      "category": "conversation",
+      "date": "2026-11-23",
+      "section": "line",
+      "en": "Let's pencil it in for next week.",
+      "zh": "我們先暫定下週吧。",
+      "ord": 2,
+      "note": "pencil in = 先暫定，之後可能再改。"
+    },
+    {
+      "id": "conversation:2026-11-23:line:could-i-get-a-receipt-with-that-please",
+      "category": "conversation",
+      "date": "2026-11-23",
+      "section": "line",
+      "en": "Could I get a receipt with that, please?",
+      "zh": "可以順便幫我開收據嗎？",
+      "ord": 3,
+      "note": "receipt = 收據。"
+    },
+    {
+      "id": "conversation:2026-11-23:line:i-m-good-either-way",
+      "category": "conversation",
+      "date": "2026-11-23",
+      "section": "line",
+      "en": "I'm good either way.",
+      "zh": "兩種都可以，我都行。",
+      "ord": 4,
+      "note": "either way = 兩種都行。"
+    },
+    {
+      "id": "conversation:2026-11-24:line:do-you-take-cash-or-is-it-card-only",
+      "category": "conversation",
+      "date": "2026-11-24",
+      "section": "line",
+      "en": "Do you take cash, or is it card only?",
+      "zh": "你們收現金，還是只能刷卡？",
+      "ord": 0,
+      "note": "card only = 只收信用卡。"
+    },
+    {
+      "id": "conversation:2026-11-24:line:could-you-point-me-toward-the-restroom",
+      "category": "conversation",
+      "date": "2026-11-24",
+      "section": "line",
+      "en": "Could you point me toward the restroom?",
+      "zh": "可以告訴我洗手間怎麼走嗎？",
+      "ord": 1,
+      "note": "point me toward = 幫我指個方向。"
+    },
+    {
+      "id": "conversation:2026-11-24:line:that-s-right-up-my-alley",
+      "category": "conversation",
+      "date": "2026-11-24",
+      "section": "line",
+      "en": "That's right up my alley.",
+      "zh": "這正是我的菜。",
+      "ord": 2,
+      "note": "right up my alley = 正好是我擅長或喜歡的。"
+    },
+    {
+      "id": "conversation:2026-11-24:line:do-you-have-this-in-a-smaller-size",
+      "category": "conversation",
+      "date": "2026-11-24",
+      "section": "line",
+      "en": "Do you have this in a smaller size?",
+      "zh": "這個有小一號的嗎？",
+      "ord": 3,
+      "note": "in a smaller size = 小一號的尺寸。"
+    },
+    {
+      "id": "conversation:2026-11-24:line:i-m-still-on-the-fence-about-it",
+      "category": "conversation",
+      "date": "2026-11-24",
+      "section": "line",
+      "en": "I'm still on the fence about it.",
+      "zh": "這件事我還在猶豫。",
+      "ord": 4,
+      "note": "on the fence = 還拿不定主意。"
+    },
+    {
+      "id": "conversation:2026-11-26:line:is-this-the-line-for-pharmacy-pickup",
+      "category": "conversation",
+      "date": "2026-11-26",
+      "section": "line",
+      "en": "Is this the line for pharmacy pickup?",
+      "zh": "這是藥局領藥的排隊隊伍嗎？",
+      "ord": 0,
+      "note": "pickup = 領取；美國藥局常分「交處方」和「領藥」兩個櫃台。"
+    },
+    {
+      "id": "conversation:2026-11-26:line:i-think-i-m-coming-down-with-something-my-throat",
+      "category": "conversation",
+      "date": "2026-11-26",
+      "section": "line",
+      "en": "I think I'm coming down with something. My throat's been scratchy all morning.",
+      "zh": "我好像快生病了，喉嚨整個早上都癢癢刺刺的。",
+      "ord": 1,
+      "note": "come down with something = 快要染上（感冒等小病）；scratchy = 喉嚨乾癢刺痛。"
+    },
+    {
+      "id": "conversation:2026-11-26:line:could-i-get-a-window-seat-if-there-s-one-still-a",
+      "category": "conversation",
+      "date": "2026-11-26",
+      "section": "line",
+      "en": "Could I get a window seat if there's one still available?",
+      "zh": "如果還有的話，可以給我靠窗的位子嗎？",
+      "ord": 2,
+      "note": "window seat 靠窗；aisle seat 靠走道。"
+    },
+    {
+      "id": "conversation:2026-11-26:line:my-flight-got-delayed-so-i-won-t-land-until-arou",
+      "category": "conversation",
+      "date": "2026-11-26",
+      "section": "line",
+      "en": "My flight got delayed, so I won't land until around midnight.",
+      "zh": "我的班機延誤了，所以大概半夜才會落地。",
+      "ord": 3,
+      "note": "not ... until = 直到…才。"
+    },
+    {
+      "id": "conversation:2026-11-26:line:would-you-mind-snapping-a-photo-of-us",
+      "category": "conversation",
+      "date": "2026-11-26",
+      "section": "line",
+      "en": "Would you mind snapping a photo of us?",
+      "zh": "可以麻煩你幫我們拍張照嗎？",
+      "ord": 4,
+      "note": "snap a photo = 隨手拍張照，比 take a photo 更口語。"
+    },
+    {
+      "id": "conversation:2026-11-26:line:is-breakfast-included-with-the-room",
+      "category": "conversation",
+      "date": "2026-11-26",
+      "section": "line",
+      "en": "Is breakfast included with the room?",
+      "zh": "房價有含早餐嗎？",
+      "ord": 5,
+      "note": "included with = 包含在…裡；訂飯店必問句。"
+    },
+    {
+      "id": "conversation:2026-11-26:line:hold-on-you-re-cutting-out-can-you-hear-me-now",
+      "category": "conversation",
+      "date": "2026-11-26",
+      "section": "line",
+      "en": "Hold on, you're cutting out. Can you hear me now?",
+      "zh": "等一下，你的聲音斷斷續續的。現在聽得到嗎？",
+      "ord": 6,
+      "note": "cut out = （電話、訊號）斷斷續續。"
+    },
+    {
+      "id": "conversation:2026-11-26:line:that-haircut-really-suits-you",
+      "category": "conversation",
+      "date": "2026-11-26",
+      "section": "line",
+      "en": "That haircut really suits you.",
+      "zh": "這個髮型真的很適合你。",
+      "ord": 7,
+      "note": "suit someone = 適合某人（衣服、髮型、顏色都可用）。"
+    },
+    {
+      "id": "conversation:2026-11-26:line:i-ve-been-meaning-to-start-working-out-again",
+      "category": "conversation",
+      "date": "2026-11-26",
+      "section": "line",
+      "en": "I've been meaning to start working out again.",
+      "zh": "我一直想重新開始運動。",
+      "ord": 8,
+      "note": "I've been meaning to... = 一直想做（但還沒做）；work out = 健身運動。"
+    },
+    {
+      "id": "conversation:2026-11-26:line:it-s-supposed-to-warm-up-by-the-weekend",
+      "category": "conversation",
+      "date": "2026-11-26",
+      "section": "line",
+      "en": "It's supposed to warm up by the weekend.",
+      "zh": "聽說到週末就會回暖了。",
+      "ord": 9,
+      "note": "be supposed to = 預計／照理說會；warm up = 天氣回暖。"
+    },
+    {
+      "id": "conversation:2026-11-27:line:do-you-guys-validate-parking",
+      "category": "conversation",
+      "date": "2026-11-27",
+      "section": "line",
+      "en": "Do you guys validate parking?",
+      "zh": "你們有提供停車折抵（蓋章認證）嗎？",
+      "ord": 0,
+      "note": "validate parking = 店家在停車票上蓋章或掃碼，讓你停車免費或打折；美國商場、餐廳很常見。"
+    },
+    {
+      "id": "conversation:2026-11-27:line:i-m-just-browsing-thanks-i-ll-holler-if-i-need-a",
+      "category": "conversation",
+      "date": "2026-11-27",
+      "section": "line",
+      "en": "I'm just browsing, thanks. I'll holler if I need anything.",
+      "zh": "我只是隨便看看，謝謝。需要什麼我再喊你。",
+      "ord": 1,
+      "note": "holler = 口語的「喊一聲、叫一下」，輕鬆友善的說法。"
+    },
+    {
+      "id": "conversation:2026-11-27:line:my-connecting-flight-got-bumped-to-tomorrow-so-i",
+      "category": "conversation",
+      "date": "2026-11-27",
+      "section": "line",
+      "en": "My connecting flight got bumped to tomorrow, so I'll need the room for one more night.",
+      "zh": "我的轉機航班被改到明天了，所以房間我需要再多住一晚。",
+      "ord": 2,
+      "note": "get bumped = 被（航空公司）改期或擠掉機位；connecting flight = 轉機航班。"
+    },
+    {
+      "id": "conversation:2026-11-27:line:could-you-hold-the-elevator-please",
+      "category": "conversation",
+      "date": "2026-11-27",
+      "section": "line",
+      "en": "Could you hold the elevator, please?",
+      "zh": "可以幫我按住電梯嗎？",
+      "ord": 3,
+      "note": "hold the elevator = 幫忙按住電梯門別讓它關。"
+    },
+    {
+      "id": "conversation:2026-11-27:line:honestly-that-meeting-could-ve-been-an-email",
+      "category": "conversation",
+      "date": "2026-11-27",
+      "section": "line",
+      "en": "Honestly, that meeting could've been an email.",
+      "zh": "老實說，那場會議用一封 email 就能解決了。",
+      "ord": 4,
+      "note": "美國職場常見的吐槽：會議內容根本不需要開會。"
+    },
+    {
+      "id": "conversation:2026-11-27:line:this-little-taco-place-is-a-hidden-gem",
+      "category": "conversation",
+      "date": "2026-11-27",
+      "section": "line",
+      "en": "This little taco place is a hidden gem.",
+      "zh": "這家小小的塔可店真是隱藏版好店。",
+      "ord": 5,
+      "note": "hidden gem = 隱藏的寶藏、內行人才知道的好地方。"
+    },
+    {
+      "id": "conversation:2026-11-27:line:do-i-need-an-appointment-or-do-you-take-walk-ins",
+      "category": "conversation",
+      "date": "2026-11-27",
+      "section": "line",
+      "en": "Do I need an appointment, or do you take walk-ins?",
+      "zh": "需要預約嗎？還是可以直接現場來？",
+      "ord": 6,
+      "note": "walk-in = 不預約直接上門的客人；理髮店、診所常用。"
+    },
+    {
+      "id": "conversation:2026-11-27:line:my-knee-s-been-acting-up-ever-since-i-started-jo",
+      "category": "conversation",
+      "date": "2026-11-27",
+      "section": "line",
+      "en": "My knee's been acting up ever since I started jogging.",
+      "zh": "自從我開始慢跑，膝蓋就一直不太對勁。",
+      "ord": 7,
+      "note": "act up = （身體部位或機器）出毛病、鬧脾氣。"
+    },
+    {
+      "id": "conversation:2026-11-27:line:can-you-text-me-the-address-i-m-terrible-with-di",
+      "category": "conversation",
+      "date": "2026-11-27",
+      "section": "line",
+      "en": "Can you text me the address? I'm terrible with directions.",
+      "zh": "可以把地址傳訊息給我嗎？我超級路痴。",
+      "ord": 8,
+      "note": "be terrible with directions = 很不會認路，等於「路痴」。"
+    },
+    {
+      "id": "conversation:2026-11-27:line:count-me-in-for-saturday-what-should-i-bring",
+      "category": "conversation",
+      "date": "2026-11-27",
+      "section": "line",
+      "en": "Count me in for Saturday. What should I bring?",
+      "zh": "星期六算我一份！我該帶什麼？",
+      "ord": 9,
+      "note": "Count me in = 算我一個、我要參加；相反是 Count me out。"
+    },
+    {
+      "id": "conversation:2026-11-28:line:i-locked-myself-out-of-my-apartment-do-you-know-",
+      "category": "conversation",
+      "date": "2026-11-28",
+      "section": "line",
+      "en": "I locked myself out of my apartment. Do you know a good locksmith around here?",
+      "zh": "我把自己鎖在公寓門外了。你知道這附近有不錯的鎖匠嗎？",
+      "ord": 0,
+      "note": "lock oneself out = 把自己鎖在門外（鑰匙忘在裡面）；locksmith = 鎖匠。"
+    },
+    {
+      "id": "conversation:2026-11-28:line:dibs-on-the-last-slice",
+      "category": "conversation",
+      "date": "2026-11-28",
+      "section": "line",
+      "en": "Dibs on the last slice!",
+      "zh": "最後一片（披薩）我先預訂了！",
+      "ord": 1,
+      "note": "dibs on… = 「…是我的！」先喊先贏，朋友間很常用的口語。"
+    },
+    {
+      "id": "conversation:2026-11-28:line:can-you-give-me-a-ballpark-figure-before-we-sign",
+      "category": "conversation",
+      "date": "2026-11-28",
+      "section": "line",
+      "en": "Can you give me a ballpark figure before we sign anything?",
+      "zh": "在我們簽約之前，可以先給我一個大概的數字嗎？",
+      "ord": 2,
+      "note": "ballpark figure = 粗略估計的數字，問價格或費用時超常用。"
+    },
+    {
+      "id": "conversation:2026-11-28:line:my-phone-s-at-two-percent-is-there-an-outlet-i-c",
+      "category": "conversation",
+      "date": "2026-11-28",
+      "section": "line",
+      "en": "My phone's at two percent. Is there an outlet I can use?",
+      "zh": "我的手機只剩 2% 的電了。這裡有插座可以用嗎？",
+      "ord": 3,
+      "note": "outlet = 美式「插座」（英式說 socket）；my phone's about to die 也是常見說法。"
+    },
+    {
+      "id": "conversation:2026-11-28:line:sorry-i-think-you-have-the-wrong-number",
+      "category": "conversation",
+      "date": "2026-11-28",
+      "section": "line",
+      "en": "Sorry, I think you have the wrong number.",
+      "zh": "不好意思，你應該是打錯電話了。",
+      "ord": 4,
+      "note": "接到打錯的電話時最自然的回法。"
+    },
+    {
+      "id": "conversation:2026-11-28:line:i-m-kind-of-a-picky-eater-so-i-ll-just-stick-wit",
+      "category": "conversation",
+      "date": "2026-11-28",
+      "section": "line",
+      "en": "I'm kind of a picky eater, so I'll just stick with the cheeseburger.",
+      "zh": "我有點挑食，所以我就點起司漢堡就好。",
+      "ord": 5,
+      "note": "picky eater = 挑食的人；stick with = 維持原本的選擇，不換。"
+    },
+    {
+      "id": "conversation:2026-11-28:line:could-you-gift-wrap-this-for-me-it-s-for-my-sist",
+      "category": "conversation",
+      "date": "2026-11-28",
+      "section": "line",
+      "en": "Could you gift-wrap this for me? It's for my sister's birthday.",
+      "zh": "可以幫我把這個包裝成禮物嗎？是要送我妹妹的生日禮物。",
+      "ord": 6,
+      "note": "gift-wrap = 包裝禮物；美國很多店會提供（有時要另外付費）。"
+    },
+    {
+      "id": "conversation:2026-11-28:line:can-you-send-me-a-calendar-invite-so-i-don-t-for",
+      "category": "conversation",
+      "date": "2026-11-28",
+      "section": "line",
+      "en": "Can you send me a calendar invite so I don't forget?",
+      "zh": "可以寄個行事曆邀請給我嗎？這樣我才不會忘記。",
+      "ord": 7,
+      "note": "calendar invite = 會議／行程的行事曆邀請，美國職場日常用語。"
+    },
+    {
+      "id": "conversation:2026-11-28:line:i-got-a-flat-tire-on-the-freeway-this-morning-wh",
+      "category": "conversation",
+      "date": "2026-11-28",
+      "section": "line",
+      "en": "I got a flat tire on the freeway this morning. What a way to start the day!",
+      "zh": "我今天早上在高速公路上爆胎了。這一天的開始還真「精彩」！",
+      "ord": 8,
+      "note": "flat tire = 爆胎、輪胎沒氣；What a way to start the day! = 帶點自嘲的反話。"
+    },
+    {
+      "id": "conversation:2026-11-28:line:it-s-freezing-out-there-so-make-sure-you-bundle-",
+      "category": "conversation",
+      "date": "2026-11-28",
+      "section": "line",
+      "en": "It's freezing out there, so make sure you bundle up.",
+      "zh": "外面超冷的，記得多穿一點、包緊一點。",
+      "ord": 9,
+      "note": "bundle up = 穿得暖暖的、層層包好，冬天美國人常這樣叮嚀。"
+    },
+    {
+      "id": "conversation:2026-11-29:line:i-m-all-turkeyed-out-can-we-do-something-light-f",
+      "category": "conversation",
+      "date": "2026-11-29",
+      "section": "line",
+      "en": "I'm all turkeyed out. Can we do something light for dinner tonight?",
+      "zh": "我火雞吃到怕了。今晚晚餐可以吃清淡一點嗎？",
+      "ord": 0,
+      "note": "turkeyed out = 感恩節後火雞吃太多、吃膩了的玩笑說法（「名詞+ed out」表示受夠了）。"
+    },
+    {
+      "id": "conversation:2026-11-29:line:did-you-score-any-good-deals-on-black-friday",
+      "category": "conversation",
+      "date": "2026-11-29",
+      "section": "line",
+      "en": "Did you score any good deals on Black Friday?",
+      "zh": "你黑色星期五有搶到什麼好康嗎？",
+      "ord": 1,
+      "note": "score a deal = 撿到便宜、搶到好價；score 在口語中常當「弄到、得到」。"
+    },
+    {
+      "id": "conversation:2026-11-29:line:can-i-return-this-without-a-receipt-it-was-a-gif",
+      "category": "conversation",
+      "date": "2026-11-29",
+      "section": "line",
+      "en": "Can I return this without a receipt? It was a gift.",
+      "zh": "沒有收據可以退貨嗎？這是別人送的禮物。",
+      "ord": 2
+    },
+    {
+      "id": "conversation:2026-11-29:line:the-dishwasher-s-making-a-weird-noise-again-coul",
+      "category": "conversation",
+      "date": "2026-11-29",
+      "section": "line",
+      "en": "The dishwasher's making a weird noise again. Could you take a look?",
+      "zh": "洗碗機又發出怪聲了。你可以幫忙看一下嗎？",
+      "ord": 3,
+      "note": "take a look = 看一看、檢查一下。"
+    },
+    {
+      "id": "conversation:2026-11-29:line:i-d-love-to-get-a-dog-but-i-m-not-sure-i-m-ready",
+      "category": "conversation",
+      "date": "2026-11-29",
+      "section": "line",
+      "en": "I'd love to get a dog, but I'm not sure I'm ready for that kind of commitment.",
+      "zh": "我很想養狗，但不確定自己準備好承擔那種責任了。",
+      "ord": 4,
+      "note": "commitment = 長期的承諾、責任。"
+    },
+    {
+      "id": "conversation:2026-11-29:line:do-you-mind-if-we-swing-by-the-post-office-on-th",
+      "category": "conversation",
+      "date": "2026-11-29",
+      "section": "line",
+      "en": "Do you mind if we swing by the post office on the way?",
+      "zh": "我們順路去一下郵局好嗎？",
+      "ord": 5,
+      "note": "swing by = 順道過去一下、短暫停留。"
+    },
+    {
+      "id": "conversation:2026-11-29:line:i-ve-looked-everywhere-for-my-keys-have-you-seen",
+      "category": "conversation",
+      "date": "2026-11-29",
+      "section": "line",
+      "en": "I've looked everywhere for my keys. Have you seen them?",
+      "zh": "我到處找我的鑰匙都找不到。你有看到嗎？",
+      "ord": 6
+    },
+    {
+      "id": "conversation:2026-11-29:line:the-wi-fi-keeps-dropping-i-m-going-to-restart-th",
+      "category": "conversation",
+      "date": "2026-11-29",
+      "section": "line",
+      "en": "The Wi-Fi keeps dropping. I'm going to restart the router.",
+      "zh": "Wi-Fi 一直斷線。我來重開一下路由器。",
+      "ord": 7,
+      "note": "keep + V-ing = 一直、不斷；drop 在這裡指訊號斷掉。"
+    },
+    {
+      "id": "conversation:2026-11-29:line:let-s-split-up-so-we-can-cover-more-ground",
+      "category": "conversation",
+      "date": "2026-11-29",
+      "section": "line",
+      "en": "Let's split up so we can cover more ground.",
+      "zh": "我們分頭行動，這樣可以找得更快、範圍更廣。",
+      "ord": 8,
+      "note": "split up = 分開行動；cover more ground = 涵蓋更多範圍、進展更多。"
+    },
+    {
+      "id": "conversation:2026-11-29:line:no-spoilers-but-that-ending-totally-caught-me-of",
+      "category": "conversation",
+      "date": "2026-11-29",
+      "section": "line",
+      "en": "No spoilers, but that ending totally caught me off guard.",
+      "zh": "不爆雷，但那個結局完全出乎我意料。",
+      "ord": 9,
+      "note": "spoiler = 劇透、爆雷；catch someone off guard = 讓人措手不及、出其不意。"
+    },
+    {
+      "id": "conversation:2026-11-30:line:do-you-know-if-this-bus-stops-anywhere-near-the-",
+      "category": "conversation",
+      "date": "2026-11-30",
+      "section": "line",
+      "en": "Do you know if this bus stops anywhere near the museum?",
+      "zh": "你知道這班公車有沒有停在博物館附近嗎？",
+      "ord": 0
+    },
+    {
+      "id": "conversation:2026-11-30:line:i-m-thinking-about-getting-bangs-talk-me-out-of-",
+      "category": "conversation",
+      "date": "2026-11-30",
+      "section": "line",
+      "en": "I'm thinking about getting bangs. Talk me out of it.",
+      "zh": "我在考慮剪瀏海，快勸我打消念頭。",
+      "ord": 1,
+      "note": "talk someone out of something＝勸某人別做某事"
+    },
+    {
+      "id": "conversation:2026-11-30:line:would-you-mind-keeping-an-eye-on-my-bag-for-a-se",
+      "category": "conversation",
+      "date": "2026-11-30",
+      "section": "line",
+      "en": "Would you mind keeping an eye on my bag for a sec?",
+      "zh": "可以幫我顧一下包包嗎？一下下就好。",
+      "ord": 2,
+      "note": "keep an eye on＝幫忙看著；for a sec＝一下子"
+    },
+    {
+      "id": "conversation:2026-11-30:line:we-should-totally-carpool-to-the-game-on-sunday",
+      "category": "conversation",
+      "date": "2026-11-30",
+      "section": "line",
+      "en": "We should totally carpool to the game on Sunday.",
+      "zh": "我們週日去看球賽真的應該一起共乘。",
+      "ord": 3,
+      "note": "carpool＝共乘、輪流開車載大家"
+    },
+    {
+      "id": "conversation:2026-11-30:line:the-line-at-the-dmv-was-out-the-door",
+      "category": "conversation",
+      "date": "2026-11-30",
+      "section": "line",
+      "en": "The line at the DMV was out the door.",
+      "zh": "監理站排隊排到門外去了。",
+      "ord": 4,
+      "note": "DMV＝美國監理站；out the door＝人多到排到門外"
+    },
+    {
+      "id": "conversation:2026-11-30:line:can-you-break-a-twenty-i-need-change-for-the-par",
+      "category": "conversation",
+      "date": "2026-11-30",
+      "section": "line",
+      "en": "Can you break a twenty? I need change for the parking meter.",
+      "zh": "你能幫我把二十塊換開嗎？我需要零錢投停車計時器。",
+      "ord": 5,
+      "note": "break a twenty＝把20元鈔票換成零錢"
+    },
+    {
+      "id": "conversation:2026-11-30:line:my-neighbor-s-dog-barked-all-night-so-i-barely-g",
+      "category": "conversation",
+      "date": "2026-11-30",
+      "section": "line",
+      "en": "My neighbor's dog barked all night, so I barely got any shut-eye.",
+      "zh": "鄰居的狗叫了一整晚，我幾乎沒睡到。",
+      "ord": 6,
+      "note": "shut-eye＝睡眠（口語）"
+    },
+    {
+      "id": "conversation:2026-11-30:line:i-ll-bring-a-salad-to-the-potluck-is-anyone-hand",
+      "category": "conversation",
+      "date": "2026-11-30",
+      "section": "line",
+      "en": "I'll bring a salad to the potluck. Is anyone handling dessert?",
+      "zh": "我會帶沙拉去百樂餐聚會，有人負責甜點嗎？",
+      "ord": 7,
+      "note": "potluck＝每人帶一道菜的聚餐"
+    },
+    {
+      "id": "conversation:2026-11-30:line:that-movie-was-way-overhyped-if-you-ask-me",
+      "category": "conversation",
+      "date": "2026-11-30",
+      "section": "line",
+      "en": "That movie was way overhyped, if you ask me.",
+      "zh": "要我說的話，那部電影被吹捧得太過頭了。",
+      "ord": 8,
+      "note": "overhyped＝被過度炒作；if you ask me＝依我看"
+    },
+    {
+      "id": "conversation:2026-11-30:line:my-dentist-told-me-to-floss-more-big-surprise",
+      "category": "conversation",
+      "date": "2026-11-30",
+      "section": "line",
+      "en": "My dentist told me to floss more. Big surprise.",
+      "zh": "牙醫叫我要多用牙線，真是一點都不意外。",
+      "ord": 9,
+      "note": "Big surprise. 在這裡是反諷，意思是「一點也不意外」"
+    },
+    {
+      "id": "conversation:2026-12-01:line:is-it-okay-if-i-plug-in-my-phone-here-it-s-almos",
+      "category": "conversation",
+      "date": "2026-12-01",
+      "section": "line",
+      "en": "Is it okay if I plug in my phone here? It's almost dead.",
+      "zh": "我可以在這裡插電充手機嗎？快沒電了。",
+      "ord": 0,
+      "note": "plug in＝插上電源；dead＝（手機）沒電"
+    },
+    {
+      "id": "conversation:2026-12-01:line:do-you-guys-take-apple-pay-or-is-it-cash-only",
+      "category": "conversation",
+      "date": "2026-12-01",
+      "section": "line",
+      "en": "Do you guys take Apple Pay, or is it cash only?",
+      "zh": "你們收 Apple Pay 嗎？還是只收現金？",
+      "ord": 1,
+      "note": "you guys＝你們（口語，男女皆可用）"
+    },
+    {
+      "id": "conversation:2026-12-01:line:could-i-pick-your-brain-about-something-real-qui",
+      "category": "conversation",
+      "date": "2026-12-01",
+      "section": "line",
+      "en": "Could I pick your brain about something real quick?",
+      "zh": "可以快速請教你一件事嗎？",
+      "ord": 2,
+      "note": "pick someone's brain＝向懂行的人請教、討點子"
+    },
+    {
+      "id": "conversation:2026-12-01:line:i-m-still-super-jet-lagged-my-body-thinks-it-s-3",
+      "category": "conversation",
+      "date": "2026-12-01",
+      "section": "line",
+      "en": "I'm still super jet-lagged. My body thinks it's 3 a.m.",
+      "zh": "我時差還沒調過來，身體以為現在是凌晨三點。",
+      "ord": 3,
+      "note": "jet-lagged＝有時差、時差沒調好"
+    },
+    {
+      "id": "conversation:2026-12-01:line:no-way-you-know-jessica-too-small-world",
+      "category": "conversation",
+      "date": "2026-12-01",
+      "section": "line",
+      "en": "No way, you know Jessica too? Small world!",
+      "zh": "不會吧，你也認識 Jessica？世界真小！",
+      "ord": 4,
+      "note": "Small world!＝世界真小（巧遇共同朋友時說）"
+    },
+    {
+      "id": "conversation:2026-12-01:line:the-kitchen-sink-is-clogged-again-do-we-have-a-p",
+      "category": "conversation",
+      "date": "2026-12-01",
+      "section": "line",
+      "en": "The kitchen sink is clogged again. Do we have a plunger?",
+      "zh": "廚房水槽又塞住了，我們有通馬桶的吸盤嗎？",
+      "ord": 5,
+      "note": "clogged＝堵住；plunger＝通水管的吸把"
+    },
+    {
+      "id": "conversation:2026-12-01:line:mmm-this-soup-really-hits-the-spot-on-a-cold-day",
+      "category": "conversation",
+      "date": "2026-12-01",
+      "section": "line",
+      "en": "Mmm, this soup really hits the spot on a cold day.",
+      "zh": "嗯～冷天喝這碗湯真是太對味了。",
+      "ord": 6,
+      "note": "hit the spot＝（食物飲料）正合心意、剛剛好"
+    },
+    {
+      "id": "conversation:2026-12-01:line:he-was-all-set-to-move-abroad-but-now-he-s-getti",
+      "category": "conversation",
+      "date": "2026-12-01",
+      "section": "line",
+      "en": "He was all set to move abroad, but now he's getting cold feet.",
+      "zh": "他本來都準備好要出國了，現在卻開始打退堂鼓。",
+      "ord": 7,
+      "note": "get cold feet＝臨陣退縮、打退堂鼓；all set＝準備好了"
+    },
+    {
+      "id": "conversation:2026-12-01:line:her-name-is-on-the-tip-of-my-tongue-but-i-just-c",
+      "category": "conversation",
+      "date": "2026-12-01",
+      "section": "line",
+      "en": "Her name is on the tip of my tongue, but I just can't remember it.",
+      "zh": "她的名字就在嘴邊，我就是想不起來。",
+      "ord": 8,
+      "note": "on the tip of my tongue＝話到嘴邊卻想不起來"
+    },
+    {
+      "id": "conversation:2026-12-01:line:would-you-mind-turning-the-heat-down-a-little-it",
+      "category": "conversation",
+      "date": "2026-12-01",
+      "section": "line",
+      "en": "Would you mind turning the heat down a little? It's kind of stuffy in here.",
+      "zh": "可以把暖氣調小一點嗎？這裡有點悶。",
+      "ord": 9,
+      "note": "turn down＝調低；stuffy＝空氣不流通、悶"
+    },
+    {
+      "id": "conversation:2026-12-02:line:the-wait-s-about-forty-minutes-want-to-put-our-n",
+      "category": "conversation",
+      "date": "2026-12-02",
+      "section": "line",
+      "en": "The wait's about forty minutes. Want to put our name down anyway?",
+      "zh": "大概要等四十分鐘，還是要先登記名字嗎？",
+      "ord": 0,
+      "note": "put one's name down＝登記、排候位"
+    },
+    {
+      "id": "conversation:2026-12-02:line:these-are-a-little-snug-do-you-have-them-in-a-ha",
+      "category": "conversation",
+      "date": "2026-12-02",
+      "section": "line",
+      "en": "These are a little snug. Do you have them in a half size up?",
+      "zh": "這雙有點緊，有大半號的嗎？",
+      "ord": 1,
+      "note": "snug＝合身偏緊；a half size up＝大半號（買鞋常用）"
+    },
+    {
+      "id": "conversation:2026-12-02:line:i-ll-venmo-you-for-my-share-of-the-uber",
+      "category": "conversation",
+      "date": "2026-12-02",
+      "section": "line",
+      "en": "I'll Venmo you for my share of the Uber.",
+      "zh": "我的那份 Uber 車錢再用 Venmo 轉給你。",
+      "ord": 2,
+      "note": "Venmo 當動詞＝用 Venmo 轉帳（美國常見）；my share＝我該付的那份"
+    },
+    {
+      "id": "conversation:2026-12-02:line:sorry-my-phone-was-on-silent-did-you-need-someth",
+      "category": "conversation",
+      "date": "2026-12-02",
+      "section": "line",
+      "en": "Sorry, my phone was on silent. Did you need something?",
+      "zh": "抱歉，我手機開靜音了。你找我有事嗎？",
+      "ord": 3,
+      "note": "on silent＝靜音模式"
+    },
+    {
+      "id": "conversation:2026-12-02:line:sounds-good-just-let-me-know-if-anything-changes",
+      "category": "conversation",
+      "date": "2026-12-02",
+      "section": "line",
+      "en": "Sounds good. Just let me know if anything changes on your end.",
+      "zh": "好的，你那邊如果有什麼變動再跟我說。",
+      "ord": 4,
+      "note": "on your end＝在你那邊（工作、聯絡時常用）"
+    },
+    {
+      "id": "conversation:2026-12-02:line:i-m-locked-out-of-my-account-because-i-forgot-my",
+      "category": "conversation",
+      "date": "2026-12-02",
+      "section": "line",
+      "en": "I'm locked out of my account because I forgot my password again.",
+      "zh": "我又忘記密碼，帳號被鎖住進不去了。",
+      "ord": 5,
+      "note": "be locked out of＝被鎖在外面、進不去"
+    },
+    {
+      "id": "conversation:2026-12-02:line:i-m-parked-in-a-loading-zone-so-i-need-to-make-t",
+      "category": "conversation",
+      "date": "2026-12-02",
+      "section": "line",
+      "en": "I'm parked in a loading zone, so I need to make this quick.",
+      "zh": "我車停在卸貨區，所以得速戰速決。",
+      "ord": 6,
+      "note": "loading zone＝卸貨區；make it quick＝動作快一點"
+    },
+    {
+      "id": "conversation:2026-12-02:line:i-saw-it-cheaper-online-do-you-guys-do-price-mat",
+      "category": "conversation",
+      "date": "2026-12-02",
+      "section": "line",
+      "en": "I saw it cheaper online. Do you guys do price matching?",
+      "zh": "我在網路上看到比較便宜，你們有比價（保證最低價）嗎？",
+      "ord": 7,
+      "note": "price matching＝價格比對，店家同意比照其他通路的較低價"
+    },
+    {
+      "id": "conversation:2026-12-02:line:taking-the-train-is-a-no-brainer-parking-downtow",
+      "category": "conversation",
+      "date": "2026-12-02",
+      "section": "line",
+      "en": "Taking the train is a no-brainer. Parking downtown is a nightmare.",
+      "zh": "搭火車根本不用想，市區停車簡直是惡夢。",
+      "ord": 8,
+      "note": "no-brainer＝不用考慮的簡單決定；a nightmare＝很麻煩、很痛苦的事"
+    },
+    {
+      "id": "conversation:2026-12-02:line:i-m-getting-my-hair-cut-after-work-so-i-might-be",
+      "category": "conversation",
+      "date": "2026-12-02",
+      "section": "line",
+      "en": "I'm getting my hair cut after work, so I might be a few minutes late for dinner.",
+      "zh": "我下班後要去剪頭髮，晚餐可能會晚幾分鐘到。",
+      "ord": 9,
+      "note": "get one's hair cut＝（請人）剪頭髮，get + 受詞 + p.p. 表示請別人做"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+ "date": "2026-11-19",
+ "conversation": [
+  {
+   "en": "Hey, what's new? Anything fun this week?",
+   "zh": "嘿,有什麼新鮮事嗎?這週有什麼好玩的?",
+   "note": "What's new? 是輕鬆的問候,等於 How are things?"
+  },
+  {
+   "en": "I'm running a little late. Be there in ten.",
+   "zh": "我會晚一點到,十分鐘後到。",
+   "note": "running late = 快遲到了;Be there in ten 是省略說法。"
+  },
+  {
+   "en": "Could I get a refill, please?",
+   "zh": "可以幫我續杯嗎?",
+   "note": "refill = 續杯,餐廳咖啡、飲料常用。"
+  },
+  {
+   "en": "That totally slipped my mind. Sorry about that!",
+   "zh": "我完全忘了,抱歉!",
+   "note": "slip one's mind = 忘記、一時沒想到。"
+  },
+  {
+   "en": "Let me know if anything changes.",
+   "zh": "如果有任何變動請告訴我。",
+   "note": "工作與約會都很常用的收尾句。"
+  }
+ ],
+ "wisdom": [
+  {
+   "en": "What you seek is seeking you.",
+   "zh": "你所追尋的,也正在追尋你。",
+   "note": "魯米(Rumi)名言(英譯)"
+  },
+  {
+   "en": "This too shall pass.",
+   "zh": "這一切也會過去。",
+   "note": "諺語"
+  },
+  {
+   "en": "The best way to predict the future is to create it.",
+   "zh": "預測未來最好的方法,就是創造未來。",
+   "note": "常被認為出自彼得·杜拉克或林肯,出處有爭議"
+  },
+  {
+   "en": "Where there is love, there is life.",
+   "zh": "有愛的地方,就有生命。",
+   "note": "甘地(Mahatma Gandhi)名言"
+  },
+  {
+   "en": "Patience is bitter, but its fruit is sweet.",
+   "zh": "耐心是苦的,但它的果實是甜的。",
+   "note": "常被歸於盧梭(Rousseau),出處有爭議"
+  }
+ ]
+}

@@ -1,0 +1,153 @@
+2026-11-01	cardiovascular	Hypertension	高血壓
+2026-11-01	cardiovascular	Hypotension	低血壓
+2026-11-01	cardiovascular	Atherosclerosis	動脈粥狀硬化
+2026-11-01	cardiovascular	Coronary artery disease	冠狀動脈疾病（冠心病）
+2026-11-01	cardiovascular	Angina pectoris	心絞痛
+2026-11-01	cardiovascular	Myocardial infarction	心肌梗塞
+2026-11-01	cardiovascular	Arrhythmia	心律不整
+2026-11-01	cardiovascular	Atrial fibrillation	心房顫動
+2026-11-01	cardiovascular	Heart failure	心臟衰竭
+2026-11-01	cardiovascular	Tachycardia	心搏過速
+2026-11-01	cardiovascular	Bradycardia	心搏過緩
+2026-11-01	cardiovascular	Varicose veins	靜脈曲張
+2026-11-02	respiratory	Asthma	氣喘
+2026-11-02	respiratory	Chronic obstructive pulmonary disease	慢性阻塞性肺病
+2026-11-02	respiratory	Emphysema	肺氣腫
+2026-11-02	respiratory	Chronic bronchitis	慢性支氣管炎
+2026-11-02	respiratory	Bronchiectasis	支氣管擴張症
+2026-11-02	respiratory	Pneumonia	肺炎
+2026-11-02	respiratory	Pulmonary tuberculosis	肺結核
+2026-11-02	respiratory	Pneumothorax	氣胸
+2026-11-02	respiratory	Pleural effusion	肋膜積水（胸腔積液）
+2026-11-02	respiratory	Pulmonary embolism	肺栓塞
+2026-11-02	respiratory	Obstructive sleep apnea	阻塞型睡眠呼吸中止症
+2026-11-02	respiratory-report	Nodule	結節
+2026-11-02	respiratory-report	Ground-glass opacity (GGO)	毛玻璃狀病灶
+2026-11-02	respiratory-report	Consolidation	實質化
+2026-11-02	respiratory-report	Atelectasis	肺擴張不全（肺塌陷）
+2026-11-02	respiratory-report	Fibrosis	纖維化
+2026-11-04	digestive	Gastroesophageal reflux disease	胃食道逆流疾病
+2026-11-04	digestive	Peptic ulcer disease	消化性潰瘍
+2026-11-04	digestive	Gastritis	胃炎
+2026-11-04	digestive	Appendicitis	闌尾炎
+2026-11-04	digestive	Diverticulitis	憩室炎
+2026-11-04	digestive	Irritable bowel syndrome	大腸激躁症
+2026-11-04	digestive-report	Erythema	紅斑
+2026-11-04	digestive-report	Erosion	糜爛
+2026-11-04	digestive-report	Polyp	息肉
+2026-11-06	digestive	Crohn's disease	克隆氏症（克隆病）
+2026-11-06	digestive	Ulcerative colitis	潰瘍性大腸炎
+2026-11-06	digestive	Intestinal obstruction	腸阻塞
+2026-11-06	digestive	Hemorrhoids	痔瘡
+2026-11-06	digestive	Hiatal hernia	裂孔疝（食道裂孔疝）
+2026-11-06	digestive-report	Ulcer	潰瘍
+2026-11-06	digestive-report	Stenosis	狹窄
+2026-11-06	digestive-report	Diverticulum	憩室
+2026-11-08	liver	Fatty liver	脂肪肝
+2026-11-08	liver	Hepatitis B	B型肝炎
+2026-11-08	liver	Hepatitis C	C型肝炎
+2026-11-08	liver	Cirrhosis	肝硬化
+2026-11-08	liver	Hepatocellular carcinoma	肝細胞癌
+2026-11-08	liver	Hepatic cyst	肝囊腫
+2026-11-08	liver-report	Hyperechoic	高回音
+2026-11-08	liver-report	Coarse echotexture	回音增粗（粗糙紋理）
+2026-11-08	liver-report	Space-occupying lesion (SOL)	佔位性病變
+2026-11-10	liver	Hepatic hemangioma	肝血管瘤
+2026-11-10	liver	Alcoholic liver disease	酒精性肝病
+2026-11-10	liver	Acute hepatitis	急性肝炎
+2026-11-10	liver	Hepatic abscess	肝膿瘍
+2026-11-10	liver	Hepatomegaly	肝腫大
+2026-11-10	liver	Portal hypertension	門脈高壓
+2026-11-10	liver-report	Hypoechoic	低回音
+2026-11-10	liver-report	Posterior acoustic enhancement	後方音響增強
+2026-11-10	liver-report	Washout	洗脫（消退）
+2026-11-12	gallbladder-pancreas	Cholelithiasis	膽結石
+2026-11-12	gallbladder-pancreas	Acute cholecystitis	急性膽囊炎
+2026-11-12	gallbladder-pancreas	Gallbladder polyp	膽囊息肉
+2026-11-12	gallbladder-pancreas	Choledocholithiasis	總膽管結石
+2026-11-12	gallbladder-pancreas	Acute pancreatitis	急性胰臟炎
+2026-11-12	gallbladder-pancreas	Chronic pancreatitis	慢性胰臟炎
+2026-11-12	gallbladder-pancreas-report	Acoustic shadowing	聲影（後方聲影）
+2026-11-12	gallbladder-pancreas-report	Sludge	膽泥
+2026-11-12	gallbladder-pancreas-report	Dilatation	擴張
+2026-11-14	gallbladder-pancreas	Pancreatic cancer	胰臟癌（胰管腺癌）
+2026-11-14	gallbladder-pancreas	Intraductal papillary mucinous neoplasm	胰管內乳突狀黏液性腫瘤
+2026-11-14	gallbladder-pancreas	Pancreatic pseudocyst	胰臟偽囊腫
+2026-11-14	gallbladder-pancreas	Acute cholangitis	急性膽管炎
+2026-11-14	gallbladder-pancreas	Gallbladder adenomyomatosis	膽囊腺肌症
+2026-11-14	gallbladder-pancreas	Cholangiocarcinoma	膽管癌
+2026-11-14	gallbladder-pancreas-report	Calcification	鈣化
+2026-11-14	gallbladder-pancreas-report	Wall thickening	壁增厚
+2026-11-14	gallbladder-pancreas-report	Mural nodule	壁結節
+2026-11-16	endocrine-metabolic	Type 2 diabetes mellitus	第二型糖尿病
+2026-11-16	endocrine-metabolic	Impaired fasting glucose	空腹血糖偏高（空腹血糖異常）
+2026-11-16	endocrine-metabolic	Dyslipidemia	血脂異常
+2026-11-16	endocrine-metabolic	Hyperthyroidism	甲狀腺機能亢進症
+2026-11-16	endocrine-metabolic	Hypothyroidism	甲狀腺機能低下症
+2026-11-16	endocrine-metabolic	Thyroid nodule	甲狀腺結節
+2026-11-16	endocrine-metabolic-report	Glycated hemoglobin (HbA1c)	糖化血色素
+2026-11-16	endocrine-metabolic-report	Heterogeneous	不均質
+2026-11-16	endocrine-metabolic-report	Hypervascularity	血流增加（血管增生）
+2026-11-18	endocrine-metabolic	Hashimoto's thyroiditis	橋本氏甲狀腺炎
+2026-11-18	endocrine-metabolic	Papillary thyroid carcinoma	甲狀腺乳突癌
+2026-11-18	endocrine-metabolic	Type 1 diabetes mellitus	第一型糖尿病
+2026-11-18	endocrine-metabolic	Metabolic syndrome	代謝症候群
+2026-11-18	endocrine-metabolic	Hyperuricemia	高尿酸血症
+2026-11-18	endocrine-metabolic	Adrenal adenoma	腎上腺腺瘤
+2026-11-18	endocrine-metabolic-report	Microcalcification	微鈣化
+2026-11-18	endocrine-metabolic-report	Taller-than-wide	高大於寬（縱橫比 >1）
+2026-11-18	endocrine-metabolic-report	Incidental finding (incidentaloma)	偶然發現（偶發瘤）
+2026-11-20	brain-nerves	Cerebral infarction	腦梗塞（缺血性腦中風）
+2026-11-20	brain-nerves	Intracerebral hemorrhage	腦內出血（出血性腦中風）
+2026-11-20	brain-nerves	Transient ischemic attack	暫時性腦缺血發作（小中風）
+2026-11-20	brain-nerves	Epilepsy	癲癇
+2026-11-20	brain-nerves	Migraine	偏頭痛
+2026-11-20	brain-nerves	Dementia	失智症
+2026-11-20	brain-nerves-report	Lacunar infarct	腔隙性梗塞
+2026-11-20	brain-nerves-report	White matter hyperintensity	白質高訊號（白質病變）
+2026-11-20	brain-nerves-report	Midline shift	中線偏移
+2026-11-22	brain-nerves	Alzheimer's disease	阿茲海默症
+2026-11-22	brain-nerves	Parkinson's disease	巴金森氏症
+2026-11-22	brain-nerves	Cerebral aneurysm	腦動脈瘤
+2026-11-22	brain-nerves	Meningioma	腦膜瘤
+2026-11-22	brain-nerves	Carpal tunnel syndrome	腕隧道症候群
+2026-11-22	brain-nerves	Peripheral neuropathy	周邊神經病變
+2026-11-22	brain-nerves-report	Atrophy	萎縮
+2026-11-22	brain-nerves-report	Contrast enhancement	顯影增強
+2026-11-22	brain-nerves-report	Nerve conduction study (NCS / NCV)	神經傳導檢查
+2026-11-24	bones-joints-muscles	Osteoarthritis	退化性關節炎（骨關節炎）
+2026-11-24	bones-joints-muscles	Osteoporosis	骨質疏鬆症
+2026-11-24	bones-joints-muscles	Herniated intervertebral disc	椎間盤突出
+2026-11-24	bones-joints-muscles	Rheumatoid arthritis	類風濕性關節炎
+2026-11-24	bones-joints-muscles	Gout	痛風
+2026-11-24	bones-joints-muscles	Compression fracture	壓迫性骨折
+2026-11-24	bones-joints-muscles-report	Osteophyte	骨刺（骨贅）
+2026-11-24	bones-joints-muscles-report	Joint space narrowing	關節間隙狹窄
+2026-11-24	bones-joints-muscles-report	T-score	T 值（骨密度 T 分數）
+2026-11-26	bones-joints-muscles	Spondylolisthesis	脊椎滑脫
+2026-11-26	bones-joints-muscles	Ankylosing spondylitis	僵直性脊椎炎
+2026-11-26	bones-joints-muscles	Rotator cuff tear	旋轉肌袖撕裂
+2026-11-26	bones-joints-muscles	Meniscal tear	半月板撕裂
+2026-11-26	bones-joints-muscles	Avascular necrosis of the femoral head	股骨頭缺血性壞死
+2026-11-26	bones-joints-muscles	Scoliosis	脊椎側彎
+2026-11-26	bones-joints-muscles-report	Joint effusion	關節積液
+2026-11-26	bones-joints-muscles-report	Bone marrow edema	骨髓水腫
+2026-11-26	bones-joints-muscles-report	Degenerative change	退化性變化
+2026-11-28	kidneys-urinary	Chronic kidney disease	慢性腎臟病
+2026-11-28	kidneys-urinary	Nephrolithiasis	腎結石
+2026-11-28	kidneys-urinary	Hydronephrosis	腎水腫
+2026-11-28	kidneys-urinary	Simple renal cyst	單純性腎囊腫
+2026-11-28	kidneys-urinary	Autosomal dominant polycystic kidney disease	體染色體顯性多囊腎
+2026-11-28	kidneys-urinary	IgA nephropathy	IgA 腎病變
+2026-11-28	kidneys-urinary-report	Proteinuria	蛋白尿
+2026-11-28	kidneys-urinary-report	Hematuria	血尿
+2026-11-28	kidneys-urinary-report	eGFR (estimated glomerular filtration rate)	估算腎絲球過濾率
+2026-11-30	kidneys-urinary	Renal cell carcinoma	腎細胞癌
+2026-11-30	kidneys-urinary	Renal angiomyolipoma	腎血管肌肉脂肪瘤
+2026-11-30	kidneys-urinary	Benign prostatic hyperplasia	良性攝護腺肥大（良性前列腺增生）
+2026-11-30	kidneys-urinary	Urinary tract infection	泌尿道感染
+2026-11-30	kidneys-urinary	Urothelial carcinoma of the bladder	膀胱泌尿上皮癌
+2026-11-30	kidneys-urinary	Overactive bladder	膀胱過動症
+2026-11-30	kidneys-urinary-report	Post-void residual (PVR)	餘尿量（解尿後殘餘尿量）
+2026-11-30	kidneys-urinary-report	Pyuria	膿尿
+2026-11-30	kidneys-urinary-report	Increased renal parenchymal echogenicity	腎實質回音增強

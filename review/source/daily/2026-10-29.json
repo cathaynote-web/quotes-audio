@@ -1,0 +1,17 @@
+{
+  "date": "2026-10-29",
+  "conversation": [
+    {"en": "Almost there! Just one more day until Friday.", "zh": "快到了！再一天就星期五了。", "note": "Almost there 原指「快到目的地了」，也常用來形容事情或一週快熬完了。"},
+    {"en": "Could I get a to-go box for this, please?", "zh": "可以給我一個外帶盒裝這個嗎？", "note": "在餐廳吃不完想打包時說的話；to-go box 就是外帶盒。"},
+    {"en": "I'm wrapping things up here. I'll call you in a bit.", "zh": "我這邊快收尾了，等一下打給你。", "note": "wrap up 是「收尾、結束」；in a bit 是「等一下、一會兒」。"},
+    {"en": "What do you feel like eating tonight?", "zh": "你今晚想吃什麼？", "note": "feel like + 名詞／動名詞 = 想要（做）某事，比 want 更口語自然。"},
+    {"en": "Good for you! You totally deserve it.", "zh": "真替你高興！這是你應得的。", "note": "Good for you 是真心替對方高興的說法；deserve 是「值得、應得」。"}
+  ],
+  "wisdom": [
+    {"en": "It always seems impossible until it's done.", "zh": "在完成之前，一切看起來總是不可能。", "note": "Nelson Mandela（曼德拉）"},
+    {"en": "Simplicity is the ultimate sophistication.", "zh": "簡單是極致的精緻。", "note": "常被認為出自 Leonardo da Vinci（達文西），但出處有爭議"},
+    {"en": "The heart has its reasons which reason knows nothing of.", "zh": "心自有其理由，是理智所無法理解的。", "note": "Blaise Pascal（巴斯卡），《思想錄》"},
+    {"en": "Time and tide wait for no man.", "zh": "歲月不待人。", "note": "諺語"},
+    {"en": "Every man is the architect of his own fortune.", "zh": "每個人都是自己命運的建築師。", "note": "諺語（源自古羅馬 Appius Claudius Caecus 的說法）"}
+  ]
+}

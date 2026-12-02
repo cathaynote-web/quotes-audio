@@ -1,0 +1,17 @@
+{
+  "date": "2026-10-31",
+  "conversation": [
+    {"en": "Happy Halloween! Trick or treat!", "zh": "萬聖節快樂！不給糖就搗蛋！", "note": "Trick or treat 是小孩萬聖節挨家挨戶要糖時說的經典台詞。"},
+    {"en": "What are you going as this year?", "zh": "你今年要扮成什麼？", "note": "go as + 角色 是「扮成…」，萬聖節最常聽到的問法。"},
+    {"en": "I'm not a morning person. Let me grab some coffee first.", "zh": "我不是早起型的人，先讓我去拿杯咖啡。", "note": "a morning person 指「早上精神好的人」；反過來是 a night owl（夜貓子）。"},
+    {"en": "That costume is so creepy! I love it.", "zh": "那套裝扮好恐怖喔！我超愛。", "note": "creepy 是「毛骨悚然的」，萬聖節時常拿來當稱讚。"},
+    {"en": "I'm easy. Whatever you want is fine with me.", "zh": "我都可以，你想怎樣我都沒問題。", "note": "I'm easy 在這裡是「我很好配合、都可以」，不是字面上的「我很簡單」。"}
+  ],
+  "wisdom": [
+    {"en": "There is nothing either good or bad, but thinking makes it so.", "zh": "世事本無好壞，全看你怎麼想。", "note": "莎士比亞《哈姆雷特》（William Shakespeare, Hamlet）"},
+    {"en": "Do not dwell in the past, do not dream of the future, concentrate the mind on the present moment.", "zh": "不沉溺過去，不空想未來，把心專注在當下。", "note": "常見英文版本，一般歸於佛陀（Buddha）的教誨"},
+    {"en": "The greatest glory in living lies not in never falling, but in rising every time we fall.", "zh": "人生最大的榮耀，不在於從不跌倒，而在於每次跌倒後都能再站起來。", "note": "常被引為曼德拉（Nelson Mandela）所說，出處說法不一"},
+    {"en": "Strike while the iron is hot.", "zh": "打鐵趁熱。", "note": "諺語；意思是把握時機，趁好機會馬上行動。"},
+    {"en": "Every dog has its day.", "zh": "人人都有出頭天。", "note": "諺語；字面是「每隻狗都有屬於牠的日子」，比喻再平凡的人也會有走運的時候。"}
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "date": "2026-10-30",
+  "conversation": [
+    {
+      "en": "Finally, it's Friday! I made it through the week.",
+      "zh": "終於星期五了！我撐過這一週了。",
+      "note": "make it through 是「撐過、熬過」某段辛苦的時間。"
+    },
+    {
+      "en": "Are you dressing up for Halloween tomorrow?",
+      "zh": "你明天萬聖節要變裝嗎？",
+      "note": "dress up 在萬聖節的語境是「穿上變裝服裝」；明天 10/31 就是萬聖節。"
+    },
+    {
+      "en": "I'm heading out now. Have a great weekend!",
+      "zh": "我要先走了，祝你週末愉快！",
+      "note": "head out 是「出發、離開」，下班道別時很常用。"
+    },
+    {
+      "en": "Could you hold the onions, please?",
+      "zh": "可以不要加洋蔥嗎？",
+      "note": "點餐時 hold the + 食材 = 「不要加某樣東西」，是很道地的說法。"
+    },
+    {
+      "en": "Sorry, I didn't catch that. Could you say it again?",
+      "zh": "抱歉，我沒聽清楚，可以再說一次嗎？",
+      "note": "catch 在這裡是「聽清楚、聽懂」，比 I don't understand 更自然客氣。"
+    }
+  ],
+  "wisdom": [
+    {
+      "en": "Not everything that is faced can be changed, but nothing can be changed until it is faced.",
+      "zh": "不是所有面對的事都能改變，但不去面對，什麼都改變不了。",
+      "note": "James Baldwin（詹姆斯．鮑德溫）"
+    },
+    {
+      "en": "A journey is best measured in friends, rather than miles.",
+      "zh": "衡量一段旅程，最好的方式是朋友，而不是里程。",
+      "note": "Tim Cahill（提姆．卡希爾）"
+    },
+    {
+      "en": "Beauty is in the eye of the beholder.",
+      "zh": "情人眼裡出西施；美存在於觀看者的眼中。",
+      "note": "諺語"
+    },
+    {
+      "en": "Well begun is half done.",
+      "zh": "好的開始是成功的一半。",
+      "note": "諺語（常追溯到亞里斯多德的說法）"
+    },
+    {
+      "en": "Absence makes the heart grow fonder.",
+      "zh": "小別勝新婚；分離讓思念更深。",
+      "note": "諺語"
+    }
+  ]
+}

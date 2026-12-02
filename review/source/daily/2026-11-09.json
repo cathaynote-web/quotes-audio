@@ -1,0 +1,17 @@
+{
+  "date": "2026-11-09",
+  "conversation": [
+    {"en": "Happy Monday! How was your weekend?", "zh": "星期一快樂！週末過得如何？", "note": "週一早上同事間最常見的開場問候。"},
+    {"en": "I'm swamped at work this week. Can we catch up later?", "zh": "我這週工作忙翻了，我們晚點再聊好嗎？", "note": "swamped 是「忙得不可開交」；catch up 是「敘舊、聊聊近況」。"},
+    {"en": "Do you mind if I sit here?", "zh": "你介意我坐這裡嗎？", "note": "回答「不介意」要說 Not at all，而不是 Yes。"},
+    {"en": "I'll have the grilled chicken salad, and dressing on the side, please.", "zh": "我要烤雞沙拉，醬料另外放旁邊，謝謝。", "note": "on the side 是「另外附上」，點餐很實用。"},
+    {"en": "No worries, take your time. I'm in no hurry.", "zh": "沒關係，慢慢來，我不趕。", "note": "No worries 是「別擔心、沒關係」，很口語。"}
+  ],
+  "wisdom": [
+    {"en": "The journey of a thousand miles begins with a single step.", "zh": "千里之行，始於足下。", "note": "老子（Lao Tzu）《道德經》"},
+    {"en": "Well begun is half done.", "zh": "好的開始就是成功的一半。", "note": "諺語"},
+    {"en": "Hope is the thing with feathers that perches in the soul.", "zh": "希望是長著羽毛的東西，棲息在靈魂裡。", "note": "艾蜜莉·狄金生（Emily Dickinson）"},
+    {"en": "Every day may not be good, but there is something good in every day.", "zh": "不是每一天都美好，但每一天都有美好之處。", "note": "佚名"},
+    {"en": "Do what you can, with what you have, where you are.", "zh": "在你所在之處，用你所有，做你所能。", "note": "西奧多·羅斯福（Theodore Roosevelt）常被引用的話"}
+  ]
+}

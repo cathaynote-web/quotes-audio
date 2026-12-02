@@ -1,0 +1,82 @@
+{
+ "date": "2026-11-27",
+ "conversation": [
+  {
+   "en": "Do you guys validate parking?",
+   "zh": "你們有提供停車折抵（蓋章認證）嗎？",
+   "note": "validate parking = 店家在停車票上蓋章或掃碼，讓你停車免費或打折；美國商場、餐廳很常見。"
+  },
+  {
+   "en": "I'm just browsing, thanks. I'll holler if I need anything.",
+   "zh": "我只是隨便看看，謝謝。需要什麼我再喊你。",
+   "note": "holler = 口語的「喊一聲、叫一下」，輕鬆友善的說法。"
+  },
+  {
+   "en": "My connecting flight got bumped to tomorrow, so I'll need the room for one more night.",
+   "zh": "我的轉機航班被改到明天了，所以房間我需要再多住一晚。",
+   "note": "get bumped = 被（航空公司）改期或擠掉機位；connecting flight = 轉機航班。"
+  },
+  {
+   "en": "Could you hold the elevator, please?",
+   "zh": "可以幫我按住電梯嗎？",
+   "note": "hold the elevator = 幫忙按住電梯門別讓它關。"
+  },
+  {
+   "en": "Honestly, that meeting could've been an email.",
+   "zh": "老實說，那場會議用一封 email 就能解決了。",
+   "note": "美國職場常見的吐槽：會議內容根本不需要開會。"
+  },
+  {
+   "en": "This little taco place is a hidden gem.",
+   "zh": "這家小小的塔可店真是隱藏版好店。",
+   "note": "hidden gem = 隱藏的寶藏、內行人才知道的好地方。"
+  },
+  {
+   "en": "Do I need an appointment, or do you take walk-ins?",
+   "zh": "需要預約嗎？還是可以直接現場來？",
+   "note": "walk-in = 不預約直接上門的客人；理髮店、診所常用。"
+  },
+  {
+   "en": "My knee's been acting up ever since I started jogging.",
+   "zh": "自從我開始慢跑，膝蓋就一直不太對勁。",
+   "note": "act up = （身體部位或機器）出毛病、鬧脾氣。"
+  },
+  {
+   "en": "Can you text me the address? I'm terrible with directions.",
+   "zh": "可以把地址傳訊息給我嗎？我超級路痴。",
+   "note": "be terrible with directions = 很不會認路，等於「路痴」。"
+  },
+  {
+   "en": "Count me in for Saturday. What should I bring?",
+   "zh": "星期六算我一份！我該帶什麼？",
+   "note": "Count me in = 算我一個、我要參加；相反是 Count me out。"
+  }
+ ],
+ "wisdom": [
+  {
+   "en": "When the winds of change blow, some people build walls and others build windmills.",
+   "zh": "當變革之風吹起，有些人築起高牆，有些人則建造風車。",
+   "note": "諺語（常被稱為中國諺語）"
+  },
+  {
+   "en": "The cure for anything is salt water: sweat, tears, or the sea.",
+   "zh": "任何事的解藥都是鹽水：汗水、淚水，或是大海。",
+   "note": "伊薩克・迪尼森（Isak Dinesen），丹麥作家，《遠離非洲》作者"
+  },
+  {
+   "en": "I took a deep breath and listened to the old brag of my heart: I am, I am, I am.",
+   "zh": "我深吸一口氣，聆聽心臟那熟悉的自誇：我在，我在，我在。",
+   "note": "希薇亞・普拉絲（Sylvia Plath），《瓶中美人》（The Bell Jar）"
+  },
+  {
+   "en": "The quieter you become, the more you are able to hear.",
+   "zh": "你越安靜，就越能聽見。",
+   "note": "常被歸於拉姆・達斯（Ram Dass）或魯米（Rumi），出處有爭議"
+  },
+  {
+   "en": "Still round the corner there may wait a new road or a secret gate.",
+   "zh": "轉角之後，也許正等著一條新路，或一扇祕密的門。",
+   "note": "托爾金（J.R.R. Tolkien），《魔戒》中比爾博的散步歌"
+  }
+ ]
+}

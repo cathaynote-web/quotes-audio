@@ -1,0 +1,17 @@
+{
+  "date": "2026-11-06",
+  "conversation": [
+    {"en": "Want to hit happy hour after work? First round's on me.", "zh": "下班後要不要去歡樂時光？第一輪我請。", "note": "hit happy hour 是口語「去酒吧的歡樂時段」；First round's on me 表示「第一輪酒我請客」。"},
+    {"en": "That meeting dragged on forever. I'm wiped.", "zh": "那場會議拖好久，我累慘了。", "note": "dragged on 是「拖很久」；I'm wiped 是美式口語「累壞了」。"},
+    {"en": "Could I get a bacon cheeseburger and a side salad, please?", "zh": "請給我一份培根起司漢堡，再加一份配菜沙拉。", "note": "side salad 指「附餐沙拉」，美式點餐很常見。"},
+    {"en": "I'll cover for you if you need to duck out early.", "zh": "如果你要提早溜走，我可以幫你頂一下。", "note": "cover for you 是「幫你打掩護／代班」；duck out 是口語「偷偷提早離開」。"},
+    {"en": "Traffic's a nightmare today. I might work from home tomorrow.", "zh": "今天塞車塞到爆，明天我可能在家上班。", "note": "a nightmare 這裡不是夢魘，而是誇張說「糟透了」；work from home 是「在家工作」。"}
+  ],
+  "wisdom": [
+    {"en": "This too shall pass.", "zh": "這一切也終將過去。", "note": "諺語"},
+    {"en": "A ship in harbor is safe, but that is not what ships are built for.", "zh": "船停在港灣裡很安全，但那不是造船的目的。", "note": "約翰·A·謝德（John A. Shedd）"},
+    {"en": "Success is not final, failure is not fatal: it is the courage to continue that counts.", "zh": "成功不是終點，失敗也不是致命傷；真正重要的是繼續前進的勇氣。", "note": "溫斯頓·邱吉爾（Winston Churchill）"},
+    {"en": "We do not remember days, we remember moments.", "zh": "我們記得的不是日子，而是那些瞬間。", "note": "切薩雷·帕韋澤（Cesare Pavese）"},
+    {"en": "It is better to light a candle than curse the darkness.", "zh": "點亮一根蠟燭，勝過咒罵黑暗。", "note": "諺語"}
+  ]
+}

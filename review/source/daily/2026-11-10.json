@@ -1,0 +1,17 @@
+{
+  "date": "2026-11-10",
+  "conversation": [
+    {"en": "How's your Tuesday treating you?", "zh": "你的星期二過得還順利嗎？", "note": "treat 在這裡是「對待」，是輕鬆的打招呼說法。"},
+    {"en": "I'm running on fumes today. I barely slept last night.", "zh": "我今天快撐不住了，昨晚幾乎沒睡。", "note": "running on fumes 是「靠最後一點力氣硬撐」，原指油快用完。"},
+    {"en": "Could I get a medium hot latte with oat milk, please?", "zh": "請給我一杯中杯熱拿鐵，用燕麥奶。", "note": "點咖啡時可加 with oat milk / almond milk 換奶類。"},
+    {"en": "Heads up, the meeting got moved to three o'clock.", "zh": "先提醒你一下，會議改到三點了。", "note": "Heads up 是「提醒、先知會一聲」，工作中很常用。"},
+    {"en": "I couldn't have done it without you. Thanks a million!", "zh": "沒有你我做不到，真的太感謝了！", "note": "Thanks a million 是「萬分感謝」，語氣親切。"}
+  ],
+  "wisdom": [
+    {"en": "What you do today can improve all your tomorrows.", "zh": "你今天所做的，能讓你所有的明天更好。", "note": "常被引述為拉爾夫·馬斯頓（Ralph Marston）的話"},
+    {"en": "The best revenge is massive success.", "zh": "最好的報復，就是巨大的成功。", "note": "常被歸於法蘭克·辛納屈（Frank Sinatra）"},
+    {"en": "Not in the clamor of the crowded street, not in the shouts and plaudits of the throng, but in ourselves, are triumph and defeat.", "zh": "勝利與失敗，不在喧鬧的街頭，也不在人群的歡呼裡，而在我們自己心中。", "note": "朗費羅（Henry Wadsworth Longfellow）"},
+    {"en": "A bird does not sing because it has an answer. It sings because it has a song.", "zh": "鳥兒歌唱，不是因為有答案，而是因為心中有一首歌。", "note": "常被引述為民間諺語，出處不確定（佚名）"},
+    {"en": "Courage is not the absence of fear, but the triumph over it.", "zh": "勇氣不是沒有恐懼，而是戰勝恐懼。", "note": "常被引述為納爾遜·曼德拉（Nelson Mandela）的話"}
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "date": "2026-10-28",
+  "conversation": [
+    {"en": "Hey, what's new with you?", "zh": "嘿，最近有什麼新鮮事嗎？", "note": "\"What's new?\" 是很常見的打招呼，回答 \"Not much, you?\"（沒什麼，你呢？）就很自然。"},
+    {"en": "Can I get a blueberry muffin and a hot tea, please?", "zh": "請給我一個藍莓馬芬和一杯熱茶，謝謝。", "note": "點餐用 \"Can I get...?\" 比 \"I want...\" 更自然、有禮貌。"},
+    {"en": "I'll be out of the office tomorrow, so just shoot me an email.", "zh": "我明天不在辦公室，有事就寄封信給我吧。", "note": "\"shoot me an email/text\" = 寄信／傳訊息給我，很口語的說法。"},
+    {"en": "Count me in! What time should I be there?", "zh": "算我一份！我幾點要到？", "note": "\"Count me in\" = 我要參加；相反是 \"Count me out\"（我不參加）。"},
+    {"en": "Oh, that's a relief. I was really worried.", "zh": "喔，那就放心了。我剛剛真的很擔心。", "note": "\"That's a relief\" = 鬆了一口氣、放心了。"}
+  ],
+  "wisdom": [
+    {"en": "The only thing we have to fear is fear itself.", "zh": "我們唯一需要恐懼的，就是恐懼本身。", "note": "富蘭克林・羅斯福（Franklin D. Roosevelt），1933 年就職演說"},
+    {"en": "I am the master of my fate, I am the captain of my soul.", "zh": "我是我命運的主宰，我是我靈魂的舵手。", "note": "威廉・歐內斯特・亨利（William Ernest Henley），〈Invictus〉"},
+    {"en": "To err is human, to forgive divine.", "zh": "犯錯是人之常情，寬恕則是神聖的。", "note": "亞歷山大・波普（Alexander Pope），《論批評》"},
+    {"en": "No act of kindness, no matter how small, is ever wasted.", "zh": "任何善行，無論多小，都不會白費。", "note": "伊索寓言〈獅子與老鼠〉"},
+    {"en": "Patience is a virtue.", "zh": "耐心是一種美德。", "note": "諺語"}
+  ]
+}

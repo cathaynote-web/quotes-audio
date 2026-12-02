@@ -1,0 +1,17 @@
+{
+  "date": "2026-11-02",
+  "conversation": [
+    {"en": "Back to the grind, huh? How was your weekend?", "zh": "又回到忙碌的日常啦？你週末過得怎樣？", "note": "back to the grind 是「回到每天辛苦的工作／例行公事」，週一上班打招呼超常聽到。"},
+    {"en": "Could I get a hot chocolate with whipped cream on top?", "zh": "可以給我一杯上面加鮮奶油的熱可可嗎？", "note": "whipped cream 是「打發的鮮奶油」；on top 是「加在上面」，點飲料常用。"},
+    {"en": "I'll get back to you by end of day.", "zh": "我今天下班前會回覆你。", "note": "get back to you 是「之後回覆你」；end of day（常寫成 EOD）是「今天下班前」，職場超常用。"},
+    {"en": "Let's not cut it too close. We should leave by six.", "zh": "別把時間抓得太緊，我們六點前就該出門。", "note": "cut it close 是「時間抓得很緊、差點來不及」。"},
+    {"en": "Thanks so much. That's a huge weight off my shoulders.", "zh": "真的很謝謝你，我心裡的大石頭終於放下了。", "note": "a weight off my shoulders 是「卸下肩上的重擔」，表示鬆了一口氣。"}
+  ],
+  "wisdom": [
+    {"en": "To see a world in a grain of sand, and a heaven in a wild flower.", "zh": "一粒沙中見世界，一朵野花裡見天堂。", "note": "威廉・布萊克（William Blake），〈天真的預言〉（Auguries of Innocence）"},
+    {"en": "Life is either a daring adventure or nothing at all.", "zh": "人生要不是一場大膽的冒險，就什麼都不是。", "note": "海倫・凱勒（Helen Keller），《敞開的門》（The Open Door）"},
+    {"en": "Life can only be understood backwards; but it must be lived forwards.", "zh": "人生只能往回看才看得懂，卻必須往前走才能活。", "note": "齊克果（Søren Kierkegaard），日記"},
+    {"en": "Better safe than sorry.", "zh": "小心駛得萬年船。", "note": "諺語；字面是「安全總比後悔好」，提醒做事寧可謹慎一點。"},
+    {"en": "There's no use crying over spilled milk.", "zh": "覆水難收，哭也沒用。", "note": "諺語；牛奶打翻了哭也沒用，指已經發生的事就別再懊惱，往前看。"}
+  ]
+}

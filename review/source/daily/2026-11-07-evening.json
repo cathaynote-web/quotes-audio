@@ -1,0 +1,17 @@
+{
+  "date": "2026-11-07-evening",
+  "conversation": [
+    {"en": "What sounds good for dinner? I'm open to anything.", "zh": "晚餐想吃什麼？我什麼都行。", "note": "What sounds good 是問「想吃什麼／哪個聽起來不錯」；I'm open to anything 是「我都可以／沒意見」。"},
+    {"en": "Want to take a drive and watch the sunset?", "zh": "要不要開車出去看日落？", "note": "take a drive 是「開車兜風」；watch the sunset 是看日落，週末傍晚很常聽到。"},
+    {"en": "I already showered. I'm not going back out tonight.", "zh": "我已經洗過澡了，今晚不打算再出門。", "note": "going back out 是「再出門」；美國人常拿「洗完澡」當今晚待在家的理由。"},
+    {"en": "Can you pass the remote? I can't find anything good.", "zh": "可以把遙控器遞給我嗎？我找不到好看的節目。", "note": "pass the remote = 把遙控器遞給我；can't find anything good 指電視／串流找不到好看的。"},
+    {"en": "Let's make Sunday a no-plans day.", "zh": "我們把星期天訂成什麼都不安排的一天吧。", "note": "a no-plans day 是口語「什麼都不排程的一天」，週末晚上決定明天放空很常見。"}
+  ],
+  "wisdom": [
+    {"en": "We are all in the gutter, but some of us are looking at the stars.", "zh": "我們都在陰溝裡，但有些人仍抬頭望著星星。", "note": "奧斯卡·王爾德（Oscar Wilde）"},
+    {"en": "Wherever you go, go with all your heart.", "zh": "無論去哪裡，都要全心全意地去。", "note": "孔子（Confucius）"},
+    {"en": "The wound is the place where the Light enters you.", "zh": "傷口，正是光進入你的地方。", "note": "魯米（Rumi）"},
+    {"en": "Gather ye rosebuds while ye may.", "zh": "趁還來得及，快去採擷玫瑰花蕾吧。", "note": "羅伯特·赫里克（Robert Herrick），意近「及時行樂」。"},
+    {"en": "Silence is a source of great strength.", "zh": "沉默是強大力量的泉源。", "note": "老子（Lao Tzu）"}
+  ]
+}

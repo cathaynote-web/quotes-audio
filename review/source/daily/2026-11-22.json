@@ -1,0 +1,57 @@
+{
+  "date": "2026-11-22",
+  "conversation": [
+    {
+      "en": "Sorry, I got held up at the front desk.",
+      "zh": "抱歉，我被櫃台那邊耽擱了。",
+      "note": "get held up = 被耽擱。"
+    },
+    {
+      "en": "What time do you close today?",
+      "zh": "你們今天幾點打烊？",
+      "note": "問商店或餐廳的打烊時間。"
+    },
+    {
+      "en": "My brain is fried after that meeting.",
+      "zh": "開完那個會，我腦子已經燒焦了。",
+      "note": "fried = 累到轉不動。"
+    },
+    {
+      "en": "Could you keep an eye on my bag for a minute?",
+      "zh": "可以幫忙看一下我的包包嗎？",
+      "note": "keep an eye on = 幫忙照看。"
+    },
+    {
+      "en": "That's a load off my mind.",
+      "zh": "這下我心裡的大石頭放下了。",
+      "note": "a load off my mind = 如釋重負。"
+    }
+  ],
+  "wisdom": [
+    {
+      "en": "Words are, of course, the most powerful drug used by mankind.",
+      "zh": "文字當然是人類使用過最強大的藥物。",
+      "note": "Rudyard Kipling（1923 年演說）"
+    },
+    {
+      "en": "Attention is the rarest and purest form of generosity.",
+      "zh": "關注是最罕見、也最純粹的慷慨。",
+      "note": "Simone Weil"
+    },
+    {
+      "en": "The cave you fear to enter holds the treasure you seek.",
+      "zh": "你不敢踏進的洞穴，藏著你所尋找的寶藏。",
+      "note": "常被歸於 Joseph Campbell，出處有爭議"
+    },
+    {
+      "en": "Nothing in life is to be feared, it is only to be understood.",
+      "zh": "人生中沒有什麼需要害怕，只需要去了解。",
+      "note": "常被歸於 Marie Curie，出處有爭議"
+    },
+    {
+      "en": "There are years that ask questions and years that answer.",
+      "zh": "有些年歲在發問，有些年歲在作答。",
+      "note": "Zora Neale Hurston"
+    }
+  ]
+}

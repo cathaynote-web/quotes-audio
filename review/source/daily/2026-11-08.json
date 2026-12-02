@@ -1,0 +1,17 @@
+{
+  "date": "2026-11-08",
+  "conversation": [
+    {"en": "I'm thinking of going for a hike this morning. Want to tag along?", "zh": "我早上想去爬個山，要不要一起來？", "note": "tag along 是「跟著一起去」，邀朋友加入行程時很常用，語氣很隨意。"},
+    {"en": "Could I get a toasted bagel with cream cheese, please?", "zh": "可以給我一個烤過的貝果，抹奶油乳酪嗎？", "note": "bagel with cream cheese 是美國超經典的早餐；toasted 是「烤過的」。"},
+    {"en": "Let's take it easy today. No alarms, no rush.", "zh": "今天就放輕鬆吧，不設鬧鐘、不趕時間。", "note": "take it easy 是「放輕鬆、慢慢來」，週末很適合說。"},
+    {"en": "I'm just going to do some laundry and tidy up a bit.", "zh": "我只是要洗個衣服、稍微整理一下。", "note": "do laundry 是「洗衣服」；tidy up 是「收拾、整理」。"},
+    {"en": "Sounds like fun! Keep me posted.", "zh": "聽起來很好玩！有消息再跟我說。", "note": "keep me posted 是「隨時告訴我最新狀況」，比 tell me 更口語自然。"}
+  ],
+  "wisdom": [
+    {"en": "Adopt the pace of nature: her secret is patience.", "zh": "跟隨大自然的步調吧：她的祕訣就是耐心。", "note": "拉爾夫·沃爾多·愛默生（Ralph Waldo Emerson）"},
+    {"en": "Rest is not idleness, and to lie sometimes on the grass under trees on a summer's day, listening to the murmur of the water, or watching the clouds float across the blue sky, is by no means a waste of time.", "zh": "休息不是懶散。夏日裡偶爾躺在樹下的草地上，聽著潺潺水聲，看著白雲飄過藍天，絕不是浪費時間。", "note": "約翰·盧伯克（John Lubbock），《The Use of Life》"},
+    {"en": "I have spread my dreams under your feet; tread softly because you tread on my dreams.", "zh": "我已把我的夢鋪在你的腳下；請輕輕地踩，因為你踩著的是我的夢。", "note": "葉慈（W. B. Yeats），詩作《He Wishes for the Cloths of Heaven》"},
+    {"en": "A rolling stone gathers no moss.", "zh": "滾石不生苔。（常比喻經常變動難以累積，也可指保持活動就不會停滯。）", "note": "諺語"},
+    {"en": "Easy come, easy go.", "zh": "來得容易，去得也快。", "note": "諺語"}
+  ]
+}

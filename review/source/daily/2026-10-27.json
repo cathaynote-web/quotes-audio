@@ -1,0 +1,17 @@
+{
+  "date": "2026-10-27",
+  "conversation": [
+    {"en": "How's your week going so far?", "zh": "你這週到目前為止過得怎麼樣？", "note": "\"so far\" = 到目前為止，週間閒聊的好開場。"},
+    {"en": "I'm stuck in traffic. Go ahead and start without me.", "zh": "我塞在車陣裡了。你們先開始，不用等我。", "note": "\"stuck in traffic\" = 塞車；\"go ahead\" = 請便、先做吧。"},
+    {"en": "Could I get that with no ice, please?", "zh": "請問可以幫我去冰嗎？", "note": "點飲料說 \"no ice\"（去冰）或 \"light ice\"（少冰）。"},
+    {"en": "Let's get the ball rolling on this project.", "zh": "我們開始動手做這個專案吧。", "note": "\"get the ball rolling\" = 讓事情開始動起來，職場常用。"},
+    {"en": "Seriously? That's hilarious!", "zh": "真的假的？太好笑了吧！", "note": "\"hilarious\" = 超好笑，比 funny 更強烈。"}
+  ],
+  "wisdom": [
+    {"en": "Believe you can and you're halfway there.", "zh": "相信自己做得到，你就已經成功一半了。", "note": "西奧多·羅斯福（Theodore Roosevelt）"},
+    {"en": "Love all, trust a few, do wrong to none.", "zh": "愛所有人，信任少數人，不負任何人。", "note": "莎士比亞《終成眷屬》（All's Well That Ends Well）"},
+    {"en": "Tis better to have loved and lost than never to have loved at all.", "zh": "愛過而失去，勝過從未愛過。", "note": "丁尼生（Alfred Tennyson）《悼念集》（In Memoriam A.H.H.）"},
+    {"en": "Every journey begins with a smile.", "zh": "每段旅程都從一個微笑開始。", "note": "佚名"},
+    {"en": "There's no place like home.", "zh": "沒有任何地方比得上家。", "note": "諺語"}
+  ]
+}

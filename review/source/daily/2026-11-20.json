@@ -1,0 +1,57 @@
+{
+  "date": "2026-11-20",
+  "conversation": [
+    {
+      "en": "I'm swamped at work this week, but let's catch up soon.",
+      "zh": "我這週工作忙翻了,不過我們找時間聊聊吧。",
+      "note": "swamped = 忙得不可開交;catch up = 敘舊、聊近況。"
+    },
+    {
+      "en": "Is this seat taken?",
+      "zh": "這個位子有人坐嗎?",
+      "note": "入座前的禮貌問法,回 'Nope, it's all yours.'"
+    },
+    {
+      "en": "I'll have the same, but with no onions.",
+      "zh": "我要一樣的,但不要洋蔥。",
+      "note": "點餐時 the same 表示跟前面的人一樣。"
+    },
+    {
+      "en": "Sounds like a plan. See you Saturday!",
+      "zh": "聽起來不錯,週六見!",
+      "note": "Sounds like a plan = 就這麼說定了。"
+    },
+    {
+      "en": "Heads up, the meeting got moved to three.",
+      "zh": "先跟你說一聲,會議改到三點了。",
+      "note": "Heads up = 事先提醒。"
+    }
+  ],
+  "wisdom": [
+    {
+      "en": "Tell me and I forget; teach me and I may remember; involve me and I learn.",
+      "zh": "告訴我,我會忘;教導我,我或許記得;讓我參與,我才學會。",
+      "note": "常被歸於富蘭克林或荀子,出處有爭議"
+    },
+    {
+      "en": "The woods are lovely, dark and deep.",
+      "zh": "樹林可愛,幽暗而深邃。",
+      "note": "羅伯特·佛洛斯特(Robert Frost)《雪夜林畔小駐》"
+    },
+    {
+      "en": "Hitch your wagon to a star.",
+      "zh": "把你的馬車繫在星星上(志向要高遠)。",
+      "note": "拉爾夫·沃爾多·愛默生(Ralph Waldo Emerson)"
+    },
+    {
+      "en": "I wandered lonely as a cloud.",
+      "zh": "我像一朵雲,孤獨地漫遊。",
+      "note": "威廉·華茲華斯(William Wordsworth)詩句《水仙》"
+    },
+    {
+      "en": "Nature does not hurry, yet everything is accomplished.",
+      "zh": "大自然從不匆忙，卻成就了萬物。",
+      "note": "常被歸於老子，出處有爭議"
+    }
+  ]
+}

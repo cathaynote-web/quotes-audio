@@ -1,0 +1,17 @@
+{
+  "date": "2026-11-01",
+  "conversation": [
+    {"en": "Can you believe it's already November? This year flew by.", "zh": "你能相信已經十一月了嗎？今年過得好快。", "note": "flew by 是「（時間）飛逝」，fly by 的過去式，聊時間過很快時超常用。"},
+    {"en": "I'm still recovering from last night's party.", "zh": "我還在從昨晚的派對中恢復元氣。", "note": "recover from 原意是「從（病）中康復」，口語常拿來誇張地說玩太累還沒回神。"},
+    {"en": "Do you want to go for a bike ride? The weather's perfect today.", "zh": "要不要去騎個腳踏車？今天天氣超棒的。", "note": "go for a + 活動（walk / ride / run / swim）是「去…一下」的自然說法。"},
+    {"en": "Could I get a stack of pancakes and a side of bacon?", "zh": "可以給我一份鬆餅和一份培根配菜嗎？", "note": "a stack of pancakes 是「一疊鬆餅」；a side of 是「一份配菜」，美式早午餐點餐常用。"},
+    {"en": "No pressure, but let me know by tonight if you can make it.", "zh": "不勉強啦，但能不能來今晚前跟我說一聲。", "note": "No pressure 是「沒壓力、不勉強」；make it 在這裡是「能到場、趕得上」。"}
+  ],
+  "wisdom": [
+    {"en": "How we spend our days is, of course, how we spend our lives.", "zh": "我們如何度過每一天，當然也就是我們如何度過一生。", "note": "安妮・迪勒（Annie Dillard），《寫作人生》（The Writing Life）"},
+    {"en": "Delicious autumn! My very soul is wedded to it.", "zh": "美好的秋天！我的靈魂與它緊緊相依。", "note": "喬治・艾略特（George Eliot），書信中的句子"},
+    {"en": "Kind words can be short and easy to speak, but their echoes are truly endless.", "zh": "好話簡短又容易說出口，但它的迴響卻是無窮無盡。", "note": "德蕾莎修女（Mother Teresa）"},
+    {"en": "You reap what you sow.", "zh": "種瓜得瓜，種豆得豆。", "note": "諺語；字面是「你種什麼就收什麼」，指付出什麼就得到什麼結果。"},
+    {"en": "Out of sight, out of mind.", "zh": "眼不見，心不念。", "note": "諺語；看不到的東西，很容易就被忘記了。"}
+  ]
+}

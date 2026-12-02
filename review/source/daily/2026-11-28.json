@@ -1,0 +1,82 @@
+{
+ "date": "2026-11-28",
+ "conversation": [
+  {
+   "en": "I locked myself out of my apartment. Do you know a good locksmith around here?",
+   "zh": "我把自己鎖在公寓門外了。你知道這附近有不錯的鎖匠嗎？",
+   "note": "lock oneself out = 把自己鎖在門外（鑰匙忘在裡面）；locksmith = 鎖匠。"
+  },
+  {
+   "en": "Dibs on the last slice!",
+   "zh": "最後一片（披薩）我先預訂了！",
+   "note": "dibs on… = 「…是我的！」先喊先贏，朋友間很常用的口語。"
+  },
+  {
+   "en": "Can you give me a ballpark figure before we sign anything?",
+   "zh": "在我們簽約之前，可以先給我一個大概的數字嗎？",
+   "note": "ballpark figure = 粗略估計的數字，問價格或費用時超常用。"
+  },
+  {
+   "en": "My phone's at two percent. Is there an outlet I can use?",
+   "zh": "我的手機只剩 2% 的電了。這裡有插座可以用嗎？",
+   "note": "outlet = 美式「插座」（英式說 socket）；my phone's about to die 也是常見說法。"
+  },
+  {
+   "en": "Sorry, I think you have the wrong number.",
+   "zh": "不好意思，你應該是打錯電話了。",
+   "note": "接到打錯的電話時最自然的回法。"
+  },
+  {
+   "en": "I'm kind of a picky eater, so I'll just stick with the cheeseburger.",
+   "zh": "我有點挑食，所以我就點起司漢堡就好。",
+   "note": "picky eater = 挑食的人；stick with = 維持原本的選擇，不換。"
+  },
+  {
+   "en": "Could you gift-wrap this for me? It's for my sister's birthday.",
+   "zh": "可以幫我把這個包裝成禮物嗎？是要送我妹妹的生日禮物。",
+   "note": "gift-wrap = 包裝禮物；美國很多店會提供（有時要另外付費）。"
+  },
+  {
+   "en": "Can you send me a calendar invite so I don't forget?",
+   "zh": "可以寄個行事曆邀請給我嗎？這樣我才不會忘記。",
+   "note": "calendar invite = 會議／行程的行事曆邀請，美國職場日常用語。"
+  },
+  {
+   "en": "I got a flat tire on the freeway this morning. What a way to start the day!",
+   "zh": "我今天早上在高速公路上爆胎了。這一天的開始還真「精彩」！",
+   "note": "flat tire = 爆胎、輪胎沒氣；What a way to start the day! = 帶點自嘲的反話。"
+  },
+  {
+   "en": "It's freezing out there, so make sure you bundle up.",
+   "zh": "外面超冷的，記得多穿一點、包緊一點。",
+   "note": "bundle up = 穿得暖暖的、層層包好，冬天美國人常這樣叮嚀。"
+  }
+ ],
+ "wisdom": [
+  {
+   "en": "The world is full of magic things, patiently waiting for our senses to grow sharper.",
+   "zh": "世界充滿了神奇的事物，耐心等待我們的感官變得更敏銳。",
+   "note": "Eden Phillpotts（伊登·菲爾波茨），《A Shadow Passes》；常被誤傳為葉慈所說"
+  },
+  {
+   "en": "Not knowing when the dawn will come, I open every door.",
+   "zh": "不知道黎明何時到來，所以我打開每一扇門。",
+   "note": "Emily Dickinson（艾蜜莉·狄金生）詩作〈Not knowing when the Dawn will come〉"
+  },
+  {
+   "en": "Keep a green tree in your heart and perhaps a singing bird will come.",
+   "zh": "在心中種一棵常青樹，或許就會有一隻歌唱的鳥飛來。",
+   "note": "諺語（常被稱為中國諺語）"
+  },
+  {
+   "en": "One kind word can warm three winter months.",
+   "zh": "一句溫暖的話，能讓整個寒冬三個月都暖起來。",
+   "note": "日本諺語（英譯）"
+  },
+  {
+   "en": "There is no friend as loyal as a book.",
+   "zh": "沒有任何朋友比一本書更忠實。",
+   "note": "常被歸於海明威（Ernest Hemingway），出處有爭議"
+  }
+ ]
+}

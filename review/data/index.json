@@ -1,0 +1,36 @@
+{
+  "categories": [
+    {
+      "id": "conversation",
+      "zh": "每日會話",
+      "file": "conversation.json",
+      "count": 300,
+      "dates": 53
+    },
+    {
+      "id": "wisdom",
+      "zh": "智慧語",
+      "file": "wisdom.json",
+      "count": 265,
+      "dates": 53
+    },
+    {
+      "id": "medical",
+      "zh": "醫學英文",
+      "file": "medical.json",
+      "count": 734,
+      "dates": 16
+    },
+    {
+      "id": "stories",
+      "zh": "小故事",
+      "file": "stories.json",
+      "count": 18,
+      "dates": 2
+    }
+  ],
+  "warnings": [
+    "build-2026-11-01.py: no SYS_ZH/SYS_EN variables; used the page title (心血管系統 / Cardiovascular System)",
+    "build.py: date taken from log.txt (2026-11-02, respiratory) because the script defaults to today"
+  ]
+}

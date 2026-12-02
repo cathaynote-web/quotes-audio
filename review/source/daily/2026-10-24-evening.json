@@ -1,0 +1,58 @@
+{
+ "date": "2026-10-24-evening",
+ "conversation": [
+  {
+   "en": "How was your Saturday? Do anything fun?",
+   "zh": "你星期六過得怎樣？有做什麼好玩的嗎？",
+   "note": ""
+  },
+  {
+   "en": "We should hang out more often.",
+   "zh": "我們應該更常一起出來玩。",
+   "note": "hang out 是「一起混、出去玩」，朋友之間超常用。"
+  },
+  {
+   "en": "I'm craving pizza. Want to order in?",
+   "zh": "我好想吃披薩，要不要叫外送？",
+   "note": "order in 是「叫外送到家吃」；craving 是「很想吃某樣東西」。",
+   "voice": "en-US-AriaNeural"
+  },
+  {
+   "en": "Ugh, I can't believe the weekend's almost over.",
+   "zh": "唉，真不敢相信週末快結束了。",
+   "note": ""
+  },
+  {
+   "en": "Let's get together again soon. I had a blast!",
+   "zh": "我們很快再聚吧，今天玩得超開心！",
+   "note": "have a blast 是「玩得非常開心」。"
+  }
+ ],
+ "wisdom": [
+  {
+   "en": "Do what you can, with what you have, where you are.",
+   "zh": "在你所在之處，用你所擁有的，做你能做的。",
+   "note": "Theodore Roosevelt（老羅斯福）"
+  },
+  {
+   "en": "Nothing is impossible; the word itself says 'I'm possible'!",
+   "zh": "沒有不可能的事，這個字本身就在說「我可以」！",
+   "note": "Audrey Hepburn（奧黛麗・赫本）"
+  },
+  {
+   "en": "I dwell in possibility.",
+   "zh": "我棲居於無限的可能之中。",
+   "note": "Emily Dickinson（艾蜜莉・狄金生）"
+  },
+  {
+   "en": "An apple a day keeps the doctor away.",
+   "zh": "一天一蘋果，醫生遠離我。",
+   "note": "諺語"
+  },
+  {
+   "en": "Little by little, one travels far.",
+   "zh": "一點一滴，終能走得很遠。",
+   "note": "諺語"
+  }
+ ]
+}

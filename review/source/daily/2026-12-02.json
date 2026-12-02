@@ -1,0 +1,82 @@
+{
+  "date": "2026-12-02",
+  "conversation": [
+    {
+      "en": "The wait's about forty minutes. Want to put our name down anyway?",
+      "zh": "大概要等四十分鐘，還是要先登記名字嗎？",
+      "note": "put one's name down＝登記、排候位"
+    },
+    {
+      "en": "These are a little snug. Do you have them in a half size up?",
+      "zh": "這雙有點緊，有大半號的嗎？",
+      "note": "snug＝合身偏緊；a half size up＝大半號（買鞋常用）"
+    },
+    {
+      "en": "I'll Venmo you for my share of the Uber.",
+      "zh": "我的那份 Uber 車錢再用 Venmo 轉給你。",
+      "note": "Venmo 當動詞＝用 Venmo 轉帳（美國常見）；my share＝我該付的那份"
+    },
+    {
+      "en": "Sorry, my phone was on silent. Did you need something?",
+      "zh": "抱歉，我手機開靜音了。你找我有事嗎？",
+      "note": "on silent＝靜音模式"
+    },
+    {
+      "en": "Sounds good. Just let me know if anything changes on your end.",
+      "zh": "好的，你那邊如果有什麼變動再跟我說。",
+      "note": "on your end＝在你那邊（工作、聯絡時常用）"
+    },
+    {
+      "en": "I'm locked out of my account because I forgot my password again.",
+      "zh": "我又忘記密碼，帳號被鎖住進不去了。",
+      "note": "be locked out of＝被鎖在外面、進不去"
+    },
+    {
+      "en": "I'm parked in a loading zone, so I need to make this quick.",
+      "zh": "我車停在卸貨區，所以得速戰速決。",
+      "note": "loading zone＝卸貨區；make it quick＝動作快一點"
+    },
+    {
+      "en": "I saw it cheaper online. Do you guys do price matching?",
+      "zh": "我在網路上看到比較便宜，你們有比價（保證最低價）嗎？",
+      "note": "price matching＝價格比對，店家同意比照其他通路的較低價"
+    },
+    {
+      "en": "Taking the train is a no-brainer. Parking downtown is a nightmare.",
+      "zh": "搭火車根本不用想，市區停車簡直是惡夢。",
+      "note": "no-brainer＝不用考慮的簡單決定；a nightmare＝很麻煩、很痛苦的事"
+    },
+    {
+      "en": "I'm getting my hair cut after work, so I might be a few minutes late for dinner.",
+      "zh": "我下班後要去剪頭髮，晚餐可能會晚幾分鐘到。",
+      "note": "get one's hair cut＝（請人）剪頭髮，get + 受詞 + p.p. 表示請別人做"
+    }
+  ],
+  "wisdom": [
+    {
+      "en": "When the well is dry, we know the worth of water.",
+      "zh": "井乾了，才知道水的可貴。",
+      "note": "班傑明・富蘭克林（Benjamin Franklin），《窮理查年鑑》（1746）"
+    },
+    {
+      "en": "The child is father of the man.",
+      "zh": "孩童是成人之父。（童年塑造了一個人）",
+      "note": "威廉・華茲華斯（William Wordsworth），〈My Heart Leaps Up〉（1802）"
+    },
+    {
+      "en": "Who has seen the wind? Neither I nor you: but when the leaves hang trembling, the wind is passing through.",
+      "zh": "誰曾看見風？你沒有，我也沒有；但當樹葉輕輕顫動，就是風正經過。",
+      "note": "克莉絲蒂娜・羅塞蒂（Christina Rossetti），《Sing-Song》（1872）"
+    },
+    {
+      "en": "Even the longest day has its end.",
+      "zh": "再漫長的一天，也總會結束。",
+      "note": "諺語"
+    },
+    {
+      "en": "What the eye doesn't see, the heart doesn't grieve over.",
+      "zh": "眼不見，心不煩。",
+      "note": "英國諺語"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "date": "2026-10-31-evening",
+  "conversation": [
+    {
+      "en": "We ran out of candy already! The kids came in waves.",
+      "zh": "糖果已經發完了！小朋友一波一波地來。",
+      "note": "run out of = 用完；in waves = 一波接一波。萬聖節晚上發糖的常見對話。"
+    },
+    {
+      "en": "Want to come to our Halloween party tonight? It's going to be a lot of fun.",
+      "zh": "今晚要不要來我們的萬聖節派對？一定會很好玩。",
+      "note": "Want to...? 是 Do you want to...? 的口語省略，邀約時超常用。"
+    },
+    {
+      "en": "I'm so full. I think I need to go for a walk.",
+      "zh": "我好飽，我想我得去散散步。",
+      "note": "go for a walk = 去散步；go for a + 名詞（run、drive、swim）是很常見的句型。"
+    },
+    {
+      "en": "It's getting chilly. You might want to bring a jacket.",
+      "zh": "天氣變涼了，你最好帶件外套。",
+      "note": "chilly = 有點冷、涼颼颼；You might want to... 是很委婉的建議說法。"
+    },
+    {
+      "en": "I'm totally with you on that.",
+      "zh": "這點我完全同意你。",
+      "note": "I'm with you on that = 我同意你的看法，比 I agree 更口語。"
+    }
+  ],
+  "wisdom": [
+    {
+      "en": "The only journey is the one within.",
+      "zh": "唯一的旅程，是走向內心的旅程。",
+      "note": "常被歸於 Rainer Maria Rilke（里爾克）"
+    },
+    {
+      "en": "Knowing yourself is the beginning of all wisdom.",
+      "zh": "認識自己是一切智慧的開端。",
+      "note": "常被歸於 Aristotle（亞里斯多德）"
+    },
+    {
+      "en": "The best way to find yourself is to lose yourself in the service of others.",
+      "zh": "找到自己最好的方法，是投入去幫助別人。",
+      "note": "常被歸於 Mahatma Gandhi（甘地）"
+    },
+    {
+      "en": "Necessity is the mother of invention.",
+      "zh": "需要是發明之母。",
+      "note": "諺語"
+    },
+    {
+      "en": "A watched pot never boils.",
+      "zh": "心急水不沸；越盯著等，時間越難熬。",
+      "note": "諺語"
+    }
+  ]
+}

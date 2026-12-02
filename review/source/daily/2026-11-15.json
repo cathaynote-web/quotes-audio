@@ -1,0 +1,57 @@
+{
+ "date": "2026-11-15",
+ "conversation": [
+  {
+   "en": "How was your weekend?",
+   "zh": "你週末過得如何？",
+   "note": "週一見面最常見的寒暄。"
+  },
+  {
+   "en": "I'm running a little late. Be there in ten!",
+   "zh": "我會晚一點到，十分鐘後到！",
+   "note": "running late 是「會遲到」；Be there in ten 是口語省略。"
+  },
+  {
+   "en": "I'm starving. What are you in the mood for?",
+   "zh": "我餓死了。你想吃什麼？",
+   "note": "starving 是「超餓」；in the mood for 是「想要…的心情」。"
+  },
+  {
+   "en": "Let me know if you need anything.",
+   "zh": "需要什麼就跟我說。",
+   "note": "友善又不強迫的客套話。"
+  },
+  {
+   "en": "Don't worry about it. It's no big deal.",
+   "zh": "別擔心，沒什麼大不了。",
+   "note": "no big deal 用來安撫對方或表示不介意。"
+  }
+ ],
+ "wisdom": [
+  {
+   "en": "Life is what happens while you are busy making other plans.",
+   "zh": "人生就是在你忙著做別的計畫時發生的事。",
+   "note": "John Lennon《Beautiful Boy》歌詞（Allen Saunders 先有類似說法）"
+  },
+  {
+   "en": "Great things are done by a series of small things brought together.",
+   "zh": "偉大的事，是由一連串小事累積而成。",
+   "note": "Vincent van Gogh（常見引述）"
+  },
+  {
+   "en": "Kindness is a language which the deaf can hear and the blind can see.",
+   "zh": "善良是聾人聽得見、盲人看得見的語言。",
+   "note": "Mark Twain（常見引述）"
+  },
+  {
+   "en": "Where there is love, there is life.",
+   "zh": "有愛之處，就有生命。",
+   "note": "Mahatma Gandhi（常見引述）"
+  },
+  {
+   "en": "Patience is bitter, but its fruit is sweet.",
+   "zh": "耐心雖苦，果實卻甜。",
+   "note": "Aristotle（常見引述）"
+  }
+ ]
+}

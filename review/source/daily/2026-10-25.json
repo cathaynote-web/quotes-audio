@@ -1,0 +1,57 @@
+{
+ "date": "2026-10-25",
+ "conversation": [
+  {
+   "en": "Lazy Sunday, huh? I'm still in my pajamas.",
+   "zh": "懶洋洋的星期天對吧？我到現在還穿著睡衣。",
+   "note": "Lazy Sunday = 懶散悠閒的星期天；huh 放句尾表示「對吧？」"
+  },
+  {
+   "en": "Want to grab brunch? I know a great spot nearby.",
+   "zh": "要不要去吃早午餐？我知道附近有家很棒的店。",
+   "note": "grab = 隨便吃／買一下（口語）；spot = 地方、店"
+  },
+  {
+   "en": "I'm good, thanks. I just ate.",
+   "zh": "不用了，謝謝，我剛吃過。",
+   "note": "I'm good = 婉拒時的「不用了」，不是「我很好」"
+  },
+  {
+   "en": "It's been a long week. I really needed this.",
+   "zh": "這週好漫長，我真的很需要這樣放鬆一下。",
+   "note": "I needed this = 這正是我需要的（享受休息時常說）"
+  },
+  {
+   "en": "Let's call it a day and pick it up tomorrow.",
+   "zh": "今天就到這裡吧，明天再繼續。",
+   "note": "call it a day = 今天收工；pick it up = 接著做"
+  }
+ ],
+ "wisdom": [
+  {
+   "en": "Be kind, for everyone you meet is fighting a hard battle.",
+   "zh": "待人要和善，因為你遇到的每個人都在打一場艱難的仗。",
+   "note": "常被歸於 Ian Maclaren（伊恩·麥克拉倫），出處有爭議"
+  },
+  {
+   "en": "In the middle of difficulty lies opportunity.",
+   "zh": "困難之中，藏著機會。",
+   "note": "常被歸於 Albert Einstein（愛因斯坦），出處有爭議"
+  },
+  {
+   "en": "A thing of beauty is a joy for ever.",
+   "zh": "美的事物，是永恆的喜悅。",
+   "note": "John Keats（約翰·濟慈）《Endymion》"
+  },
+  {
+   "en": "Don't judge a book by its cover.",
+   "zh": "不要以貌取人。",
+   "note": "諺語（直譯：別用封面評斷一本書）"
+  },
+  {
+   "en": "The pen is mightier than the sword.",
+   "zh": "筆比劍更有力量。",
+   "note": "Edward Bulwer-Lytton（愛德華·布爾沃-利頓）劇作《Richelieu》"
+  }
+ ]
+}

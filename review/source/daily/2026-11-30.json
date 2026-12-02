@@ -1,0 +1,82 @@
+{
+  "date": "2026-11-30",
+  "conversation": [
+    {
+      "en": "Do you know if this bus stops anywhere near the museum?",
+      "zh": "你知道這班公車有沒有停在博物館附近嗎？",
+      "note": ""
+    },
+    {
+      "en": "I'm thinking about getting bangs. Talk me out of it.",
+      "zh": "我在考慮剪瀏海，快勸我打消念頭。",
+      "note": "talk someone out of something＝勸某人別做某事"
+    },
+    {
+      "en": "Would you mind keeping an eye on my bag for a sec?",
+      "zh": "可以幫我顧一下包包嗎？一下下就好。",
+      "note": "keep an eye on＝幫忙看著；for a sec＝一下子"
+    },
+    {
+      "en": "We should totally carpool to the game on Sunday.",
+      "zh": "我們週日去看球賽真的應該一起共乘。",
+      "note": "carpool＝共乘、輪流開車載大家"
+    },
+    {
+      "en": "The line at the DMV was out the door.",
+      "zh": "監理站排隊排到門外去了。",
+      "note": "DMV＝美國監理站；out the door＝人多到排到門外"
+    },
+    {
+      "en": "Can you break a twenty? I need change for the parking meter.",
+      "zh": "你能幫我把二十塊換開嗎？我需要零錢投停車計時器。",
+      "note": "break a twenty＝把20元鈔票換成零錢"
+    },
+    {
+      "en": "My neighbor's dog barked all night, so I barely got any shut-eye.",
+      "zh": "鄰居的狗叫了一整晚，我幾乎沒睡到。",
+      "note": "shut-eye＝睡眠（口語）"
+    },
+    {
+      "en": "I'll bring a salad to the potluck. Is anyone handling dessert?",
+      "zh": "我會帶沙拉去百樂餐聚會，有人負責甜點嗎？",
+      "note": "potluck＝每人帶一道菜的聚餐"
+    },
+    {
+      "en": "That movie was way overhyped, if you ask me.",
+      "zh": "要我說的話，那部電影被吹捧得太過頭了。",
+      "note": "overhyped＝被過度炒作；if you ask me＝依我看"
+    },
+    {
+      "en": "My dentist told me to floss more. Big surprise.",
+      "zh": "牙醫叫我要多用牙線，真是一點都不意外。",
+      "note": "Big surprise. 在這裡是反諷，意思是「一點也不意外」"
+    }
+  ],
+  "wisdom": [
+    {
+      "en": "Do not be afraid of growing slowly; be afraid only of standing still.",
+      "zh": "不怕慢慢成長，只怕停滯不前。",
+      "note": "中國諺語（不怕慢，只怕站）"
+    },
+    {
+      "en": "The day is short, the work is great.",
+      "zh": "日子短暫，工作繁多。",
+      "note": "Rabbi Tarfon，《先賢語錄》（Pirkei Avot）2:15"
+    },
+    {
+      "en": "Where there is no wind, row.",
+      "zh": "沒有風的時候，就划槳吧。",
+      "note": "諺語（葡萄牙諺語）"
+    },
+    {
+      "en": "Sometimes the heart sees what is invisible to the eye.",
+      "zh": "有時候，心能看見眼睛看不見的東西。",
+      "note": "H. Jackson Brown Jr."
+    },
+    {
+      "en": "The mountains are calling and I must go.",
+      "zh": "群山在呼喚，我必須啟程。",
+      "note": "John Muir（約翰．繆爾），1873年書信"
+    }
+  ]
+}

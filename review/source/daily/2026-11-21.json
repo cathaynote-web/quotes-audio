@@ -1,0 +1,57 @@
+{
+  "date": "2026-11-21",
+  "conversation": [
+    {
+      "en": "I could really go for a coffee right now.",
+      "zh": "我現在超想來杯咖啡。",
+      "note": "go for = 很想要某物。"
+    },
+    {
+      "en": "Mind if I squeeze past you?",
+      "zh": "介意我從你旁邊擠過去嗎？",
+      "note": "Mind if I…? 是禮貌請求，回 \"Go ahead.\""
+    },
+    {
+      "en": "Could you bag these separately, please?",
+      "zh": "可以請你分開裝袋嗎？",
+      "note": "separately = 分開。"
+    },
+    {
+      "en": "Give me a second to wrap this up, then I'm all yours.",
+      "zh": "讓我先把手邊的事收個尾，接著就交給你了。",
+      "note": "wrap up = 收尾、結束。"
+    },
+    {
+      "en": "Whenever you're free works for me.",
+      "zh": "你什麼時候有空都可以。",
+      "note": "works for me = 對我來說沒問題。"
+    }
+  ],
+  "wisdom": [
+    {
+      "en": "Tell me the weight of a fallen leaf, and I will tell you the weight of a sigh.",
+      "zh": "告訴我一片落葉有多重，我就告訴你一聲嘆息有多重。",
+      "note": "佚名"
+    },
+    {
+      "en": "A small lantern still lights the whole path, one step at a time.",
+      "zh": "一盞小燈，仍能一步一步照亮整條路。",
+      "note": "佚名"
+    },
+    {
+      "en": "Every morning is a blank page with your name on it.",
+      "zh": "每個清晨都是一張寫著你名字的白紙。",
+      "note": "佚名"
+    },
+    {
+      "en": "The best time to rest is when you don't have time for it.",
+      "zh": "最該休息的時候，就是你覺得沒時間休息的時候。",
+      "note": "常被歸於不同人,出處有爭議"
+    },
+    {
+      "en": "Slow rivers still reach the sea.",
+      "zh": "再慢的河，也終會流到海。",
+      "note": "佚名"
+    }
+  ]
+}

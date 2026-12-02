@@ -1,0 +1,17 @@
+{
+  "date": "2026-11-04",
+  "conversation": [
+    {"en": "Mind if I sit here? All the other tables are taken.", "zh": "可以坐這裡嗎？其他桌子都滿了。", "note": "Mind if I...? 是客氣地徵求同意；tables are taken 表示「位子都被佔了」。"},
+    {"en": "I'm starving. Let's order some appetizers while we wait.", "zh": "我餓壞了。等主餐的時候先點些開胃菜吧。", "note": "starving 口語常誇張成「超餓」；appetizers 是開胃菜／前菜。"},
+    {"en": "Could you bump up the heat a little? It's freezing in here.", "zh": "可以把暖氣調高一點嗎？這裡超冷。", "note": "bump up 是「調高、增加」；freezing 口語常用來誇張「很冷」。"},
+    {"en": "I'll shoot you a text when I'm on my way.", "zh": "我出門的時候會傳簡訊給你。", "note": "shoot someone a text 是口語「傳簡訊給某人」；on my way 表示「在路上／出發了」。"},
+    {"en": "That works for me. See you then!", "zh": "我沒問題，到時候見！", "note": "That works for me 表示「這樣可以／對我來說沒問題」，約時間超常用。"}
+  ],
+  "wisdom": [
+    {"en": "What lies behind us and what lies before us are tiny matters compared to what lies within us.", "zh": "過去與未來的事，與我們內心所擁有的相比，都微不足道。", "note": "拉爾夫·沃爾多·愛默生（Ralph Waldo Emerson）"},
+    {"en": "The best way out is always through.", "zh": "最好的出路，永遠是走過去。", "note": "羅伯特·弗羅斯特（Robert Frost）"},
+    {"en": "He who has a why to live can bear almost any how.", "zh": "知道為何而活的人，幾乎能承受任何怎麼活。", "note": "弗里德里希·尼采（Friedrich Nietzsche）"},
+    {"en": "Birds of a feather flock together.", "zh": "物以類聚，人以群分。", "note": "諺語"},
+    {"en": "Look before you leap.", "zh": "三思而後行。", "note": "諺語"}
+  ]
+}

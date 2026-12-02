@@ -1,0 +1,2656 @@
+{
+  "id": "wisdom",
+  "zh": "智慧語",
+  "items": [
+    {
+      "id": "wisdom:2026-10-17:quote:the-best-time-to-plant-a-tree-was-twenty-years-a",
+      "category": "wisdom",
+      "date": "2026-10-17",
+      "section": "quote",
+      "en": "The best time to plant a tree was twenty years ago. The second best time is now.",
+      "zh": "種一棵樹最好的時間是二十年前，其次是現在。",
+      "ord": 0,
+      "note": "諺語"
+    },
+    {
+      "id": "wisdom:2026-10-17:quote:keep-your-face-always-toward-the-sunshine-and-sh",
+      "category": "wisdom",
+      "date": "2026-10-17",
+      "section": "quote",
+      "en": "Keep your face always toward the sunshine, and shadows will fall behind you.",
+      "zh": "永遠面向陽光，陰影就會落在你身後。",
+      "ord": 1,
+      "note": "Walt Whitman（惠特曼）"
+    },
+    {
+      "id": "wisdom:2026-10-17:quote:it-does-not-matter-how-slowly-you-go-as-long-as-",
+      "category": "wisdom",
+      "date": "2026-10-17",
+      "section": "quote",
+      "en": "It does not matter how slowly you go as long as you do not stop.",
+      "zh": "只要不停下腳步，走得多慢都沒關係。",
+      "ord": 2,
+      "note": "Confucius（孔子）英譯"
+    },
+    {
+      "id": "wisdom:2026-10-17:quote:happiness-is-not-something-ready-made-it-comes-f",
+      "category": "wisdom",
+      "date": "2026-10-17",
+      "section": "quote",
+      "en": "Happiness is not something ready made. It comes from your own actions.",
+      "zh": "幸福不是現成的，它來自你自己的行動。",
+      "ord": 3,
+      "note": "Dalai Lama（達賴喇嘛）"
+    },
+    {
+      "id": "wisdom:2026-10-17:quote:every-day-may-not-be-good-but-there-is-something",
+      "category": "wisdom",
+      "date": "2026-10-17",
+      "section": "quote",
+      "en": "Every day may not be good, but there is something good in every day.",
+      "zh": "不是每一天都美好，但每一天都有美好的事物。",
+      "ord": 4,
+      "note": "佚名"
+    },
+    {
+      "id": "wisdom:2026-10-18-evening:quote:the-woods-are-lovely-dark-and-deep-but-i-have-pr",
+      "category": "wisdom",
+      "date": "2026-10-18-evening",
+      "section": "quote",
+      "en": "The woods are lovely, dark and deep, but I have promises to keep, and miles to go before I sleep.",
+      "zh": "樹林美麗、幽暗而深邃，但我還有承諾要守，還有好幾哩路要走，才能安睡。",
+      "ord": 0,
+      "note": "Robert Frost（佛洛斯特）〈雪夜林畔小駐〉"
+    },
+    {
+      "id": "wisdom:2026-10-18-evening:quote:i-wandered-lonely-as-a-cloud-that-floats-on-high",
+      "category": "wisdom",
+      "date": "2026-10-18-evening",
+      "section": "quote",
+      "en": "I wandered lonely as a cloud that floats on high o'er vales and hills.",
+      "zh": "我獨自漫遊，像一朵雲，高高飄過山谷與丘陵。",
+      "ord": 1,
+      "note": "William Wordsworth（華茲華斯）〈我如行雲獨自遊〉"
+    },
+    {
+      "id": "wisdom:2026-10-18-evening:quote:after-all-tomorrow-is-another-day",
+      "category": "wisdom",
+      "date": "2026-10-18-evening",
+      "section": "quote",
+      "en": "After all, tomorrow is another day.",
+      "zh": "畢竟，明天又是新的一天。",
+      "ord": 2,
+      "note": "Margaret Mitchell（瑪格麗特・米契爾）《飄》"
+    },
+    {
+      "id": "wisdom:2026-10-18-evening:quote:every-cloud-has-a-silver-lining",
+      "category": "wisdom",
+      "date": "2026-10-18-evening",
+      "section": "quote",
+      "en": "Every cloud has a silver lining.",
+      "zh": "每朵烏雲都鑲著銀邊（黑暗中總有一線希望）。",
+      "ord": 3,
+      "note": "諺語"
+    },
+    {
+      "id": "wisdom:2026-10-18-evening:quote:actions-speak-louder-than-words",
+      "category": "wisdom",
+      "date": "2026-10-18-evening",
+      "section": "quote",
+      "en": "Actions speak louder than words.",
+      "zh": "行動勝於言語。",
+      "ord": 4,
+      "note": "諺語"
+    },
+    {
+      "id": "wisdom:2026-10-18:quote:the-journey-of-a-thousand-miles-begins-with-a-si",
+      "category": "wisdom",
+      "date": "2026-10-18",
+      "section": "quote",
+      "en": "The journey of a thousand miles begins with a single step.",
+      "zh": "千里之行，始於足下。",
+      "ord": 0,
+      "note": "Lao Tzu（老子）《道德經》英譯"
+    },
+    {
+      "id": "wisdom:2026-10-18:quote:hope-is-the-thing-with-feathers-that-perches-in-",
+      "category": "wisdom",
+      "date": "2026-10-18",
+      "section": "quote",
+      "en": "Hope is the thing with feathers that perches in the soul.",
+      "zh": "希望是長著羽毛的東西，棲息在靈魂裡。",
+      "ord": 1,
+      "note": "Emily Dickinson（艾蜜莉・狄金生）"
+    },
+    {
+      "id": "wisdom:2026-10-18:quote:not-all-those-who-wander-are-lost",
+      "category": "wisdom",
+      "date": "2026-10-18",
+      "section": "quote",
+      "en": "Not all those who wander are lost.",
+      "zh": "並非所有流浪的人都迷失了方向。",
+      "ord": 2,
+      "note": "J.R.R. Tolkien（托爾金）《魔戒》"
+    },
+    {
+      "id": "wisdom:2026-10-18:quote:where-there-s-a-will-there-s-a-way",
+      "category": "wisdom",
+      "date": "2026-10-18",
+      "section": "quote",
+      "en": "Where there's a will, there's a way.",
+      "zh": "有志者，事竟成。",
+      "ord": 3,
+      "note": "諺語"
+    },
+    {
+      "id": "wisdom:2026-10-18:quote:rome-wasn-t-built-in-a-day",
+      "category": "wisdom",
+      "date": "2026-10-18",
+      "section": "quote",
+      "en": "Rome wasn't built in a day.",
+      "zh": "羅馬不是一天造成的。",
+      "ord": 4,
+      "note": "諺語"
+    },
+    {
+      "id": "wisdom:2026-10-19:quote:two-roads-diverged-in-a-wood-and-i-i-took-the-on",
+      "category": "wisdom",
+      "date": "2026-10-19",
+      "section": "quote",
+      "en": "Two roads diverged in a wood, and I, I took the one less traveled by, and that has made all the difference.",
+      "zh": "林中有兩條路分岔，而我選了人跡較少的那一條，從此一切都不同了。",
+      "ord": 0,
+      "note": "Robert Frost（佛洛斯特）〈The Road Not Taken 未行之路〉"
+    },
+    {
+      "id": "wisdom:2026-10-19:quote:tell-me-what-is-it-you-plan-to-do-with-your-one-",
+      "category": "wisdom",
+      "date": "2026-10-19",
+      "section": "quote",
+      "en": "Tell me, what is it you plan to do with your one wild and precious life?",
+      "zh": "告訴我，你打算如何度過你這狂野而珍貴、僅有一次的人生？",
+      "ord": 1,
+      "note": "Mary Oliver（瑪麗・奧利佛）〈The Summer Day 夏日〉"
+    },
+    {
+      "id": "wisdom:2026-10-19:quote:shall-i-compare-thee-to-a-summer-s-day",
+      "category": "wisdom",
+      "date": "2026-10-19",
+      "section": "quote",
+      "en": "Shall I compare thee to a summer's day?",
+      "zh": "我可否將你比作夏日？",
+      "ord": 2,
+      "note": "William Shakespeare（莎士比亞）十四行詩第 18 首；thee = 古英文的 you"
+    },
+    {
+      "id": "wisdom:2026-10-19:quote:practice-makes-perfect",
+      "category": "wisdom",
+      "date": "2026-10-19",
+      "section": "quote",
+      "en": "Practice makes perfect.",
+      "zh": "熟能生巧。",
+      "ord": 3,
+      "note": "諺語"
+    },
+    {
+      "id": "wisdom:2026-10-19:quote:better-late-than-never",
+      "category": "wisdom",
+      "date": "2026-10-19",
+      "section": "quote",
+      "en": "Better late than never.",
+      "zh": "遲做總比不做好。",
+      "ord": 4,
+      "note": "諺語"
+    },
+    {
+      "id": "wisdom:2026-10-20:quote:life-is-what-happens-to-you-while-you-re-busy-ma",
+      "category": "wisdom",
+      "date": "2026-10-20",
+      "section": "quote",
+      "en": "Life is what happens to you while you're busy making other plans.",
+      "zh": "人生就是在你忙著做其他計畫時，發生在你身上的事。",
+      "ord": 0,
+      "note": "John Lennon（約翰・藍儂）〈Beautiful Boy〉歌詞"
+    },
+    {
+      "id": "wisdom:2026-10-20:quote:in-three-words-i-can-sum-up-everything-i-ve-lear",
+      "category": "wisdom",
+      "date": "2026-10-20",
+      "section": "quote",
+      "en": "In three words I can sum up everything I've learned about life: it goes on.",
+      "zh": "我能用三個字總結我所學到的人生道理：日子照樣過下去。",
+      "ord": 1,
+      "note": "Robert Frost（佛洛斯特）"
+    },
+    {
+      "id": "wisdom:2026-10-20:quote:a-smooth-sea-never-made-a-skilled-sailor",
+      "category": "wisdom",
+      "date": "2026-10-20",
+      "section": "quote",
+      "en": "A smooth sea never made a skilled sailor.",
+      "zh": "平靜的海洋，練不出熟練的水手。",
+      "ord": 2,
+      "note": "諺語"
+    },
+    {
+      "id": "wisdom:2026-10-20:quote:don-t-count-your-chickens-before-they-hatch",
+      "category": "wisdom",
+      "date": "2026-10-20",
+      "section": "quote",
+      "en": "Don't count your chickens before they hatch.",
+      "zh": "蛋還沒孵出來，別急著數小雞（別高興得太早）。",
+      "ord": 3,
+      "note": "諺語"
+    },
+    {
+      "id": "wisdom:2026-10-20:quote:slow-and-steady-wins-the-race",
+      "category": "wisdom",
+      "date": "2026-10-20",
+      "section": "quote",
+      "en": "Slow and steady wins the race.",
+      "zh": "穩紮穩打，才能贏得比賽。",
+      "ord": 4,
+      "note": "諺語，出自伊索寓言〈龜兔賽跑〉"
+    },
+    {
+      "id": "wisdom:2026-10-21:quote:the-only-way-to-do-great-work-is-to-love-what-yo",
+      "category": "wisdom",
+      "date": "2026-10-21",
+      "section": "quote",
+      "en": "The only way to do great work is to love what you do.",
+      "zh": "成就偉大工作的唯一方法，就是熱愛你所做的事。",
+      "ord": 0,
+      "note": "Steve Jobs（賈伯斯），2005 年史丹佛大學畢業演講"
+    },
+    {
+      "id": "wisdom:2026-10-21:quote:to-be-yourself-in-a-world-that-is-constantly-try",
+      "category": "wisdom",
+      "date": "2026-10-21",
+      "section": "quote",
+      "en": "To be yourself in a world that is constantly trying to make you something else is the greatest accomplishment.",
+      "zh": "在一個不斷想把你變成別人的世界裡，做你自己，就是最了不起的成就。",
+      "ord": 1,
+      "note": "佚名（常被誤傳為愛默生所說）"
+    },
+    {
+      "id": "wisdom:2026-10-21:quote:hope-is-a-good-thing-maybe-the-best-of-things-an",
+      "category": "wisdom",
+      "date": "2026-10-21",
+      "section": "quote",
+      "en": "Hope is a good thing, maybe the best of things, and no good thing ever dies.",
+      "zh": "希望是美好的，也許是世上最美好的，而美好的事物永不消逝。",
+      "ord": 2,
+      "note": "電影《刺激1995》（The Shawshank Redemption）台詞，原著 Stephen King"
+    },
+    {
+      "id": "wisdom:2026-10-21:quote:when-in-rome-do-as-the-romans-do",
+      "category": "wisdom",
+      "date": "2026-10-21",
+      "section": "quote",
+      "en": "When in Rome, do as the Romans do.",
+      "zh": "入境隨俗。",
+      "ord": 3,
+      "note": "諺語"
+    },
+    {
+      "id": "wisdom:2026-10-21:quote:laughter-is-the-best-medicine",
+      "category": "wisdom",
+      "date": "2026-10-21",
+      "section": "quote",
+      "en": "Laughter is the best medicine.",
+      "zh": "笑是最好的良藥。",
+      "ord": 4,
+      "note": "諺語"
+    },
+    {
+      "id": "wisdom:2026-10-22:quote:stay-hungry-stay-foolish",
+      "category": "wisdom",
+      "date": "2026-10-22",
+      "section": "quote",
+      "en": "Stay hungry. Stay foolish.",
+      "zh": "求知若飢，虛心若愚。",
+      "ord": 0,
+      "note": "出自《全球概覽》（Whole Earth Catalog）停刊號封底，賈伯斯在 2005 年史丹佛畢業演講中引用"
+    },
+    {
+      "id": "wisdom:2026-10-22:quote:do-not-go-gentle-into-that-good-night",
+      "category": "wisdom",
+      "date": "2026-10-22",
+      "section": "quote",
+      "en": "Do not go gentle into that good night.",
+      "zh": "不要溫和地走進那個良夜。",
+      "ord": 1,
+      "note": "Dylan Thomas（狄倫·湯瑪斯）詩作〈Do Not Go Gentle into That Good Night〉"
+    },
+    {
+      "id": "wisdom:2026-10-22:quote:we-are-such-stuff-as-dreams-are-made-on-and-our-",
+      "category": "wisdom",
+      "date": "2026-10-22",
+      "section": "quote",
+      "en": "We are such stuff as dreams are made on, and our little life is rounded with a sleep.",
+      "zh": "我們都是夢的材料，而我們短暫的一生，終將以一場睡眠作結。",
+      "ord": 2,
+      "note": "莎士比亞《暴風雨》（The Tempest）"
+    },
+    {
+      "id": "wisdom:2026-10-22:quote:fortune-favors-the-bold",
+      "category": "wisdom",
+      "date": "2026-10-22",
+      "section": "quote",
+      "en": "Fortune favors the bold.",
+      "zh": "幸運眷顧勇敢的人。",
+      "ord": 3,
+      "note": "諺語（源自拉丁文 Fortes fortuna adiuvat）"
+    },
+    {
+      "id": "wisdom:2026-10-22:quote:the-early-bird-catches-the-worm",
+      "category": "wisdom",
+      "date": "2026-10-22",
+      "section": "quote",
+      "en": "The early bird catches the worm.",
+      "zh": "早起的鳥兒有蟲吃。",
+      "ord": 4,
+      "note": "諺語"
+    },
+    {
+      "id": "wisdom:2026-10-23:quote:what-we-think-we-become",
+      "category": "wisdom",
+      "date": "2026-10-23",
+      "section": "quote",
+      "en": "What we think, we become.",
+      "zh": "我們怎麼想，就會成為怎樣的人。",
+      "ord": 0,
+      "note": "常被歸於佛陀（Buddha），出處有爭議"
+    },
+    {
+      "id": "wisdom:2026-10-23:quote:hold-fast-to-dreams-for-if-dreams-die-life-is-a-",
+      "category": "wisdom",
+      "date": "2026-10-23",
+      "section": "quote",
+      "en": "Hold fast to dreams, for if dreams die, life is a broken-winged bird that cannot fly.",
+      "zh": "緊緊抓住夢想，因為夢想一旦死去，生命就像折翼的鳥兒，再也無法飛翔。",
+      "ord": 1,
+      "note": "Langston Hughes（蘭斯頓·休斯）詩作〈Dreams〉"
+    },
+    {
+      "id": "wisdom:2026-10-23:quote:all-that-is-gold-does-not-glitter",
+      "category": "wisdom",
+      "date": "2026-10-23",
+      "section": "quote",
+      "en": "All that is gold does not glitter.",
+      "zh": "金子未必都閃閃發光。",
+      "ord": 2,
+      "note": "J.R.R. Tolkien（托爾金）《魔戒》中的詩句"
+    },
+    {
+      "id": "wisdom:2026-10-23:quote:a-friend-in-need-is-a-friend-indeed",
+      "category": "wisdom",
+      "date": "2026-10-23",
+      "section": "quote",
+      "en": "A friend in need is a friend indeed.",
+      "zh": "患難見真情。",
+      "ord": 3,
+      "note": "諺語"
+    },
+    {
+      "id": "wisdom:2026-10-23:quote:don-t-put-off-until-tomorrow-what-you-can-do-tod",
+      "category": "wisdom",
+      "date": "2026-10-23",
+      "section": "quote",
+      "en": "Don't put off until tomorrow what you can do today.",
+      "zh": "今日事，今日畢。",
+      "ord": 4,
+      "note": "諺語（常被歸於班傑明·富蘭克林）"
+    },
+    {
+      "id": "wisdom:2026-10-24-evening:quote:do-what-you-can-with-what-you-have-where-you-are",
+      "category": "wisdom",
+      "date": "2026-10-24-evening",
+      "section": "quote",
+      "en": "Do what you can, with what you have, where you are.",
+      "zh": "在你所在之處，用你所擁有的，做你能做的。",
+      "ord": 0,
+      "note": "Theodore Roosevelt（老羅斯福）"
+    },
+    {
+      "id": "wisdom:2026-10-24-evening:quote:nothing-is-impossible-the-word-itself-says-i-m-p",
+      "category": "wisdom",
+      "date": "2026-10-24-evening",
+      "section": "quote",
+      "en": "Nothing is impossible; the word itself says 'I'm possible'!",
+      "zh": "沒有不可能的事，這個字本身就在說「我可以」！",
+      "ord": 1,
+      "note": "Audrey Hepburn（奧黛麗・赫本）"
+    },
+    {
+      "id": "wisdom:2026-10-24-evening:quote:i-dwell-in-possibility",
+      "category": "wisdom",
+      "date": "2026-10-24-evening",
+      "section": "quote",
+      "en": "I dwell in possibility.",
+      "zh": "我棲居於無限的可能之中。",
+      "ord": 2,
+      "note": "Emily Dickinson（艾蜜莉・狄金生）"
+    },
+    {
+      "id": "wisdom:2026-10-24-evening:quote:an-apple-a-day-keeps-the-doctor-away",
+      "category": "wisdom",
+      "date": "2026-10-24-evening",
+      "section": "quote",
+      "en": "An apple a day keeps the doctor away.",
+      "zh": "一天一蘋果，醫生遠離我。",
+      "ord": 3,
+      "note": "諺語"
+    },
+    {
+      "id": "wisdom:2026-10-24-evening:quote:little-by-little-one-travels-far",
+      "category": "wisdom",
+      "date": "2026-10-24-evening",
+      "section": "quote",
+      "en": "Little by little, one travels far.",
+      "zh": "一點一滴，終能走得很遠。",
+      "ord": 4,
+      "note": "諺語"
+    },
+    {
+      "id": "wisdom:2026-10-24:quote:life-is-really-simple-but-we-insist-on-making-it",
+      "category": "wisdom",
+      "date": "2026-10-24",
+      "section": "quote",
+      "en": "Life is really simple, but we insist on making it complicated.",
+      "zh": "生活其實很簡單，是我們偏要把它弄複雜。",
+      "ord": 0,
+      "note": "常被歸於孔子（Confucius），出處有爭議"
+    },
+    {
+      "id": "wisdom:2026-10-24:quote:the-best-and-most-beautiful-things-in-the-world-",
+      "category": "wisdom",
+      "date": "2026-10-24",
+      "section": "quote",
+      "en": "The best and most beautiful things in the world cannot be seen or even touched. They must be felt with the heart.",
+      "zh": "世上最好、最美的東西，是看不見也摸不著的，必須用心去感受。",
+      "ord": 1,
+      "note": "Helen Keller（海倫·凱勒）"
+    },
+    {
+      "id": "wisdom:2026-10-24:quote:because-i-could-not-stop-for-death-he-kindly-sto",
+      "category": "wisdom",
+      "date": "2026-10-24",
+      "section": "quote",
+      "en": "Because I could not stop for Death, he kindly stopped for me.",
+      "zh": "因為我無法為死神駐足，祂便好心地為我停下。",
+      "ord": 2,
+      "note": "Emily Dickinson（艾蜜莉·狄金生）詩作"
+    },
+    {
+      "id": "wisdom:2026-10-24:quote:two-heads-are-better-than-one",
+      "category": "wisdom",
+      "date": "2026-10-24",
+      "section": "quote",
+      "en": "Two heads are better than one.",
+      "zh": "三個臭皮匠，勝過一個諸葛亮。",
+      "ord": 3,
+      "note": "諺語（直譯：兩顆腦袋勝過一顆）"
+    },
+    {
+      "id": "wisdom:2026-10-24:quote:home-is-where-the-heart-is",
+      "category": "wisdom",
+      "date": "2026-10-24",
+      "section": "quote",
+      "en": "Home is where the heart is.",
+      "zh": "心在哪裡，家就在哪裡。",
+      "ord": 4,
+      "note": "諺語"
+    },
+    {
+      "id": "wisdom:2026-10-25-evening:quote:hope-springs-eternal-in-the-human-breast",
+      "category": "wisdom",
+      "date": "2026-10-25-evening",
+      "section": "quote",
+      "en": "Hope springs eternal in the human breast.",
+      "zh": "希望在人心中永遠湧現。",
+      "ord": 0,
+      "note": "Alexander Pope（亞歷山大‧波普），《人論》An Essay on Man"
+    },
+    {
+      "id": "wisdom:2026-10-25-evening:quote:whatever-you-are-be-a-good-one",
+      "category": "wisdom",
+      "date": "2026-10-25-evening",
+      "section": "quote",
+      "en": "Whatever you are, be a good one.",
+      "zh": "無論你是什麼樣的人，都要做個好的。",
+      "ord": 1,
+      "note": "佚名（常被誤傳為林肯所說）"
+    },
+    {
+      "id": "wisdom:2026-10-25-evening:quote:the-future-belongs-to-those-who-believe-in-the-b",
+      "category": "wisdom",
+      "date": "2026-10-25-evening",
+      "section": "quote",
+      "en": "The future belongs to those who believe in the beauty of their dreams.",
+      "zh": "未來屬於那些相信自己夢想之美的人。",
+      "ord": 2,
+      "note": "常被認為出自 Eleanor Roosevelt（愛蓮娜‧羅斯福），出處未完全證實"
+    },
+    {
+      "id": "wisdom:2026-10-25-evening:quote:no-man-is-an-island-entire-of-itself",
+      "category": "wisdom",
+      "date": "2026-10-25-evening",
+      "section": "quote",
+      "en": "No man is an island, entire of itself.",
+      "zh": "沒有人是一座孤島，可以自全。",
+      "ord": 3,
+      "note": "John Donne（約翰‧多恩），《沉思錄》Meditation XVII"
+    },
+    {
+      "id": "wisdom:2026-10-25-evening:quote:still-waters-run-deep",
+      "category": "wisdom",
+      "date": "2026-10-25-evening",
+      "section": "quote",
+      "en": "Still waters run deep.",
+      "zh": "靜水流深（沉默的人往往內涵深厚）。",
+      "ord": 4,
+      "note": "諺語"
+    },
+    {
+      "id": "wisdom:2026-10-25:quote:be-kind-for-everyone-you-meet-is-fighting-a-hard",
+      "category": "wisdom",
+      "date": "2026-10-25",
+      "section": "quote",
+      "en": "Be kind, for everyone you meet is fighting a hard battle.",
+      "zh": "待人要和善，因為你遇到的每個人都在打一場艱難的仗。",
+      "ord": 0,
+      "note": "常被歸於 Ian Maclaren（伊恩·麥克拉倫），出處有爭議"
+    },
+    {
+      "id": "wisdom:2026-10-25:quote:in-the-middle-of-difficulty-lies-opportunity",
+      "category": "wisdom",
+      "date": "2026-10-25",
+      "section": "quote",
+      "en": "In the middle of difficulty lies opportunity.",
+      "zh": "困難之中，藏著機會。",
+      "ord": 1,
+      "note": "常被歸於 Albert Einstein（愛因斯坦），出處有爭議"
+    },
+    {
+      "id": "wisdom:2026-10-25:quote:a-thing-of-beauty-is-a-joy-for-ever",
+      "category": "wisdom",
+      "date": "2026-10-25",
+      "section": "quote",
+      "en": "A thing of beauty is a joy for ever.",
+      "zh": "美的事物，是永恆的喜悅。",
+      "ord": 2,
+      "note": "John Keats（約翰·濟慈）《Endymion》"
+    },
+    {
+      "id": "wisdom:2026-10-25:quote:don-t-judge-a-book-by-its-cover",
+      "category": "wisdom",
+      "date": "2026-10-25",
+      "section": "quote",
+      "en": "Don't judge a book by its cover.",
+      "zh": "不要以貌取人。",
+      "ord": 3,
+      "note": "諺語（直譯：別用封面評斷一本書）"
+    },
+    {
+      "id": "wisdom:2026-10-25:quote:the-pen-is-mightier-than-the-sword",
+      "category": "wisdom",
+      "date": "2026-10-25",
+      "section": "quote",
+      "en": "The pen is mightier than the sword.",
+      "zh": "筆比劍更有力量。",
+      "ord": 4,
+      "note": "Edward Bulwer-Lytton（愛德華·布爾沃-利頓）劇作《Richelieu》"
+    },
+    {
+      "id": "wisdom:2026-10-26:quote:whether-you-think-you-can-or-you-think-you-can-t",
+      "category": "wisdom",
+      "date": "2026-10-26",
+      "section": "quote",
+      "en": "Whether you think you can, or you think you can't, you're right.",
+      "zh": "無論你認為自己做得到，還是做不到，你都是對的。",
+      "ord": 0,
+      "note": "常被歸於亨利・福特（Henry Ford），但出處不確定，一般視為佚名。"
+    },
+    {
+      "id": "wisdom:2026-10-26:quote:the-secret-of-getting-ahead-is-getting-started",
+      "category": "wisdom",
+      "date": "2026-10-26",
+      "section": "quote",
+      "en": "The secret of getting ahead is getting started.",
+      "zh": "領先的祕訣就是開始行動。",
+      "ord": 1,
+      "note": "常被歸於馬克・吐溫（Mark Twain），出處未經證實，佚名。"
+    },
+    {
+      "id": "wisdom:2026-10-26:quote:ring-out-wild-bells-to-the-wild-sky",
+      "category": "wisdom",
+      "date": "2026-10-26",
+      "section": "quote",
+      "en": "Ring out, wild bells, to the wild sky.",
+      "zh": "敲響吧，狂野的鐘聲，響徹狂野的天空。",
+      "ord": 2,
+      "note": "丁尼生（Alfred, Lord Tennyson）《In Memoriam A.H.H.》第106首。"
+    },
+    {
+      "id": "wisdom:2026-10-26:quote:where-there-is-love-there-is-life",
+      "category": "wisdom",
+      "date": "2026-10-26",
+      "section": "quote",
+      "en": "Where there is love, there is life.",
+      "zh": "有愛的地方，就有生命。",
+      "ord": 3,
+      "note": "常被歸於甘地（Mahatma Gandhi），出處不確定，佚名。"
+    },
+    {
+      "id": "wisdom:2026-10-26:quote:many-hands-make-light-work",
+      "category": "wisdom",
+      "date": "2026-10-26",
+      "section": "quote",
+      "en": "Many hands make light work.",
+      "zh": "人多好辦事。",
+      "ord": 4,
+      "note": "英文諺語。"
+    },
+    {
+      "id": "wisdom:2026-10-27:quote:believe-you-can-and-you-re-halfway-there",
+      "category": "wisdom",
+      "date": "2026-10-27",
+      "section": "quote",
+      "en": "Believe you can and you're halfway there.",
+      "zh": "相信自己做得到，你就已經成功一半了。",
+      "ord": 0,
+      "note": "西奧多·羅斯福（Theodore Roosevelt）"
+    },
+    {
+      "id": "wisdom:2026-10-27:quote:love-all-trust-a-few-do-wrong-to-none",
+      "category": "wisdom",
+      "date": "2026-10-27",
+      "section": "quote",
+      "en": "Love all, trust a few, do wrong to none.",
+      "zh": "愛所有人，信任少數人，不負任何人。",
+      "ord": 1,
+      "note": "莎士比亞《終成眷屬》（All's Well That Ends Well）"
+    },
+    {
+      "id": "wisdom:2026-10-27:quote:tis-better-to-have-loved-and-lost-than-never-to-",
+      "category": "wisdom",
+      "date": "2026-10-27",
+      "section": "quote",
+      "en": "Tis better to have loved and lost than never to have loved at all.",
+      "zh": "愛過而失去，勝過從未愛過。",
+      "ord": 2,
+      "note": "丁尼生（Alfred Tennyson）《悼念集》（In Memoriam A.H.H.）"
+    },
+    {
+      "id": "wisdom:2026-10-27:quote:every-journey-begins-with-a-smile",
+      "category": "wisdom",
+      "date": "2026-10-27",
+      "section": "quote",
+      "en": "Every journey begins with a smile.",
+      "zh": "每段旅程都從一個微笑開始。",
+      "ord": 3,
+      "note": "佚名"
+    },
+    {
+      "id": "wisdom:2026-10-27:quote:there-s-no-place-like-home",
+      "category": "wisdom",
+      "date": "2026-10-27",
+      "section": "quote",
+      "en": "There's no place like home.",
+      "zh": "沒有任何地方比得上家。",
+      "ord": 4,
+      "note": "諺語"
+    },
+    {
+      "id": "wisdom:2026-10-28:quote:the-only-thing-we-have-to-fear-is-fear-itself",
+      "category": "wisdom",
+      "date": "2026-10-28",
+      "section": "quote",
+      "en": "The only thing we have to fear is fear itself.",
+      "zh": "我們唯一需要恐懼的，就是恐懼本身。",
+      "ord": 0,
+      "note": "富蘭克林・羅斯福（Franklin D. Roosevelt），1933 年就職演說"
+    },
+    {
+      "id": "wisdom:2026-10-28:quote:i-am-the-master-of-my-fate-i-am-the-captain-of-m",
+      "category": "wisdom",
+      "date": "2026-10-28",
+      "section": "quote",
+      "en": "I am the master of my fate, I am the captain of my soul.",
+      "zh": "我是我命運的主宰，我是我靈魂的舵手。",
+      "ord": 1,
+      "note": "威廉・歐內斯特・亨利（William Ernest Henley），〈Invictus〉"
+    },
+    {
+      "id": "wisdom:2026-10-28:quote:to-err-is-human-to-forgive-divine",
+      "category": "wisdom",
+      "date": "2026-10-28",
+      "section": "quote",
+      "en": "To err is human, to forgive divine.",
+      "zh": "犯錯是人之常情，寬恕則是神聖的。",
+      "ord": 2,
+      "note": "亞歷山大・波普（Alexander Pope），《論批評》"
+    },
+    {
+      "id": "wisdom:2026-10-28:quote:no-act-of-kindness-no-matter-how-small-is-ever-w",
+      "category": "wisdom",
+      "date": "2026-10-28",
+      "section": "quote",
+      "en": "No act of kindness, no matter how small, is ever wasted.",
+      "zh": "任何善行，無論多小，都不會白費。",
+      "ord": 3,
+      "note": "伊索寓言〈獅子與老鼠〉"
+    },
+    {
+      "id": "wisdom:2026-10-28:quote:patience-is-a-virtue",
+      "category": "wisdom",
+      "date": "2026-10-28",
+      "section": "quote",
+      "en": "Patience is a virtue.",
+      "zh": "耐心是一種美德。",
+      "ord": 4,
+      "note": "諺語"
+    },
+    {
+      "id": "wisdom:2026-10-29:quote:it-always-seems-impossible-until-it-s-done",
+      "category": "wisdom",
+      "date": "2026-10-29",
+      "section": "quote",
+      "en": "It always seems impossible until it's done.",
+      "zh": "在完成之前，一切看起來總是不可能。",
+      "ord": 0,
+      "note": "Nelson Mandela（曼德拉）"
+    },
+    {
+      "id": "wisdom:2026-10-29:quote:simplicity-is-the-ultimate-sophistication",
+      "category": "wisdom",
+      "date": "2026-10-29",
+      "section": "quote",
+      "en": "Simplicity is the ultimate sophistication.",
+      "zh": "簡單是極致的精緻。",
+      "ord": 1,
+      "note": "常被認為出自 Leonardo da Vinci（達文西），但出處有爭議"
+    },
+    {
+      "id": "wisdom:2026-10-29:quote:the-heart-has-its-reasons-which-reason-knows-not",
+      "category": "wisdom",
+      "date": "2026-10-29",
+      "section": "quote",
+      "en": "The heart has its reasons which reason knows nothing of.",
+      "zh": "心自有其理由，是理智所無法理解的。",
+      "ord": 2,
+      "note": "Blaise Pascal（巴斯卡），《思想錄》"
+    },
+    {
+      "id": "wisdom:2026-10-29:quote:time-and-tide-wait-for-no-man",
+      "category": "wisdom",
+      "date": "2026-10-29",
+      "section": "quote",
+      "en": "Time and tide wait for no man.",
+      "zh": "歲月不待人。",
+      "ord": 3,
+      "note": "諺語"
+    },
+    {
+      "id": "wisdom:2026-10-29:quote:every-man-is-the-architect-of-his-own-fortune",
+      "category": "wisdom",
+      "date": "2026-10-29",
+      "section": "quote",
+      "en": "Every man is the architect of his own fortune.",
+      "zh": "每個人都是自己命運的建築師。",
+      "ord": 4,
+      "note": "諺語（源自古羅馬 Appius Claudius Caecus 的說法）"
+    },
+    {
+      "id": "wisdom:2026-10-30:quote:not-everything-that-is-faced-can-be-changed-but-",
+      "category": "wisdom",
+      "date": "2026-10-30",
+      "section": "quote",
+      "en": "Not everything that is faced can be changed, but nothing can be changed until it is faced.",
+      "zh": "不是所有面對的事都能改變，但不去面對，什麼都改變不了。",
+      "ord": 0,
+      "note": "James Baldwin（詹姆斯．鮑德溫）"
+    },
+    {
+      "id": "wisdom:2026-10-30:quote:a-journey-is-best-measured-in-friends-rather-tha",
+      "category": "wisdom",
+      "date": "2026-10-30",
+      "section": "quote",
+      "en": "A journey is best measured in friends, rather than miles.",
+      "zh": "衡量一段旅程，最好的方式是朋友，而不是里程。",
+      "ord": 1,
+      "note": "Tim Cahill（提姆．卡希爾）"
+    },
+    {
+      "id": "wisdom:2026-10-30:quote:beauty-is-in-the-eye-of-the-beholder",
+      "category": "wisdom",
+      "date": "2026-10-30",
+      "section": "quote",
+      "en": "Beauty is in the eye of the beholder.",
+      "zh": "情人眼裡出西施；美存在於觀看者的眼中。",
+      "ord": 2,
+      "note": "諺語"
+    },
+    {
+      "id": "wisdom:2026-10-30:quote:well-begun-is-half-done",
+      "category": "wisdom",
+      "date": "2026-10-30",
+      "section": "quote",
+      "en": "Well begun is half done.",
+      "zh": "好的開始是成功的一半。",
+      "ord": 3,
+      "note": "諺語（常追溯到亞里斯多德的說法）"
+    },
+    {
+      "id": "wisdom:2026-10-30:quote:absence-makes-the-heart-grow-fonder",
+      "category": "wisdom",
+      "date": "2026-10-30",
+      "section": "quote",
+      "en": "Absence makes the heart grow fonder.",
+      "zh": "小別勝新婚；分離讓思念更深。",
+      "ord": 4,
+      "note": "諺語"
+    },
+    {
+      "id": "wisdom:2026-10-31-evening:quote:the-only-journey-is-the-one-within",
+      "category": "wisdom",
+      "date": "2026-10-31-evening",
+      "section": "quote",
+      "en": "The only journey is the one within.",
+      "zh": "唯一的旅程，是走向內心的旅程。",
+      "ord": 0,
+      "note": "常被歸於 Rainer Maria Rilke（里爾克）"
+    },
+    {
+      "id": "wisdom:2026-10-31-evening:quote:knowing-yourself-is-the-beginning-of-all-wisdom",
+      "category": "wisdom",
+      "date": "2026-10-31-evening",
+      "section": "quote",
+      "en": "Knowing yourself is the beginning of all wisdom.",
+      "zh": "認識自己是一切智慧的開端。",
+      "ord": 1,
+      "note": "常被歸於 Aristotle（亞里斯多德）"
+    },
+    {
+      "id": "wisdom:2026-10-31-evening:quote:the-best-way-to-find-yourself-is-to-lose-yoursel",
+      "category": "wisdom",
+      "date": "2026-10-31-evening",
+      "section": "quote",
+      "en": "The best way to find yourself is to lose yourself in the service of others.",
+      "zh": "找到自己最好的方法，是投入去幫助別人。",
+      "ord": 2,
+      "note": "常被歸於 Mahatma Gandhi（甘地）"
+    },
+    {
+      "id": "wisdom:2026-10-31-evening:quote:necessity-is-the-mother-of-invention",
+      "category": "wisdom",
+      "date": "2026-10-31-evening",
+      "section": "quote",
+      "en": "Necessity is the mother of invention.",
+      "zh": "需要是發明之母。",
+      "ord": 3,
+      "note": "諺語"
+    },
+    {
+      "id": "wisdom:2026-10-31-evening:quote:a-watched-pot-never-boils",
+      "category": "wisdom",
+      "date": "2026-10-31-evening",
+      "section": "quote",
+      "en": "A watched pot never boils.",
+      "zh": "心急水不沸；越盯著等，時間越難熬。",
+      "ord": 4,
+      "note": "諺語"
+    },
+    {
+      "id": "wisdom:2026-10-31:quote:there-is-nothing-either-good-or-bad-but-thinking",
+      "category": "wisdom",
+      "date": "2026-10-31",
+      "section": "quote",
+      "en": "There is nothing either good or bad, but thinking makes it so.",
+      "zh": "世事本無好壞，全看你怎麼想。",
+      "ord": 0,
+      "note": "莎士比亞《哈姆雷特》（William Shakespeare, Hamlet）"
+    },
+    {
+      "id": "wisdom:2026-10-31:quote:do-not-dwell-in-the-past-do-not-dream-of-the-fut",
+      "category": "wisdom",
+      "date": "2026-10-31",
+      "section": "quote",
+      "en": "Do not dwell in the past, do not dream of the future, concentrate the mind on the present moment.",
+      "zh": "不沉溺過去，不空想未來，把心專注在當下。",
+      "ord": 1,
+      "note": "常見英文版本，一般歸於佛陀（Buddha）的教誨"
+    },
+    {
+      "id": "wisdom:2026-10-31:quote:the-greatest-glory-in-living-lies-not-in-never-f",
+      "category": "wisdom",
+      "date": "2026-10-31",
+      "section": "quote",
+      "en": "The greatest glory in living lies not in never falling, but in rising every time we fall.",
+      "zh": "人生最大的榮耀，不在於從不跌倒，而在於每次跌倒後都能再站起來。",
+      "ord": 2,
+      "note": "常被引為曼德拉（Nelson Mandela）所說，出處說法不一"
+    },
+    {
+      "id": "wisdom:2026-10-31:quote:strike-while-the-iron-is-hot",
+      "category": "wisdom",
+      "date": "2026-10-31",
+      "section": "quote",
+      "en": "Strike while the iron is hot.",
+      "zh": "打鐵趁熱。",
+      "ord": 3,
+      "note": "諺語；意思是把握時機，趁好機會馬上行動。"
+    },
+    {
+      "id": "wisdom:2026-10-31:quote:every-dog-has-its-day",
+      "category": "wisdom",
+      "date": "2026-10-31",
+      "section": "quote",
+      "en": "Every dog has its day.",
+      "zh": "人人都有出頭天。",
+      "ord": 4,
+      "note": "諺語；字面是「每隻狗都有屬於牠的日子」，比喻再平凡的人也會有走運的時候。"
+    },
+    {
+      "id": "wisdom:2026-11-01-evening:quote:each-night-when-i-go-to-sleep-i-die-and-the-next",
+      "category": "wisdom",
+      "date": "2026-11-01-evening",
+      "section": "quote",
+      "en": "Each night, when I go to sleep, I die. And the next morning, when I wake up, I am reborn.",
+      "zh": "每晚入睡，我便死去；隔天清晨醒來，我又重生。",
+      "ord": 0,
+      "note": "甘地（Mahatma Gandhi）"
+    },
+    {
+      "id": "wisdom:2026-11-01-evening:quote:write-it-on-your-heart-that-every-day-is-the-bes",
+      "category": "wisdom",
+      "date": "2026-11-01-evening",
+      "section": "quote",
+      "en": "Write it on your heart that every day is the best day in the year.",
+      "zh": "把這句話寫在心上：每一天都是一年中最好的一天。",
+      "ord": 1,
+      "note": "愛默生（Ralph Waldo Emerson）"
+    },
+    {
+      "id": "wisdom:2026-11-01-evening:quote:finish-each-day-and-be-done-with-it-you-have-don",
+      "category": "wisdom",
+      "date": "2026-11-01-evening",
+      "section": "quote",
+      "en": "Finish each day and be done with it. You have done what you could.",
+      "zh": "結束每一天，就讓它過去吧。你已經盡力了。",
+      "ord": 2,
+      "note": "愛默生（Ralph Waldo Emerson）"
+    },
+    {
+      "id": "wisdom:2026-11-01-evening:quote:tomorrow-is-a-new-day",
+      "category": "wisdom",
+      "date": "2026-11-01-evening",
+      "section": "quote",
+      "en": "Tomorrow is a new day.",
+      "zh": "明天又是嶄新的一天。",
+      "ord": 3,
+      "note": "諺語"
+    },
+    {
+      "id": "wisdom:2026-11-01-evening:quote:early-to-bed-and-early-to-rise-makes-a-man-healt",
+      "category": "wisdom",
+      "date": "2026-11-01-evening",
+      "section": "quote",
+      "en": "Early to bed and early to rise makes a man healthy, wealthy, and wise.",
+      "zh": "早睡早起，使人健康、富有又聰明。",
+      "ord": 4,
+      "note": "班傑明・富蘭克林（Benjamin Franklin），《窮理查年鑑》"
+    },
+    {
+      "id": "wisdom:2026-11-01:quote:how-we-spend-our-days-is-of-course-how-we-spend-",
+      "category": "wisdom",
+      "date": "2026-11-01",
+      "section": "quote",
+      "en": "How we spend our days is, of course, how we spend our lives.",
+      "zh": "我們如何度過每一天，當然也就是我們如何度過一生。",
+      "ord": 0,
+      "note": "安妮・迪勒（Annie Dillard），《寫作人生》（The Writing Life）"
+    },
+    {
+      "id": "wisdom:2026-11-01:quote:delicious-autumn-my-very-soul-is-wedded-to-it",
+      "category": "wisdom",
+      "date": "2026-11-01",
+      "section": "quote",
+      "en": "Delicious autumn! My very soul is wedded to it.",
+      "zh": "美好的秋天！我的靈魂與它緊緊相依。",
+      "ord": 1,
+      "note": "喬治・艾略特（George Eliot），書信中的句子"
+    },
+    {
+      "id": "wisdom:2026-11-01:quote:kind-words-can-be-short-and-easy-to-speak-but-th",
+      "category": "wisdom",
+      "date": "2026-11-01",
+      "section": "quote",
+      "en": "Kind words can be short and easy to speak, but their echoes are truly endless.",
+      "zh": "好話簡短又容易說出口，但它的迴響卻是無窮無盡。",
+      "ord": 2,
+      "note": "德蕾莎修女（Mother Teresa）"
+    },
+    {
+      "id": "wisdom:2026-11-01:quote:you-reap-what-you-sow",
+      "category": "wisdom",
+      "date": "2026-11-01",
+      "section": "quote",
+      "en": "You reap what you sow.",
+      "zh": "種瓜得瓜，種豆得豆。",
+      "ord": 3,
+      "note": "諺語；字面是「你種什麼就收什麼」，指付出什麼就得到什麼結果。"
+    },
+    {
+      "id": "wisdom:2026-11-01:quote:out-of-sight-out-of-mind",
+      "category": "wisdom",
+      "date": "2026-11-01",
+      "section": "quote",
+      "en": "Out of sight, out of mind.",
+      "zh": "眼不見，心不念。",
+      "ord": 4,
+      "note": "諺語；看不到的東西，很容易就被忘記了。"
+    },
+    {
+      "id": "wisdom:2026-11-02:quote:to-see-a-world-in-a-grain-of-sand-and-a-heaven-i",
+      "category": "wisdom",
+      "date": "2026-11-02",
+      "section": "quote",
+      "en": "To see a world in a grain of sand, and a heaven in a wild flower.",
+      "zh": "一粒沙中見世界，一朵野花裡見天堂。",
+      "ord": 0,
+      "note": "威廉・布萊克（William Blake），〈天真的預言〉（Auguries of Innocence）"
+    },
+    {
+      "id": "wisdom:2026-11-02:quote:life-is-either-a-daring-adventure-or-nothing-at-",
+      "category": "wisdom",
+      "date": "2026-11-02",
+      "section": "quote",
+      "en": "Life is either a daring adventure or nothing at all.",
+      "zh": "人生要不是一場大膽的冒險，就什麼都不是。",
+      "ord": 1,
+      "note": "海倫・凱勒（Helen Keller），《敞開的門》（The Open Door）"
+    },
+    {
+      "id": "wisdom:2026-11-02:quote:life-can-only-be-understood-backwards-but-it-mus",
+      "category": "wisdom",
+      "date": "2026-11-02",
+      "section": "quote",
+      "en": "Life can only be understood backwards; but it must be lived forwards.",
+      "zh": "人生只能往回看才看得懂，卻必須往前走才能活。",
+      "ord": 2,
+      "note": "齊克果（Søren Kierkegaard），日記"
+    },
+    {
+      "id": "wisdom:2026-11-02:quote:better-safe-than-sorry",
+      "category": "wisdom",
+      "date": "2026-11-02",
+      "section": "quote",
+      "en": "Better safe than sorry.",
+      "zh": "小心駛得萬年船。",
+      "ord": 3,
+      "note": "諺語；字面是「安全總比後悔好」，提醒做事寧可謹慎一點。"
+    },
+    {
+      "id": "wisdom:2026-11-02:quote:there-s-no-use-crying-over-spilled-milk",
+      "category": "wisdom",
+      "date": "2026-11-02",
+      "section": "quote",
+      "en": "There's no use crying over spilled milk.",
+      "zh": "覆水難收，哭也沒用。",
+      "ord": 4,
+      "note": "諺語；牛奶打翻了哭也沒用，指已經發生的事就別再懊惱，往前看。"
+    },
+    {
+      "id": "wisdom:2026-11-03:quote:the-only-constant-in-life-is-change",
+      "category": "wisdom",
+      "date": "2026-11-03",
+      "section": "quote",
+      "en": "The only constant in life is change.",
+      "zh": "人生唯一不變的，就是改變。",
+      "ord": 0,
+      "note": "赫拉克利特（Heraclitus）"
+    },
+    {
+      "id": "wisdom:2026-11-03:quote:it-is-never-too-late-to-be-what-you-might-have-b",
+      "category": "wisdom",
+      "date": "2026-11-03",
+      "section": "quote",
+      "en": "It is never too late to be what you might have been.",
+      "zh": "成為你本來可以成為的人，永遠不會太晚。",
+      "ord": 1,
+      "note": "喬治·艾略特（George Eliot）"
+    },
+    {
+      "id": "wisdom:2026-11-03:quote:we-know-what-we-are-but-know-not-what-we-may-be",
+      "category": "wisdom",
+      "date": "2026-11-03",
+      "section": "quote",
+      "en": "We know what we are, but know not what we may be.",
+      "zh": "我們知道自己是什麼，卻不知道自己可能成為什麼。",
+      "ord": 2,
+      "note": "威廉·莎士比亞（William Shakespeare）"
+    },
+    {
+      "id": "wisdom:2026-11-03:quote:if-you-want-to-go-fast-go-alone-if-you-want-to-g",
+      "category": "wisdom",
+      "date": "2026-11-03",
+      "section": "quote",
+      "en": "If you want to go fast, go alone. If you want to go far, go together.",
+      "zh": "想走得快，就一個人走；想走得遠，就一起走。",
+      "ord": 3,
+      "note": "非洲諺語"
+    },
+    {
+      "id": "wisdom:2026-11-03:quote:a-stitch-in-time-saves-nine",
+      "category": "wisdom",
+      "date": "2026-11-03",
+      "section": "quote",
+      "en": "A stitch in time saves nine.",
+      "zh": "及時一針，可省九針。（小問題早處理，免得變大）",
+      "ord": 4,
+      "note": "諺語"
+    },
+    {
+      "id": "wisdom:2026-11-04:quote:what-lies-behind-us-and-what-lies-before-us-are-",
+      "category": "wisdom",
+      "date": "2026-11-04",
+      "section": "quote",
+      "en": "What lies behind us and what lies before us are tiny matters compared to what lies within us.",
+      "zh": "過去與未來的事，與我們內心所擁有的相比，都微不足道。",
+      "ord": 0,
+      "note": "拉爾夫·沃爾多·愛默生（Ralph Waldo Emerson）"
+    },
+    {
+      "id": "wisdom:2026-11-04:quote:the-best-way-out-is-always-through",
+      "category": "wisdom",
+      "date": "2026-11-04",
+      "section": "quote",
+      "en": "The best way out is always through.",
+      "zh": "最好的出路，永遠是走過去。",
+      "ord": 1,
+      "note": "羅伯特·弗羅斯特（Robert Frost）"
+    },
+    {
+      "id": "wisdom:2026-11-04:quote:he-who-has-a-why-to-live-can-bear-almost-any-how",
+      "category": "wisdom",
+      "date": "2026-11-04",
+      "section": "quote",
+      "en": "He who has a why to live can bear almost any how.",
+      "zh": "知道為何而活的人，幾乎能承受任何怎麼活。",
+      "ord": 2,
+      "note": "弗里德里希·尼采（Friedrich Nietzsche）"
+    },
+    {
+      "id": "wisdom:2026-11-04:quote:birds-of-a-feather-flock-together",
+      "category": "wisdom",
+      "date": "2026-11-04",
+      "section": "quote",
+      "en": "Birds of a feather flock together.",
+      "zh": "物以類聚，人以群分。",
+      "ord": 3,
+      "note": "諺語"
+    },
+    {
+      "id": "wisdom:2026-11-04:quote:look-before-you-leap",
+      "category": "wisdom",
+      "date": "2026-11-04",
+      "section": "quote",
+      "en": "Look before you leap.",
+      "zh": "三思而後行。",
+      "ord": 4,
+      "note": "諺語"
+    },
+    {
+      "id": "wisdom:2026-11-05:quote:the-unexamined-life-is-not-worth-living",
+      "category": "wisdom",
+      "date": "2026-11-05",
+      "section": "quote",
+      "en": "The unexamined life is not worth living.",
+      "zh": "未經省察的人生，不值得過。",
+      "ord": 0,
+      "note": "蘇格拉底（Socrates）"
+    },
+    {
+      "id": "wisdom:2026-11-05:quote:in-the-midst-of-winter-i-found-there-was-within-",
+      "category": "wisdom",
+      "date": "2026-11-05",
+      "section": "quote",
+      "en": "In the midst of winter, I found there was, within me, an invincible summer.",
+      "zh": "在隆冬之中，我發現自己內心有一個無敵的夏天。",
+      "ord": 1,
+      "note": "阿爾貝·卡繆（Albert Camus）"
+    },
+    {
+      "id": "wisdom:2026-11-05:quote:the-time-is-always-right-to-do-what-is-right",
+      "category": "wisdom",
+      "date": "2026-11-05",
+      "section": "quote",
+      "en": "The time is always right to do what is right.",
+      "zh": "做對的事，時機永遠都對。",
+      "ord": 2,
+      "note": "馬丁·路德·金（Martin Luther King Jr.）"
+    },
+    {
+      "id": "wisdom:2026-11-05:quote:nothing-ventured-nothing-gained",
+      "category": "wisdom",
+      "date": "2026-11-05",
+      "section": "quote",
+      "en": "Nothing ventured, nothing gained.",
+      "zh": "不入虎穴，焉得虎子。",
+      "ord": 3,
+      "note": "諺語"
+    },
+    {
+      "id": "wisdom:2026-11-05:quote:make-hay-while-the-sun-shines",
+      "category": "wisdom",
+      "date": "2026-11-05",
+      "section": "quote",
+      "en": "Make hay while the sun shines.",
+      "zh": "趁著陽光好，趕緊曬乾草；把握時機。",
+      "ord": 4,
+      "note": "諺語"
+    },
+    {
+      "id": "wisdom:2026-11-06:quote:this-too-shall-pass",
+      "category": "wisdom",
+      "date": "2026-11-06",
+      "section": "quote",
+      "en": "This too shall pass.",
+      "zh": "這一切也終將過去。",
+      "ord": 0,
+      "note": "諺語"
+    },
+    {
+      "id": "wisdom:2026-11-06:quote:a-ship-in-harbor-is-safe-but-that-is-not-what-sh",
+      "category": "wisdom",
+      "date": "2026-11-06",
+      "section": "quote",
+      "en": "A ship in harbor is safe, but that is not what ships are built for.",
+      "zh": "船停在港灣裡很安全，但那不是造船的目的。",
+      "ord": 1,
+      "note": "約翰·A·謝德（John A. Shedd）"
+    },
+    {
+      "id": "wisdom:2026-11-06:quote:success-is-not-final-failure-is-not-fatal-it-is-",
+      "category": "wisdom",
+      "date": "2026-11-06",
+      "section": "quote",
+      "en": "Success is not final, failure is not fatal: it is the courage to continue that counts.",
+      "zh": "成功不是終點，失敗也不是致命傷；真正重要的是繼續前進的勇氣。",
+      "ord": 2,
+      "note": "溫斯頓·邱吉爾（Winston Churchill）"
+    },
+    {
+      "id": "wisdom:2026-11-06:quote:we-do-not-remember-days-we-remember-moments",
+      "category": "wisdom",
+      "date": "2026-11-06",
+      "section": "quote",
+      "en": "We do not remember days, we remember moments.",
+      "zh": "我們記得的不是日子，而是那些瞬間。",
+      "ord": 3,
+      "note": "切薩雷·帕韋澤（Cesare Pavese）"
+    },
+    {
+      "id": "wisdom:2026-11-06:quote:it-is-better-to-light-a-candle-than-curse-the-da",
+      "category": "wisdom",
+      "date": "2026-11-06",
+      "section": "quote",
+      "en": "It is better to light a candle than curse the darkness.",
+      "zh": "點亮一根蠟燭，勝過咒罵黑暗。",
+      "ord": 4,
+      "note": "諺語"
+    },
+    {
+      "id": "wisdom:2026-11-07-evening:quote:we-are-all-in-the-gutter-but-some-of-us-are-look",
+      "category": "wisdom",
+      "date": "2026-11-07-evening",
+      "section": "quote",
+      "en": "We are all in the gutter, but some of us are looking at the stars.",
+      "zh": "我們都在陰溝裡，但有些人仍抬頭望著星星。",
+      "ord": 0,
+      "note": "奧斯卡·王爾德（Oscar Wilde）"
+    },
+    {
+      "id": "wisdom:2026-11-07-evening:quote:wherever-you-go-go-with-all-your-heart",
+      "category": "wisdom",
+      "date": "2026-11-07-evening",
+      "section": "quote",
+      "en": "Wherever you go, go with all your heart.",
+      "zh": "無論去哪裡，都要全心全意地去。",
+      "ord": 1,
+      "note": "孔子（Confucius）"
+    },
+    {
+      "id": "wisdom:2026-11-07-evening:quote:the-wound-is-the-place-where-the-light-enters-yo",
+      "category": "wisdom",
+      "date": "2026-11-07-evening",
+      "section": "quote",
+      "en": "The wound is the place where the Light enters you.",
+      "zh": "傷口，正是光進入你的地方。",
+      "ord": 2,
+      "note": "魯米（Rumi）"
+    },
+    {
+      "id": "wisdom:2026-11-07-evening:quote:gather-ye-rosebuds-while-ye-may",
+      "category": "wisdom",
+      "date": "2026-11-07-evening",
+      "section": "quote",
+      "en": "Gather ye rosebuds while ye may.",
+      "zh": "趁還來得及，快去採擷玫瑰花蕾吧。",
+      "ord": 3,
+      "note": "羅伯特·赫里克（Robert Herrick），意近「及時行樂」。"
+    },
+    {
+      "id": "wisdom:2026-11-07-evening:quote:silence-is-a-source-of-great-strength",
+      "category": "wisdom",
+      "date": "2026-11-07-evening",
+      "section": "quote",
+      "en": "Silence is a source of great strength.",
+      "zh": "沉默是強大力量的泉源。",
+      "ord": 4,
+      "note": "老子（Lao Tzu）"
+    },
+    {
+      "id": "wisdom:2026-11-07:quote:the-only-true-wisdom-is-in-knowing-you-know-noth",
+      "category": "wisdom",
+      "date": "2026-11-07",
+      "section": "quote",
+      "en": "The only true wisdom is in knowing you know nothing.",
+      "zh": "真正的智慧，在於知道自己一無所知。",
+      "ord": 0,
+      "note": "蘇格拉底（Socrates）"
+    },
+    {
+      "id": "wisdom:2026-11-07:quote:be-yourself-everyone-else-is-already-taken",
+      "category": "wisdom",
+      "date": "2026-11-07",
+      "section": "quote",
+      "en": "Be yourself; everyone else is already taken.",
+      "zh": "做你自己就好；別人的位子早就有人坐了。",
+      "ord": 1,
+      "note": "奧斯卡·王爾德（Oscar Wilde）"
+    },
+    {
+      "id": "wisdom:2026-11-07:quote:autumn-is-a-second-spring-when-every-leaf-is-a-f",
+      "category": "wisdom",
+      "date": "2026-11-07",
+      "section": "quote",
+      "en": "Autumn is a second spring when every leaf is a flower.",
+      "zh": "秋天是第二個春天，每一片葉子都是一朵花。",
+      "ord": 2,
+      "note": "阿爾貝·卡繆（Albert Camus）"
+    },
+    {
+      "id": "wisdom:2026-11-07:quote:there-is-a-crack-in-everything-that-s-how-the-li",
+      "category": "wisdom",
+      "date": "2026-11-07",
+      "section": "quote",
+      "en": "There is a crack in everything, that's how the light gets in.",
+      "zh": "每樣東西都有裂縫，光就是從那裡進來的。",
+      "ord": 3,
+      "note": "萊昂納德·科恩（Leonard Cohen），歌曲《Anthem》"
+    },
+    {
+      "id": "wisdom:2026-11-07:quote:happiness-depends-upon-ourselves",
+      "category": "wisdom",
+      "date": "2026-11-07",
+      "section": "quote",
+      "en": "Happiness depends upon ourselves.",
+      "zh": "幸福取決於我們自己。",
+      "ord": 4,
+      "note": "亞里斯多德（Aristotle）"
+    },
+    {
+      "id": "wisdom:2026-11-08:quote:adopt-the-pace-of-nature-her-secret-is-patience",
+      "category": "wisdom",
+      "date": "2026-11-08",
+      "section": "quote",
+      "en": "Adopt the pace of nature: her secret is patience.",
+      "zh": "跟隨大自然的步調吧：她的祕訣就是耐心。",
+      "ord": 0,
+      "note": "拉爾夫·沃爾多·愛默生（Ralph Waldo Emerson）"
+    },
+    {
+      "id": "wisdom:2026-11-08:quote:rest-is-not-idleness-and-to-lie-sometimes-on-the",
+      "category": "wisdom",
+      "date": "2026-11-08",
+      "section": "quote",
+      "en": "Rest is not idleness, and to lie sometimes on the grass under trees on a summer's day, listening to the murmur of the water, or watching the clouds float across the blue sky, is by no means a waste of time.",
+      "zh": "休息不是懶散。夏日裡偶爾躺在樹下的草地上，聽著潺潺水聲，看著白雲飄過藍天，絕不是浪費時間。",
+      "ord": 1,
+      "note": "約翰·盧伯克（John Lubbock），《The Use of Life》"
+    },
+    {
+      "id": "wisdom:2026-11-08:quote:i-have-spread-my-dreams-under-your-feet-tread-so",
+      "category": "wisdom",
+      "date": "2026-11-08",
+      "section": "quote",
+      "en": "I have spread my dreams under your feet; tread softly because you tread on my dreams.",
+      "zh": "我已把我的夢鋪在你的腳下；請輕輕地踩，因為你踩著的是我的夢。",
+      "ord": 2,
+      "note": "葉慈（W. B. Yeats），詩作《He Wishes for the Cloths of Heaven》"
+    },
+    {
+      "id": "wisdom:2026-11-08:quote:a-rolling-stone-gathers-no-moss",
+      "category": "wisdom",
+      "date": "2026-11-08",
+      "section": "quote",
+      "en": "A rolling stone gathers no moss.",
+      "zh": "滾石不生苔。（常比喻經常變動難以累積，也可指保持活動就不會停滯。）",
+      "ord": 3,
+      "note": "諺語"
+    },
+    {
+      "id": "wisdom:2026-11-08:quote:easy-come-easy-go",
+      "category": "wisdom",
+      "date": "2026-11-08",
+      "section": "quote",
+      "en": "Easy come, easy go.",
+      "zh": "來得容易，去得也快。",
+      "ord": 4,
+      "note": "諺語"
+    },
+    {
+      "id": "wisdom:2026-11-09:quote:the-journey-of-a-thousand-miles-begins-with-a-si",
+      "category": "wisdom",
+      "date": "2026-11-09",
+      "section": "quote",
+      "en": "The journey of a thousand miles begins with a single step.",
+      "zh": "千里之行，始於足下。",
+      "ord": 0,
+      "note": "老子（Lao Tzu）《道德經》"
+    },
+    {
+      "id": "wisdom:2026-11-09:quote:well-begun-is-half-done",
+      "category": "wisdom",
+      "date": "2026-11-09",
+      "section": "quote",
+      "en": "Well begun is half done.",
+      "zh": "好的開始就是成功的一半。",
+      "ord": 1,
+      "note": "諺語"
+    },
+    {
+      "id": "wisdom:2026-11-09:quote:hope-is-the-thing-with-feathers-that-perches-in-",
+      "category": "wisdom",
+      "date": "2026-11-09",
+      "section": "quote",
+      "en": "Hope is the thing with feathers that perches in the soul.",
+      "zh": "希望是長著羽毛的東西，棲息在靈魂裡。",
+      "ord": 2,
+      "note": "艾蜜莉·狄金生（Emily Dickinson）"
+    },
+    {
+      "id": "wisdom:2026-11-09:quote:every-day-may-not-be-good-but-there-is-something",
+      "category": "wisdom",
+      "date": "2026-11-09",
+      "section": "quote",
+      "en": "Every day may not be good, but there is something good in every day.",
+      "zh": "不是每一天都美好，但每一天都有美好之處。",
+      "ord": 3,
+      "note": "佚名"
+    },
+    {
+      "id": "wisdom:2026-11-09:quote:do-what-you-can-with-what-you-have-where-you-are",
+      "category": "wisdom",
+      "date": "2026-11-09",
+      "section": "quote",
+      "en": "Do what you can, with what you have, where you are.",
+      "zh": "在你所在之處，用你所有，做你所能。",
+      "ord": 4,
+      "note": "西奧多·羅斯福（Theodore Roosevelt）常被引用的話"
+    },
+    {
+      "id": "wisdom:2026-11-10:quote:what-you-do-today-can-improve-all-your-tomorrows",
+      "category": "wisdom",
+      "date": "2026-11-10",
+      "section": "quote",
+      "en": "What you do today can improve all your tomorrows.",
+      "zh": "你今天所做的，能讓你所有的明天更好。",
+      "ord": 0,
+      "note": "常被引述為拉爾夫·馬斯頓（Ralph Marston）的話"
+    },
+    {
+      "id": "wisdom:2026-11-10:quote:the-best-revenge-is-massive-success",
+      "category": "wisdom",
+      "date": "2026-11-10",
+      "section": "quote",
+      "en": "The best revenge is massive success.",
+      "zh": "最好的報復，就是巨大的成功。",
+      "ord": 1,
+      "note": "常被歸於法蘭克·辛納屈（Frank Sinatra）"
+    },
+    {
+      "id": "wisdom:2026-11-10:quote:not-in-the-clamor-of-the-crowded-street-not-in-t",
+      "category": "wisdom",
+      "date": "2026-11-10",
+      "section": "quote",
+      "en": "Not in the clamor of the crowded street, not in the shouts and plaudits of the throng, but in ourselves, are triumph and defeat.",
+      "zh": "勝利與失敗，不在喧鬧的街頭，也不在人群的歡呼裡，而在我們自己心中。",
+      "ord": 2,
+      "note": "朗費羅（Henry Wadsworth Longfellow）"
+    },
+    {
+      "id": "wisdom:2026-11-10:quote:a-bird-does-not-sing-because-it-has-an-answer-it",
+      "category": "wisdom",
+      "date": "2026-11-10",
+      "section": "quote",
+      "en": "A bird does not sing because it has an answer. It sings because it has a song.",
+      "zh": "鳥兒歌唱，不是因為有答案，而是因為心中有一首歌。",
+      "ord": 3,
+      "note": "常被引述為民間諺語，出處不確定（佚名）"
+    },
+    {
+      "id": "wisdom:2026-11-10:quote:courage-is-not-the-absence-of-fear-but-the-trium",
+      "category": "wisdom",
+      "date": "2026-11-10",
+      "section": "quote",
+      "en": "Courage is not the absence of fear, but the triumph over it.",
+      "zh": "勇氣不是沒有恐懼，而是戰勝恐懼。",
+      "ord": 4,
+      "note": "常被引述為納爾遜·曼德拉（Nelson Mandela）的話"
+    },
+    {
+      "id": "wisdom:2026-11-11:quote:the-journey-of-a-thousand-miles-begins-with-a-si",
+      "category": "wisdom",
+      "date": "2026-11-11",
+      "section": "quote",
+      "en": "The journey of a thousand miles begins with a single step.",
+      "zh": "千里之行，始於足下。",
+      "ord": 0,
+      "note": "老子《道德經》"
+    },
+    {
+      "id": "wisdom:2026-11-11:quote:well-done-is-better-than-well-said",
+      "category": "wisdom",
+      "date": "2026-11-11",
+      "section": "quote",
+      "en": "Well done is better than well said.",
+      "zh": "做得好勝過說得好。",
+      "ord": 1,
+      "note": "富蘭克林（Benjamin Franklin）《窮理查年鑑》"
+    },
+    {
+      "id": "wisdom:2026-11-11:quote:do-not-go-where-the-path-may-lead-go-instead-whe",
+      "category": "wisdom",
+      "date": "2026-11-11",
+      "section": "quote",
+      "en": "Do not go where the path may lead; go instead where there is no path and leave a trail.",
+      "zh": "不要走向路所通往之處，要走進沒有路的地方，留下足跡。",
+      "ord": 2,
+      "note": "常被歸於愛默生（Ralph Waldo Emerson），出處存疑"
+    },
+    {
+      "id": "wisdom:2026-11-11:quote:fall-seven-times-stand-up-eight",
+      "category": "wisdom",
+      "date": "2026-11-11",
+      "section": "quote",
+      "en": "Fall seven times, stand up eight.",
+      "zh": "跌倒七次，第八次站起來。",
+      "ord": 3,
+      "note": "日本諺語"
+    },
+    {
+      "id": "wisdom:2026-11-11:quote:hope-is-the-thing-with-feathers-that-perches-in-",
+      "category": "wisdom",
+      "date": "2026-11-11",
+      "section": "quote",
+      "en": "Hope is the thing with feathers that perches in the soul.",
+      "zh": "希望是棲息在靈魂中的、長著羽毛的東西。",
+      "ord": 4,
+      "note": "艾蜜莉·狄金生（Emily Dickinson）"
+    },
+    {
+      "id": "wisdom:2026-11-12:quote:nothing-is-permanent-but-change",
+      "category": "wisdom",
+      "date": "2026-11-12",
+      "section": "quote",
+      "en": "Nothing is permanent but change.",
+      "zh": "唯一不變的就是變。",
+      "ord": 0,
+      "note": "赫拉克利特（Heraclitus）"
+    },
+    {
+      "id": "wisdom:2026-11-12:quote:kindness-is-a-language-the-deaf-can-hear-and-the",
+      "category": "wisdom",
+      "date": "2026-11-12",
+      "section": "quote",
+      "en": "Kindness is a language the deaf can hear and the blind can see.",
+      "zh": "善意是聾人聽得見、盲人看得見的語言。",
+      "ord": 1,
+      "note": "常被歸於馬克·吐溫（Mark Twain）"
+    },
+    {
+      "id": "wisdom:2026-11-12:quote:no-rain-no-flowers",
+      "category": "wisdom",
+      "date": "2026-11-12",
+      "section": "quote",
+      "en": "No rain, no flowers.",
+      "zh": "沒有雨，就沒有花。",
+      "ord": 2,
+      "note": "諺語"
+    },
+    {
+      "id": "wisdom:2026-11-12:quote:patience-is-bitter-but-its-fruit-is-sweet",
+      "category": "wisdom",
+      "date": "2026-11-12",
+      "section": "quote",
+      "en": "Patience is bitter, but its fruit is sweet.",
+      "zh": "耐心是苦的，但它的果實是甜的。",
+      "ord": 3,
+      "note": "常被歸於盧梭（Jean-Jacques Rousseau）"
+    },
+    {
+      "id": "wisdom:2026-11-12:quote:little-by-little-one-travels-far",
+      "category": "wisdom",
+      "date": "2026-11-12",
+      "section": "quote",
+      "en": "Little by little, one travels far.",
+      "zh": "一點一滴，也能走得很遠。",
+      "ord": 4,
+      "note": "常被歸於托爾金（J.R.R. Tolkien）"
+    },
+    {
+      "id": "wisdom:2026-11-13:quote:the-best-preparation-for-tomorrow-is-doing-your-",
+      "category": "wisdom",
+      "date": "2026-11-13",
+      "section": "quote",
+      "en": "The best preparation for tomorrow is doing your best today.",
+      "zh": "為明天做的最好準備，就是今天盡全力。",
+      "ord": 0,
+      "note": "H. Jackson Brown Jr."
+    },
+    {
+      "id": "wisdom:2026-11-13:quote:happiness-is-a-warm-cup-of-tea-and-a-quiet-eveni",
+      "category": "wisdom",
+      "date": "2026-11-13",
+      "section": "quote",
+      "en": "Happiness is a warm cup of tea and a quiet evening.",
+      "zh": "幸福就是一杯熱茶與一個安靜的夜晚。",
+      "ord": 1,
+      "note": "佚名"
+    },
+    {
+      "id": "wisdom:2026-11-13:quote:the-grass-is-always-greener-on-the-other-side-of",
+      "category": "wisdom",
+      "date": "2026-11-13",
+      "section": "quote",
+      "en": "The grass is always greener on the other side of the fence.",
+      "zh": "籬笆那一邊的草總是比較綠。",
+      "ord": 2,
+      "note": "諺語"
+    },
+    {
+      "id": "wisdom:2026-11-13:quote:well-all-s-well-that-ends-well",
+      "category": "wisdom",
+      "date": "2026-11-13",
+      "section": "quote",
+      "en": "Well, all's well that ends well.",
+      "zh": "結局好，一切就都好。",
+      "ord": 3,
+      "note": "莎士比亞劇作名／諺語"
+    },
+    {
+      "id": "wisdom:2026-11-13:quote:the-only-way-out-is-through",
+      "category": "wisdom",
+      "date": "2026-11-13",
+      "section": "quote",
+      "en": "The only way out is through.",
+      "zh": "唯一的出路，就是勇敢走過去。",
+      "ord": 4,
+      "note": "Robert Frost（詩句改寫）"
+    },
+    {
+      "id": "wisdom:2026-11-14-evening:quote:a-friend-in-need-is-a-friend-indeed",
+      "category": "wisdom",
+      "date": "2026-11-14-evening",
+      "section": "quote",
+      "en": "A friend in need is a friend indeed.",
+      "zh": "患難見真情。",
+      "ord": 0,
+      "note": "諺語"
+    },
+    {
+      "id": "wisdom:2026-11-14-evening:quote:where-there-is-a-will-there-is-a-way",
+      "category": "wisdom",
+      "date": "2026-11-14-evening",
+      "section": "quote",
+      "en": "Where there is a will, there is a way.",
+      "zh": "有志者事竟成。",
+      "ord": 1,
+      "note": "諺語"
+    },
+    {
+      "id": "wisdom:2026-11-14-evening:quote:the-best-time-to-plant-a-tree-was-twenty-years-a",
+      "category": "wisdom",
+      "date": "2026-11-14-evening",
+      "section": "quote",
+      "en": "The best time to plant a tree was twenty years ago. The second best time is now.",
+      "zh": "種樹最好的時間是二十年前，其次就是現在。",
+      "ord": 2,
+      "note": "佚名（常被稱為諺語）"
+    },
+    {
+      "id": "wisdom:2026-11-14-evening:quote:life-is-what-happens-to-us-while-we-are-making-o",
+      "category": "wisdom",
+      "date": "2026-11-14-evening",
+      "section": "quote",
+      "en": "Life is what happens to us while we are making other plans.",
+      "zh": "人生，就是我們忙著規劃別的事時所發生的事。",
+      "ord": 3,
+      "note": "Allen Saunders（後來經 John Lennon 歌曲廣為流傳）"
+    },
+    {
+      "id": "wisdom:2026-11-14-evening:quote:in-the-middle-of-difficulty-lies-opportunity",
+      "category": "wisdom",
+      "date": "2026-11-14-evening",
+      "section": "quote",
+      "en": "In the middle of difficulty lies opportunity.",
+      "zh": "困難之中藏著機會。",
+      "ord": 4,
+      "note": "常被歸於 Albert Einstein，出處未能確證"
+    },
+    {
+      "id": "wisdom:2026-11-14:quote:the-journey-of-a-thousand-miles-begins-with-a-si",
+      "category": "wisdom",
+      "date": "2026-11-14",
+      "section": "quote",
+      "en": "The journey of a thousand miles begins with a single step.",
+      "zh": "千里之行，始於足下。",
+      "ord": 0,
+      "note": "老子（《道德經》）"
+    },
+    {
+      "id": "wisdom:2026-11-14:quote:what-we-think-we-become",
+      "category": "wisdom",
+      "date": "2026-11-14",
+      "section": "quote",
+      "en": "What we think, we become.",
+      "zh": "我們怎麼想，就會成為怎樣的人。",
+      "ord": 1,
+      "note": "佛陀（常見引述）"
+    },
+    {
+      "id": "wisdom:2026-11-14:quote:every-day-is-a-new-beginning",
+      "category": "wisdom",
+      "date": "2026-11-14",
+      "section": "quote",
+      "en": "Every day is a new beginning.",
+      "zh": "每一天都是新的開始。",
+      "ord": 2,
+      "note": "佚名"
+    },
+    {
+      "id": "wisdom:2026-11-14:quote:do-what-you-can-with-what-you-have-where-you-are",
+      "category": "wisdom",
+      "date": "2026-11-14",
+      "section": "quote",
+      "en": "Do what you can, with what you have, where you are.",
+      "zh": "在你所在之處，用你所擁有的，做你能做的。",
+      "ord": 3,
+      "note": "Theodore Roosevelt（常見引述）"
+    },
+    {
+      "id": "wisdom:2026-11-14:quote:a-smooth-sea-never-made-a-skilled-sailor",
+      "category": "wisdom",
+      "date": "2026-11-14",
+      "section": "quote",
+      "en": "A smooth sea never made a skilled sailor.",
+      "zh": "平靜的海造就不了好水手。",
+      "ord": 4,
+      "note": "諺語"
+    },
+    {
+      "id": "wisdom:2026-11-15:quote:life-is-what-happens-while-you-are-busy-making-o",
+      "category": "wisdom",
+      "date": "2026-11-15",
+      "section": "quote",
+      "en": "Life is what happens while you are busy making other plans.",
+      "zh": "人生就是在你忙著做別的計畫時發生的事。",
+      "ord": 0,
+      "note": "John Lennon《Beautiful Boy》歌詞（Allen Saunders 先有類似說法）"
+    },
+    {
+      "id": "wisdom:2026-11-15:quote:great-things-are-done-by-a-series-of-small-thing",
+      "category": "wisdom",
+      "date": "2026-11-15",
+      "section": "quote",
+      "en": "Great things are done by a series of small things brought together.",
+      "zh": "偉大的事，是由一連串小事累積而成。",
+      "ord": 1,
+      "note": "Vincent van Gogh（常見引述）"
+    },
+    {
+      "id": "wisdom:2026-11-15:quote:kindness-is-a-language-which-the-deaf-can-hear-a",
+      "category": "wisdom",
+      "date": "2026-11-15",
+      "section": "quote",
+      "en": "Kindness is a language which the deaf can hear and the blind can see.",
+      "zh": "善良是聾人聽得見、盲人看得見的語言。",
+      "ord": 2,
+      "note": "Mark Twain（常見引述）"
+    },
+    {
+      "id": "wisdom:2026-11-15:quote:where-there-is-love-there-is-life",
+      "category": "wisdom",
+      "date": "2026-11-15",
+      "section": "quote",
+      "en": "Where there is love, there is life.",
+      "zh": "有愛之處，就有生命。",
+      "ord": 3,
+      "note": "Mahatma Gandhi（常見引述）"
+    },
+    {
+      "id": "wisdom:2026-11-15:quote:patience-is-bitter-but-its-fruit-is-sweet",
+      "category": "wisdom",
+      "date": "2026-11-15",
+      "section": "quote",
+      "en": "Patience is bitter, but its fruit is sweet.",
+      "zh": "耐心雖苦，果實卻甜。",
+      "ord": 4,
+      "note": "Aristotle（常見引述）"
+    },
+    {
+      "id": "wisdom:2026-11-16:quote:quality-is-not-an-act-it-is-a-habit",
+      "category": "wisdom",
+      "date": "2026-11-16",
+      "section": "quote",
+      "en": "Quality is not an act, it is a habit.",
+      "zh": "卓越不是一種行為，而是一種習慣。",
+      "ord": 0,
+      "note": "常被歸於亞里斯多德（出自威爾·杜蘭特對其思想的概述）。"
+    },
+    {
+      "id": "wisdom:2026-11-16:quote:the-harder-i-work-the-luckier-i-get",
+      "category": "wisdom",
+      "date": "2026-11-16",
+      "section": "quote",
+      "en": "The harder I work, the luckier I get.",
+      "zh": "我越努力，運氣就越好。",
+      "ord": 1,
+      "note": "諺語（常被誤傳為某位名人所說，出處不確定）。"
+    },
+    {
+      "id": "wisdom:2026-11-16:quote:every-moment-is-a-fresh-beginning",
+      "category": "wisdom",
+      "date": "2026-11-16",
+      "section": "quote",
+      "en": "Every moment is a fresh beginning.",
+      "zh": "每一刻都是嶄新的開始。",
+      "ord": 2,
+      "note": "T. S. 艾略特"
+    },
+    {
+      "id": "wisdom:2026-11-16:quote:out-of-difficulties-grow-miracles",
+      "category": "wisdom",
+      "date": "2026-11-16",
+      "section": "quote",
+      "en": "Out of difficulties grow miracles.",
+      "zh": "奇蹟從困難中生長出來。",
+      "ord": 3,
+      "note": "尚·德·拉布呂耶爾"
+    },
+    {
+      "id": "wisdom:2026-11-16:quote:the-darkest-hour-is-just-before-the-dawn",
+      "category": "wisdom",
+      "date": "2026-11-16",
+      "section": "quote",
+      "en": "The darkest hour is just before the dawn.",
+      "zh": "黎明前最黑暗。",
+      "ord": 4,
+      "note": "諺語"
+    },
+    {
+      "id": "wisdom:2026-11-17:quote:a-journey-of-a-thousand-miles-begins-with-a-sing",
+      "category": "wisdom",
+      "date": "2026-11-17",
+      "section": "quote",
+      "en": "A journey of a thousand miles begins with a single step.",
+      "zh": "千里之行，始於足下。",
+      "ord": 0,
+      "note": "老子《道德經》。"
+    },
+    {
+      "id": "wisdom:2026-11-17:quote:well-done-is-better-than-well-said",
+      "category": "wisdom",
+      "date": "2026-11-17",
+      "section": "quote",
+      "en": "Well done is better than well said.",
+      "zh": "做得好勝過說得好。",
+      "ord": 1,
+      "note": "富蘭克林（Benjamin Franklin）。"
+    },
+    {
+      "id": "wisdom:2026-11-17:quote:fall-seven-times-stand-up-eight",
+      "category": "wisdom",
+      "date": "2026-11-17",
+      "section": "quote",
+      "en": "Fall seven times, stand up eight.",
+      "zh": "跌倒七次，第八次站起來。",
+      "ord": 2,
+      "note": "日本諺語。"
+    },
+    {
+      "id": "wisdom:2026-11-17:quote:the-best-way-to-predict-the-future-is-to-create-",
+      "category": "wisdom",
+      "date": "2026-11-17",
+      "section": "quote",
+      "en": "The best way to predict the future is to create it.",
+      "zh": "預測未來最好的方法，就是去創造它。",
+      "ord": 3,
+      "note": "常被歸於彼得·杜拉克（Peter Drucker）。"
+    },
+    {
+      "id": "wisdom:2026-11-17:quote:patience-is-bitter-but-its-fruit-is-sweet",
+      "category": "wisdom",
+      "date": "2026-11-17",
+      "section": "quote",
+      "en": "Patience is bitter, but its fruit is sweet.",
+      "zh": "耐心是苦的，但它的果實是甜的。",
+      "ord": 4,
+      "note": "常被歸於盧梭（Rousseau）。"
+    },
+    {
+      "id": "wisdom:2026-11-18:quote:the-secret-of-getting-ahead-is-getting-started",
+      "category": "wisdom",
+      "date": "2026-11-18",
+      "section": "quote",
+      "en": "The secret of getting ahead is getting started.",
+      "zh": "領先的祕訣,就是先開始。",
+      "ord": 0,
+      "note": "馬克·吐溫(Mark Twain)名言,常被引用,出處略有爭議"
+    },
+    {
+      "id": "wisdom:2026-11-18:quote:be-kind-for-everyone-you-meet-is-fighting-a-hard",
+      "category": "wisdom",
+      "date": "2026-11-18",
+      "section": "quote",
+      "en": "Be kind, for everyone you meet is fighting a hard battle.",
+      "zh": "要善良,因為你遇到的每個人都在打一場艱難的仗。",
+      "ord": 1,
+      "note": "常被認為出自 Ian Maclaren(約翰·瓦森),原句略有不同"
+    },
+    {
+      "id": "wisdom:2026-11-18:quote:slow-and-steady-wins-the-race",
+      "category": "wisdom",
+      "date": "2026-11-18",
+      "section": "quote",
+      "en": "Slow and steady wins the race.",
+      "zh": "穩紮穩打者勝。",
+      "ord": 2,
+      "note": "諺語(出自伊索寓言〈龜兔賽跑〉)"
+    },
+    {
+      "id": "wisdom:2026-11-18:quote:still-waters-run-deep",
+      "category": "wisdom",
+      "date": "2026-11-18",
+      "section": "quote",
+      "en": "Still waters run deep.",
+      "zh": "靜水流深。",
+      "ord": 3,
+      "note": "諺語"
+    },
+    {
+      "id": "wisdom:2026-11-18:quote:every-cloud-has-a-silver-lining",
+      "category": "wisdom",
+      "date": "2026-11-18",
+      "section": "quote",
+      "en": "Every cloud has a silver lining.",
+      "zh": "黑暗中總有一線希望。",
+      "ord": 4,
+      "note": "諺語"
+    },
+    {
+      "id": "wisdom:2026-11-19:quote:what-you-seek-is-seeking-you",
+      "category": "wisdom",
+      "date": "2026-11-19",
+      "section": "quote",
+      "en": "What you seek is seeking you.",
+      "zh": "你所追尋的,也正在追尋你。",
+      "ord": 0,
+      "note": "魯米(Rumi)名言(英譯)"
+    },
+    {
+      "id": "wisdom:2026-11-19:quote:this-too-shall-pass",
+      "category": "wisdom",
+      "date": "2026-11-19",
+      "section": "quote",
+      "en": "This too shall pass.",
+      "zh": "這一切也會過去。",
+      "ord": 1,
+      "note": "諺語"
+    },
+    {
+      "id": "wisdom:2026-11-19:quote:the-best-way-to-predict-the-future-is-to-create-",
+      "category": "wisdom",
+      "date": "2026-11-19",
+      "section": "quote",
+      "en": "The best way to predict the future is to create it.",
+      "zh": "預測未來最好的方法,就是創造未來。",
+      "ord": 2,
+      "note": "常被認為出自彼得·杜拉克或林肯,出處有爭議"
+    },
+    {
+      "id": "wisdom:2026-11-19:quote:where-there-is-love-there-is-life",
+      "category": "wisdom",
+      "date": "2026-11-19",
+      "section": "quote",
+      "en": "Where there is love, there is life.",
+      "zh": "有愛的地方,就有生命。",
+      "ord": 3,
+      "note": "甘地(Mahatma Gandhi)名言"
+    },
+    {
+      "id": "wisdom:2026-11-19:quote:patience-is-bitter-but-its-fruit-is-sweet",
+      "category": "wisdom",
+      "date": "2026-11-19",
+      "section": "quote",
+      "en": "Patience is bitter, but its fruit is sweet.",
+      "zh": "耐心是苦的,但它的果實是甜的。",
+      "ord": 4,
+      "note": "常被歸於盧梭(Rousseau),出處有爭議"
+    },
+    {
+      "id": "wisdom:2026-11-20:quote:tell-me-and-i-forget-teach-me-and-i-may-remember",
+      "category": "wisdom",
+      "date": "2026-11-20",
+      "section": "quote",
+      "en": "Tell me and I forget; teach me and I may remember; involve me and I learn.",
+      "zh": "告訴我,我會忘;教導我,我或許記得;讓我參與,我才學會。",
+      "ord": 0,
+      "note": "常被歸於富蘭克林或荀子,出處有爭議"
+    },
+    {
+      "id": "wisdom:2026-11-20:quote:the-woods-are-lovely-dark-and-deep",
+      "category": "wisdom",
+      "date": "2026-11-20",
+      "section": "quote",
+      "en": "The woods are lovely, dark and deep.",
+      "zh": "樹林可愛,幽暗而深邃。",
+      "ord": 1,
+      "note": "羅伯特·佛洛斯特(Robert Frost)《雪夜林畔小駐》"
+    },
+    {
+      "id": "wisdom:2026-11-20:quote:hitch-your-wagon-to-a-star",
+      "category": "wisdom",
+      "date": "2026-11-20",
+      "section": "quote",
+      "en": "Hitch your wagon to a star.",
+      "zh": "把你的馬車繫在星星上(志向要高遠)。",
+      "ord": 2,
+      "note": "拉爾夫·沃爾多·愛默生(Ralph Waldo Emerson)"
+    },
+    {
+      "id": "wisdom:2026-11-20:quote:i-wandered-lonely-as-a-cloud",
+      "category": "wisdom",
+      "date": "2026-11-20",
+      "section": "quote",
+      "en": "I wandered lonely as a cloud.",
+      "zh": "我像一朵雲,孤獨地漫遊。",
+      "ord": 3,
+      "note": "威廉·華茲華斯(William Wordsworth)詩句《水仙》"
+    },
+    {
+      "id": "wisdom:2026-11-20:quote:nature-does-not-hurry-yet-everything-is-accompli",
+      "category": "wisdom",
+      "date": "2026-11-20",
+      "section": "quote",
+      "en": "Nature does not hurry, yet everything is accomplished.",
+      "zh": "大自然從不匆忙，卻成就了萬物。",
+      "ord": 4,
+      "note": "常被歸於老子，出處有爭議"
+    },
+    {
+      "id": "wisdom:2026-11-21:quote:tell-me-the-weight-of-a-fallen-leaf-and-i-will-t",
+      "category": "wisdom",
+      "date": "2026-11-21",
+      "section": "quote",
+      "en": "Tell me the weight of a fallen leaf, and I will tell you the weight of a sigh.",
+      "zh": "告訴我一片落葉有多重，我就告訴你一聲嘆息有多重。",
+      "ord": 0,
+      "note": "佚名"
+    },
+    {
+      "id": "wisdom:2026-11-21:quote:a-small-lantern-still-lights-the-whole-path-one-",
+      "category": "wisdom",
+      "date": "2026-11-21",
+      "section": "quote",
+      "en": "A small lantern still lights the whole path, one step at a time.",
+      "zh": "一盞小燈，仍能一步一步照亮整條路。",
+      "ord": 1,
+      "note": "佚名"
+    },
+    {
+      "id": "wisdom:2026-11-21:quote:every-morning-is-a-blank-page-with-your-name-on-",
+      "category": "wisdom",
+      "date": "2026-11-21",
+      "section": "quote",
+      "en": "Every morning is a blank page with your name on it.",
+      "zh": "每個清晨都是一張寫著你名字的白紙。",
+      "ord": 2,
+      "note": "佚名"
+    },
+    {
+      "id": "wisdom:2026-11-21:quote:the-best-time-to-rest-is-when-you-don-t-have-tim",
+      "category": "wisdom",
+      "date": "2026-11-21",
+      "section": "quote",
+      "en": "The best time to rest is when you don't have time for it.",
+      "zh": "最該休息的時候，就是你覺得沒時間休息的時候。",
+      "ord": 3,
+      "note": "常被歸於不同人,出處有爭議"
+    },
+    {
+      "id": "wisdom:2026-11-21:quote:slow-rivers-still-reach-the-sea",
+      "category": "wisdom",
+      "date": "2026-11-21",
+      "section": "quote",
+      "en": "Slow rivers still reach the sea.",
+      "zh": "再慢的河，也終會流到海。",
+      "ord": 4,
+      "note": "佚名"
+    },
+    {
+      "id": "wisdom:2026-11-22:quote:words-are-of-course-the-most-powerful-drug-used-",
+      "category": "wisdom",
+      "date": "2026-11-22",
+      "section": "quote",
+      "en": "Words are, of course, the most powerful drug used by mankind.",
+      "zh": "文字當然是人類使用過最強大的藥物。",
+      "ord": 0,
+      "note": "Rudyard Kipling（1923 年演說）"
+    },
+    {
+      "id": "wisdom:2026-11-22:quote:attention-is-the-rarest-and-purest-form-of-gener",
+      "category": "wisdom",
+      "date": "2026-11-22",
+      "section": "quote",
+      "en": "Attention is the rarest and purest form of generosity.",
+      "zh": "關注是最罕見、也最純粹的慷慨。",
+      "ord": 1,
+      "note": "Simone Weil"
+    },
+    {
+      "id": "wisdom:2026-11-22:quote:the-cave-you-fear-to-enter-holds-the-treasure-yo",
+      "category": "wisdom",
+      "date": "2026-11-22",
+      "section": "quote",
+      "en": "The cave you fear to enter holds the treasure you seek.",
+      "zh": "你不敢踏進的洞穴，藏著你所尋找的寶藏。",
+      "ord": 2,
+      "note": "常被歸於 Joseph Campbell，出處有爭議"
+    },
+    {
+      "id": "wisdom:2026-11-22:quote:nothing-in-life-is-to-be-feared-it-is-only-to-be",
+      "category": "wisdom",
+      "date": "2026-11-22",
+      "section": "quote",
+      "en": "Nothing in life is to be feared, it is only to be understood.",
+      "zh": "人生中沒有什麼需要害怕，只需要去了解。",
+      "ord": 3,
+      "note": "常被歸於 Marie Curie，出處有爭議"
+    },
+    {
+      "id": "wisdom:2026-11-22:quote:there-are-years-that-ask-questions-and-years-tha",
+      "category": "wisdom",
+      "date": "2026-11-22",
+      "section": "quote",
+      "en": "There are years that ask questions and years that answer.",
+      "zh": "有些年歲在發問，有些年歲在作答。",
+      "ord": 4,
+      "note": "Zora Neale Hurston"
+    },
+    {
+      "id": "wisdom:2026-11-23:quote:nothing-in-the-world-is-more-flexible-and-yieldi",
+      "category": "wisdom",
+      "date": "2026-11-23",
+      "section": "quote",
+      "en": "Nothing in the world is more flexible and yielding than water.",
+      "zh": "天下沒有比水更柔軟、更能順應的東西了。",
+      "ord": 0,
+      "note": "老子《道德經》（英譯）"
+    },
+    {
+      "id": "wisdom:2026-11-23:quote:be-like-a-tree-and-let-the-dead-leaves-drop",
+      "category": "wisdom",
+      "date": "2026-11-23",
+      "section": "quote",
+      "en": "Be like a tree and let the dead leaves drop.",
+      "zh": "像棵樹一樣，讓枯葉飄落吧。",
+      "ord": 1,
+      "note": "常被歸於 Rumi，出處有爭議"
+    },
+    {
+      "id": "wisdom:2026-11-23:quote:the-only-joy-in-the-world-is-to-begin",
+      "category": "wisdom",
+      "date": "2026-11-23",
+      "section": "quote",
+      "en": "The only joy in the world is to begin.",
+      "zh": "世上唯一的快樂，就是開始。",
+      "ord": 2,
+      "note": "Cesare Pavese"
+    },
+    {
+      "id": "wisdom:2026-11-23:quote:happiness-often-sneaks-in-through-a-door-you-did",
+      "category": "wisdom",
+      "date": "2026-11-23",
+      "section": "quote",
+      "en": "Happiness often sneaks in through a door you didn't know you left open.",
+      "zh": "幸福常從你不知道自己沒關的門悄悄溜進來。",
+      "ord": 3,
+      "note": "常被歸於 John Barrymore，出處有爭議"
+    },
+    {
+      "id": "wisdom:2026-11-23:quote:what-we-plant-in-the-soil-of-contemplation-we-sh",
+      "category": "wisdom",
+      "date": "2026-11-23",
+      "section": "quote",
+      "en": "What we plant in the soil of contemplation, we shall reap in the harvest of action.",
+      "zh": "我們在沉思的土壤裡播種，就會在行動的豐收中收割。",
+      "ord": 4,
+      "note": "Meister Eckhart（常見英譯）"
+    },
+    {
+      "id": "wisdom:2026-11-24:quote:the-real-voyage-of-discovery-consists-not-in-see",
+      "category": "wisdom",
+      "date": "2026-11-24",
+      "section": "quote",
+      "en": "The real voyage of discovery consists not in seeking new landscapes, but in having new eyes.",
+      "zh": "真正的發現之旅，不在尋找新的風景，而在擁有新的眼光。",
+      "ord": 0,
+      "note": "馬塞爾·普魯斯特（Marcel Proust）《追憶似水年華》"
+    },
+    {
+      "id": "wisdom:2026-11-24:quote:time-is-the-longest-distance-between-two-places",
+      "category": "wisdom",
+      "date": "2026-11-24",
+      "section": "quote",
+      "en": "Time is the longest distance between two places.",
+      "zh": "時間，是兩地之間最遠的距離。",
+      "ord": 1,
+      "note": "田納西·威廉斯（Tennessee Williams）《玻璃動物園》"
+    },
+    {
+      "id": "wisdom:2026-11-24:quote:it-is-not-down-in-any-map-true-places-never-are",
+      "category": "wisdom",
+      "date": "2026-11-24",
+      "section": "quote",
+      "en": "It is not down in any map; true places never are.",
+      "zh": "這不在任何地圖上；真正的地方從不標出來。",
+      "ord": 2,
+      "note": "赫爾曼·梅爾維爾（Herman Melville）《白鯨記》"
+    },
+    {
+      "id": "wisdom:2026-11-24:quote:there-is-no-greater-sorrow-than-to-recall-happin",
+      "category": "wisdom",
+      "date": "2026-11-24",
+      "section": "quote",
+      "en": "There is no greater sorrow than to recall happiness in times of misery.",
+      "zh": "最大的悲傷，莫過於在困境中回想幸福。",
+      "ord": 3,
+      "note": "但丁《神曲·地獄篇》"
+    },
+    {
+      "id": "wisdom:2026-11-24:quote:grow-old-along-with-me-the-best-is-yet-to-be",
+      "category": "wisdom",
+      "date": "2026-11-24",
+      "section": "quote",
+      "en": "Grow old along with me! The best is yet to be.",
+      "zh": "與我一同變老吧！最美好的還在後頭。",
+      "ord": 4,
+      "note": "羅伯特·白朗寧（Robert Browning）〈Rabbi Ben Ezra〉"
+    },
+    {
+      "id": "wisdom:2026-11-26:quote:whatever-is-begun-in-anger-ends-in-shame",
+      "category": "wisdom",
+      "date": "2026-11-26",
+      "section": "quote",
+      "en": "Whatever is begun in anger ends in shame.",
+      "zh": "在憤怒中開始的事，往往以羞愧收場。",
+      "ord": 0,
+      "note": "班傑明・富蘭克林（Benjamin Franklin），《窮理查年鑑》（Poor Richard's Almanack）"
+    },
+    {
+      "id": "wisdom:2026-11-26:quote:heaven-is-under-our-feet-as-well-as-over-our-hea",
+      "category": "wisdom",
+      "date": "2026-11-26",
+      "section": "quote",
+      "en": "Heaven is under our feet as well as over our heads.",
+      "zh": "天堂不只在頭頂上，也在我們腳下。",
+      "ord": 1,
+      "note": "梭羅（Henry David Thoreau），《湖濱散記》（Walden）"
+    },
+    {
+      "id": "wisdom:2026-11-26:quote:i-have-measured-out-my-life-with-coffee-spoons",
+      "category": "wisdom",
+      "date": "2026-11-26",
+      "section": "quote",
+      "en": "I have measured out my life with coffee spoons.",
+      "zh": "我用咖啡匙量盡了我的人生。",
+      "ord": 2,
+      "note": "T. S. 艾略特（T. S. Eliot），〈普魯弗洛克的情歌〉（The Love Song of J. Alfred Prufrock）"
+    },
+    {
+      "id": "wisdom:2026-11-26:quote:a-gentle-answer-turns-away-wrath",
+      "category": "wisdom",
+      "date": "2026-11-26",
+      "section": "quote",
+      "en": "A gentle answer turns away wrath.",
+      "zh": "溫和的回答，能平息怒氣。",
+      "ord": 3,
+      "note": "《聖經・箴言》15:1（Proverbs 15:1）"
+    },
+    {
+      "id": "wisdom:2026-11-26:quote:the-bamboo-that-bends-is-stronger-than-the-oak-t",
+      "category": "wisdom",
+      "date": "2026-11-26",
+      "section": "quote",
+      "en": "The bamboo that bends is stronger than the oak that resists.",
+      "zh": "能彎腰的竹子，比硬撐的橡樹更堅強。",
+      "ord": 4,
+      "note": "諺語"
+    },
+    {
+      "id": "wisdom:2026-11-27:quote:when-the-winds-of-change-blow-some-people-build-",
+      "category": "wisdom",
+      "date": "2026-11-27",
+      "section": "quote",
+      "en": "When the winds of change blow, some people build walls and others build windmills.",
+      "zh": "當變革之風吹起，有些人築起高牆，有些人則建造風車。",
+      "ord": 0,
+      "note": "諺語（常被稱為中國諺語）"
+    },
+    {
+      "id": "wisdom:2026-11-27:quote:the-cure-for-anything-is-salt-water-sweat-tears-",
+      "category": "wisdom",
+      "date": "2026-11-27",
+      "section": "quote",
+      "en": "The cure for anything is salt water: sweat, tears, or the sea.",
+      "zh": "任何事的解藥都是鹽水：汗水、淚水，或是大海。",
+      "ord": 1,
+      "note": "伊薩克・迪尼森（Isak Dinesen），丹麥作家，《遠離非洲》作者"
+    },
+    {
+      "id": "wisdom:2026-11-27:quote:i-took-a-deep-breath-and-listened-to-the-old-bra",
+      "category": "wisdom",
+      "date": "2026-11-27",
+      "section": "quote",
+      "en": "I took a deep breath and listened to the old brag of my heart: I am, I am, I am.",
+      "zh": "我深吸一口氣，聆聽心臟那熟悉的自誇：我在，我在，我在。",
+      "ord": 2,
+      "note": "希薇亞・普拉絲（Sylvia Plath），《瓶中美人》（The Bell Jar）"
+    },
+    {
+      "id": "wisdom:2026-11-27:quote:the-quieter-you-become-the-more-you-are-able-to-",
+      "category": "wisdom",
+      "date": "2026-11-27",
+      "section": "quote",
+      "en": "The quieter you become, the more you are able to hear.",
+      "zh": "你越安靜，就越能聽見。",
+      "ord": 3,
+      "note": "常被歸於拉姆・達斯（Ram Dass）或魯米（Rumi），出處有爭議"
+    },
+    {
+      "id": "wisdom:2026-11-27:quote:still-round-the-corner-there-may-wait-a-new-road",
+      "category": "wisdom",
+      "date": "2026-11-27",
+      "section": "quote",
+      "en": "Still round the corner there may wait a new road or a secret gate.",
+      "zh": "轉角之後，也許正等著一條新路，或一扇祕密的門。",
+      "ord": 4,
+      "note": "托爾金（J.R.R. Tolkien），《魔戒》中比爾博的散步歌"
+    },
+    {
+      "id": "wisdom:2026-11-28:quote:the-world-is-full-of-magic-things-patiently-wait",
+      "category": "wisdom",
+      "date": "2026-11-28",
+      "section": "quote",
+      "en": "The world is full of magic things, patiently waiting for our senses to grow sharper.",
+      "zh": "世界充滿了神奇的事物，耐心等待我們的感官變得更敏銳。",
+      "ord": 0,
+      "note": "Eden Phillpotts（伊登·菲爾波茨），《A Shadow Passes》；常被誤傳為葉慈所說"
+    },
+    {
+      "id": "wisdom:2026-11-28:quote:not-knowing-when-the-dawn-will-come-i-open-every",
+      "category": "wisdom",
+      "date": "2026-11-28",
+      "section": "quote",
+      "en": "Not knowing when the dawn will come, I open every door.",
+      "zh": "不知道黎明何時到來，所以我打開每一扇門。",
+      "ord": 1,
+      "note": "Emily Dickinson（艾蜜莉·狄金生）詩作〈Not knowing when the Dawn will come〉"
+    },
+    {
+      "id": "wisdom:2026-11-28:quote:keep-a-green-tree-in-your-heart-and-perhaps-a-si",
+      "category": "wisdom",
+      "date": "2026-11-28",
+      "section": "quote",
+      "en": "Keep a green tree in your heart and perhaps a singing bird will come.",
+      "zh": "在心中種一棵常青樹，或許就會有一隻歌唱的鳥飛來。",
+      "ord": 2,
+      "note": "諺語（常被稱為中國諺語）"
+    },
+    {
+      "id": "wisdom:2026-11-28:quote:one-kind-word-can-warm-three-winter-months",
+      "category": "wisdom",
+      "date": "2026-11-28",
+      "section": "quote",
+      "en": "One kind word can warm three winter months.",
+      "zh": "一句溫暖的話，能讓整個寒冬三個月都暖起來。",
+      "ord": 3,
+      "note": "日本諺語（英譯）"
+    },
+    {
+      "id": "wisdom:2026-11-28:quote:there-is-no-friend-as-loyal-as-a-book",
+      "category": "wisdom",
+      "date": "2026-11-28",
+      "section": "quote",
+      "en": "There is no friend as loyal as a book.",
+      "zh": "沒有任何朋友比一本書更忠實。",
+      "ord": 4,
+      "note": "常被歸於海明威（Ernest Hemingway），出處有爭議"
+    },
+    {
+      "id": "wisdom:2026-11-29:quote:gratitude-is-the-memory-of-the-heart",
+      "category": "wisdom",
+      "date": "2026-11-29",
+      "section": "quote",
+      "en": "Gratitude is the memory of the heart.",
+      "zh": "感恩，是心的記憶。",
+      "ord": 0,
+      "note": "常被歸於法國教育家讓-巴蒂斯特·馬西厄（Jean-Baptiste Massieu），出處有爭議"
+    },
+    {
+      "id": "wisdom:2026-11-29:quote:winter-is-an-etching-spring-a-watercolor-summer-",
+      "category": "wisdom",
+      "date": "2026-11-29",
+      "section": "quote",
+      "en": "Winter is an etching, spring a watercolor, summer an oil painting, and autumn a mosaic of them all.",
+      "zh": "冬天是一幅蝕刻版畫，春天是水彩，夏天是油畫，而秋天是它們全部拼成的馬賽克。",
+      "ord": 1,
+      "note": "史丹利·霍洛維茲（Stanley Horowitz）"
+    },
+    {
+      "id": "wisdom:2026-11-29:quote:fill-your-paper-with-the-breathings-of-your-hear",
+      "category": "wisdom",
+      "date": "2026-11-29",
+      "section": "quote",
+      "en": "Fill your paper with the breathings of your heart.",
+      "zh": "讓你的紙頁，寫滿心靈的呼吸。",
+      "ord": 2,
+      "note": "威廉·華茲華斯（William Wordsworth），書信"
+    },
+    {
+      "id": "wisdom:2026-11-29:quote:a-stumble-may-prevent-a-fall",
+      "category": "wisdom",
+      "date": "2026-11-29",
+      "section": "quote",
+      "en": "A stumble may prevent a fall.",
+      "zh": "小小一絆，或許能讓你免於重重一跌。",
+      "ord": 3,
+      "note": "諺語（英國）"
+    },
+    {
+      "id": "wisdom:2026-11-29:quote:the-reward-of-a-thing-well-done-is-to-have-done-",
+      "category": "wisdom",
+      "date": "2026-11-29",
+      "section": "quote",
+      "en": "The reward of a thing well done is to have done it.",
+      "zh": "把一件事做好的回報，就是你已經把它做好了。",
+      "ord": 4,
+      "note": "拉爾夫·沃爾多·愛默生（Ralph Waldo Emerson）"
+    },
+    {
+      "id": "wisdom:2026-11-30:quote:do-not-be-afraid-of-growing-slowly-be-afraid-onl",
+      "category": "wisdom",
+      "date": "2026-11-30",
+      "section": "quote",
+      "en": "Do not be afraid of growing slowly; be afraid only of standing still.",
+      "zh": "不怕慢慢成長，只怕停滯不前。",
+      "ord": 0,
+      "note": "中國諺語（不怕慢，只怕站）"
+    },
+    {
+      "id": "wisdom:2026-11-30:quote:the-day-is-short-the-work-is-great",
+      "category": "wisdom",
+      "date": "2026-11-30",
+      "section": "quote",
+      "en": "The day is short, the work is great.",
+      "zh": "日子短暫，工作繁多。",
+      "ord": 1,
+      "note": "Rabbi Tarfon，《先賢語錄》（Pirkei Avot）2:15"
+    },
+    {
+      "id": "wisdom:2026-11-30:quote:where-there-is-no-wind-row",
+      "category": "wisdom",
+      "date": "2026-11-30",
+      "section": "quote",
+      "en": "Where there is no wind, row.",
+      "zh": "沒有風的時候，就划槳吧。",
+      "ord": 2,
+      "note": "諺語（葡萄牙諺語）"
+    },
+    {
+      "id": "wisdom:2026-11-30:quote:sometimes-the-heart-sees-what-is-invisible-to-th",
+      "category": "wisdom",
+      "date": "2026-11-30",
+      "section": "quote",
+      "en": "Sometimes the heart sees what is invisible to the eye.",
+      "zh": "有時候，心能看見眼睛看不見的東西。",
+      "ord": 3,
+      "note": "H. Jackson Brown Jr."
+    },
+    {
+      "id": "wisdom:2026-11-30:quote:the-mountains-are-calling-and-i-must-go",
+      "category": "wisdom",
+      "date": "2026-11-30",
+      "section": "quote",
+      "en": "The mountains are calling and I must go.",
+      "zh": "群山在呼喚，我必須啟程。",
+      "ord": 4,
+      "note": "John Muir（約翰．繆爾），1873年書信"
+    },
+    {
+      "id": "wisdom:2026-12-01:quote:don-t-judge-each-day-by-the-harvest-you-reap-but",
+      "category": "wisdom",
+      "date": "2026-12-01",
+      "section": "quote",
+      "en": "Don't judge each day by the harvest you reap but by the seeds that you plant.",
+      "zh": "別用每天的收穫來評判這一天，而要看你種下了哪些種子。",
+      "ord": 0,
+      "note": "常被歸於羅伯特・路易斯・史蒂文森（Robert Louis Stevenson），出處有爭議"
+    },
+    {
+      "id": "wisdom:2026-12-01:quote:when-the-roots-are-deep-there-is-no-reason-to-fe",
+      "category": "wisdom",
+      "date": "2026-12-01",
+      "section": "quote",
+      "en": "When the roots are deep, there is no reason to fear the wind.",
+      "zh": "根扎得深，就不必害怕風吹。",
+      "ord": 1,
+      "note": "諺語"
+    },
+    {
+      "id": "wisdom:2026-12-01:quote:a-gem-cannot-be-polished-without-friction-nor-a-",
+      "category": "wisdom",
+      "date": "2026-12-01",
+      "section": "quote",
+      "en": "A gem cannot be polished without friction, nor a man perfected without trials.",
+      "zh": "寶石不經磨擦無法發亮，人不經考驗無法完善。",
+      "ord": 2,
+      "note": "常被歸於孔子，出處有爭議（意近「玉不琢，不成器」）"
+    },
+    {
+      "id": "wisdom:2026-12-01:quote:tell-me-what-you-pay-attention-to-and-i-will-tel",
+      "category": "wisdom",
+      "date": "2026-12-01",
+      "section": "quote",
+      "en": "Tell me what you pay attention to and I will tell you who you are.",
+      "zh": "告訴我你把注意力放在什麼上，我就能告訴你你是怎樣的人。",
+      "ord": 3,
+      "note": "José Ortega y Gasset（奧德嘉・賈塞特），西班牙哲學家"
+    },
+    {
+      "id": "wisdom:2026-12-01:quote:in-the-bleak-midwinter-frosty-wind-made-moan",
+      "category": "wisdom",
+      "date": "2026-12-01",
+      "section": "quote",
+      "en": "In the bleak midwinter, frosty wind made moan.",
+      "zh": "在淒冷的隆冬裡，寒風低聲嗚咽。",
+      "ord": 4,
+      "note": "Christina Rossetti（克莉絲蒂娜・羅塞蒂）〈In the Bleak Midwinter〉"
+    },
+    {
+      "id": "wisdom:2026-12-02:quote:when-the-well-is-dry-we-know-the-worth-of-water",
+      "category": "wisdom",
+      "date": "2026-12-02",
+      "section": "quote",
+      "en": "When the well is dry, we know the worth of water.",
+      "zh": "井乾了，才知道水的可貴。",
+      "ord": 0,
+      "note": "班傑明・富蘭克林（Benjamin Franklin），《窮理查年鑑》（1746）"
+    },
+    {
+      "id": "wisdom:2026-12-02:quote:the-child-is-father-of-the-man",
+      "category": "wisdom",
+      "date": "2026-12-02",
+      "section": "quote",
+      "en": "The child is father of the man.",
+      "zh": "孩童是成人之父。（童年塑造了一個人）",
+      "ord": 1,
+      "note": "威廉・華茲華斯（William Wordsworth），〈My Heart Leaps Up〉（1802）"
+    },
+    {
+      "id": "wisdom:2026-12-02:quote:who-has-seen-the-wind-neither-i-nor-you-but-when",
+      "category": "wisdom",
+      "date": "2026-12-02",
+      "section": "quote",
+      "en": "Who has seen the wind? Neither I nor you: but when the leaves hang trembling, the wind is passing through.",
+      "zh": "誰曾看見風？你沒有，我也沒有；但當樹葉輕輕顫動，就是風正經過。",
+      "ord": 2,
+      "note": "克莉絲蒂娜・羅塞蒂（Christina Rossetti），《Sing-Song》（1872）"
+    },
+    {
+      "id": "wisdom:2026-12-02:quote:even-the-longest-day-has-its-end",
+      "category": "wisdom",
+      "date": "2026-12-02",
+      "section": "quote",
+      "en": "Even the longest day has its end.",
+      "zh": "再漫長的一天，也總會結束。",
+      "ord": 3,
+      "note": "諺語"
+    },
+    {
+      "id": "wisdom:2026-12-02:quote:what-the-eye-doesn-t-see-the-heart-doesn-t-griev",
+      "category": "wisdom",
+      "date": "2026-12-02",
+      "section": "quote",
+      "en": "What the eye doesn't see, the heart doesn't grieve over.",
+      "zh": "眼不見，心不煩。",
+      "ord": 4,
+      "note": "英國諺語"
+    }
+  ]
+}

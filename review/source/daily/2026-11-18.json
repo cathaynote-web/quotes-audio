@@ -1,0 +1,57 @@
+{
+ "date": "2026-11-18",
+ "conversation": [
+  {
+   "en": "Hey, you got a sec? I need a second pair of eyes on this.",
+   "zh": "嘿,你有空嗎?我想請你幫我看一下這個。",
+   "note": "a second pair of eyes = 請別人幫忙檢查;you got a sec? 是 do you have a second? 的口語說法。"
+  },
+  {
+   "en": "I'll have what she's having.",
+   "zh": "我要跟她點一樣的。",
+   "note": "點餐時很常用,也是電影《當哈利碰上莎莉》的名句。"
+  },
+  {
+   "en": "Don't sweat it. It happens to everyone.",
+   "zh": "別放在心上,每個人都會碰到。",
+   "note": "sweat it = 為小事煩惱,don't sweat it 是安慰人的慣用語。"
+  },
+  {
+   "en": "Let's call it a day. I'm beat.",
+   "zh": "今天就到這裡吧,我累癱了。",
+   "note": "call it a day = 收工;beat = 非常累。"
+  },
+  {
+   "en": "What do you say we order takeout tonight?",
+   "zh": "我們今晚叫外賣好不好?",
+   "note": "What do you say...? 用來委婉提議。"
+  }
+ ],
+ "wisdom": [
+  {
+   "en": "The secret of getting ahead is getting started.",
+   "zh": "領先的祕訣,就是先開始。",
+   "note": "馬克·吐溫(Mark Twain)名言,常被引用,出處略有爭議"
+  },
+  {
+   "en": "Be kind, for everyone you meet is fighting a hard battle.",
+   "zh": "要善良,因為你遇到的每個人都在打一場艱難的仗。",
+   "note": "常被認為出自 Ian Maclaren(約翰·瓦森),原句略有不同"
+  },
+  {
+   "en": "Slow and steady wins the race.",
+   "zh": "穩紮穩打者勝。",
+   "note": "諺語(出自伊索寓言〈龜兔賽跑〉)"
+  },
+  {
+   "en": "Still waters run deep.",
+   "zh": "靜水流深。",
+   "note": "諺語"
+  },
+  {
+   "en": "Every cloud has a silver lining.",
+   "zh": "黑暗中總有一線希望。",
+   "note": "諺語"
+  }
+ ]
+}

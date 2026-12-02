@@ -1,0 +1,82 @@
+{
+ "date": "2026-11-26",
+ "conversation": [
+  {
+   "en": "Is this the line for pharmacy pickup?",
+   "zh": "這是藥局領藥的排隊隊伍嗎？",
+   "note": "pickup = 領取；美國藥局常分「交處方」和「領藥」兩個櫃台。"
+  },
+  {
+   "en": "I think I'm coming down with something. My throat's been scratchy all morning.",
+   "zh": "我好像快生病了，喉嚨整個早上都癢癢刺刺的。",
+   "note": "come down with something = 快要染上（感冒等小病）；scratchy = 喉嚨乾癢刺痛。"
+  },
+  {
+   "en": "Could I get a window seat if there's one still available?",
+   "zh": "如果還有的話，可以給我靠窗的位子嗎？",
+   "note": "window seat 靠窗；aisle seat 靠走道。"
+  },
+  {
+   "en": "My flight got delayed, so I won't land until around midnight.",
+   "zh": "我的班機延誤了，所以大概半夜才會落地。",
+   "note": "not ... until = 直到…才。"
+  },
+  {
+   "en": "Would you mind snapping a photo of us?",
+   "zh": "可以麻煩你幫我們拍張照嗎？",
+   "note": "snap a photo = 隨手拍張照，比 take a photo 更口語。"
+  },
+  {
+   "en": "Is breakfast included with the room?",
+   "zh": "房價有含早餐嗎？",
+   "note": "included with = 包含在…裡；訂飯店必問句。"
+  },
+  {
+   "en": "Hold on, you're cutting out. Can you hear me now?",
+   "zh": "等一下，你的聲音斷斷續續的。現在聽得到嗎？",
+   "note": "cut out = （電話、訊號）斷斷續續。"
+  },
+  {
+   "en": "That haircut really suits you.",
+   "zh": "這個髮型真的很適合你。",
+   "note": "suit someone = 適合某人（衣服、髮型、顏色都可用）。"
+  },
+  {
+   "en": "I've been meaning to start working out again.",
+   "zh": "我一直想重新開始運動。",
+   "note": "I've been meaning to... = 一直想做（但還沒做）；work out = 健身運動。"
+  },
+  {
+   "en": "It's supposed to warm up by the weekend.",
+   "zh": "聽說到週末就會回暖了。",
+   "note": "be supposed to = 預計／照理說會；warm up = 天氣回暖。"
+  }
+ ],
+ "wisdom": [
+  {
+   "en": "Whatever is begun in anger ends in shame.",
+   "zh": "在憤怒中開始的事，往往以羞愧收場。",
+   "note": "班傑明・富蘭克林（Benjamin Franklin），《窮理查年鑑》（Poor Richard's Almanack）"
+  },
+  {
+   "en": "Heaven is under our feet as well as over our heads.",
+   "zh": "天堂不只在頭頂上，也在我們腳下。",
+   "note": "梭羅（Henry David Thoreau），《湖濱散記》（Walden）"
+  },
+  {
+   "en": "I have measured out my life with coffee spoons.",
+   "zh": "我用咖啡匙量盡了我的人生。",
+   "note": "T. S. 艾略特（T. S. Eliot），〈普魯弗洛克的情歌〉（The Love Song of J. Alfred Prufrock）"
+  },
+  {
+   "en": "A gentle answer turns away wrath.",
+   "zh": "溫和的回答，能平息怒氣。",
+   "note": "《聖經・箴言》15:1（Proverbs 15:1）"
+  },
+  {
+   "en": "The bamboo that bends is stronger than the oak that resists.",
+   "zh": "能彎腰的竹子，比硬撐的橡樹更堅強。",
+   "note": "諺語"
+  }
+ ]
+}

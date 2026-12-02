@@ -1,0 +1,57 @@
+{
+ "date": "2026-11-12",
+ "conversation": [
+  {
+   "en": "Do you have a minute? I wanted to ask you something.",
+   "zh": "你有空嗎？我想問你一件事。",
+   "note": "Do you have a minute? 是開口請對方撥空的客氣說法。"
+  },
+  {
+   "en": "I'm up for anything. You pick the place.",
+   "zh": "我都可以，你來挑地方。",
+   "note": "I'm up for anything 是「我都行、都有興趣」。"
+  },
+  {
+   "en": "Let me know if anything changes and we'll figure it out.",
+   "zh": "如果有變動再告訴我，我們再想辦法。",
+   "note": "figure it out 是「想辦法解決」。"
+  },
+  {
+   "en": "I'm running a little behind. Can we push the meeting back fifteen minutes?",
+   "zh": "我會晚一點到。會議可以延後十五分鐘嗎？",
+   "note": "push back 是「往後延」；run behind 是「進度落後、晚到」。"
+  },
+  {
+   "en": "You're kidding! That's amazing news!",
+   "zh": "你開玩笑吧！這消息太棒了！",
+   "note": "You're kidding 表示驚訝，不是真的說對方開玩笑。"
+  }
+ ],
+ "wisdom": [
+  {
+   "en": "Nothing is permanent but change.",
+   "zh": "唯一不變的就是變。",
+   "note": "赫拉克利特（Heraclitus）"
+  },
+  {
+   "en": "Kindness is a language the deaf can hear and the blind can see.",
+   "zh": "善意是聾人聽得見、盲人看得見的語言。",
+   "note": "常被歸於馬克·吐溫（Mark Twain）"
+  },
+  {
+   "en": "No rain, no flowers.",
+   "zh": "沒有雨，就沒有花。",
+   "note": "諺語"
+  },
+  {
+   "en": "Patience is bitter, but its fruit is sweet.",
+   "zh": "耐心是苦的，但它的果實是甜的。",
+   "note": "常被歸於盧梭（Jean-Jacques Rousseau）"
+  },
+  {
+   "en": "Little by little, one travels far.",
+   "zh": "一點一滴，也能走得很遠。",
+   "note": "常被歸於托爾金（J.R.R. Tolkien）"
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+  "date": "2026-10-26",
+  "conversation": [
+    {"en": "Ugh, Mondays. I need another coffee.", "zh": "唉，又是星期一。我需要再來一杯咖啡。", "note": "\"Ugh, Mondays.\" 是美國人週一常見的抱怨，語氣輕鬆，大家一聽就懂。"},
+    {"en": "Do you have a sec? I've got a quick question.", "zh": "你有空一下嗎？我有個小問題想問。", "note": "\"a sec\" = a second，口語裡表示「一下下」。"},
+    {"en": "Could I get a breakfast sandwich and a small black coffee?", "zh": "我可以點一份早餐三明治和一杯小杯黑咖啡嗎？", "note": "\"black coffee\" 就是不加奶不加糖的黑咖啡。"},
+    {"en": "Let's circle back on this after the meeting.", "zh": "這件事我們開完會再回頭討論吧。", "note": "\"circle back\" 是職場常用語，意思是「之後再回來談」。"},
+    {"en": "I'm counting down the days until vacation.", "zh": "我在倒數放假的日子。", "note": "\"count down the days\" 表示很期待某件事，一天一天倒數。"}
+  ],
+  "wisdom": [
+    {"en": "Whether you think you can, or you think you can't, you're right.", "zh": "無論你認為自己做得到，還是做不到，你都是對的。", "note": "常被歸於亨利・福特（Henry Ford），但出處不確定，一般視為佚名。"},
+    {"en": "The secret of getting ahead is getting started.", "zh": "領先的祕訣就是開始行動。", "note": "常被歸於馬克・吐溫（Mark Twain），出處未經證實，佚名。"},
+    {"en": "Ring out, wild bells, to the wild sky.", "zh": "敲響吧，狂野的鐘聲，響徹狂野的天空。", "note": "丁尼生（Alfred, Lord Tennyson）《In Memoriam A.H.H.》第106首。"},
+    {"en": "Where there is love, there is life.", "zh": "有愛的地方，就有生命。", "note": "常被歸於甘地（Mahatma Gandhi），出處不確定，佚名。"},
+    {"en": "Many hands make light work.", "zh": "人多好辦事。", "note": "英文諺語。"}
+  ]
+}

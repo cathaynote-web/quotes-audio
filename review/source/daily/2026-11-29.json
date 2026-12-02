@@ -1,0 +1,82 @@
+{
+ "date": "2026-11-29",
+ "conversation": [
+  {
+   "en": "I'm all turkeyed out. Can we do something light for dinner tonight?",
+   "zh": "我火雞吃到怕了。今晚晚餐可以吃清淡一點嗎？",
+   "note": "turkeyed out = 感恩節後火雞吃太多、吃膩了的玩笑說法（「名詞+ed out」表示受夠了）。"
+  },
+  {
+   "en": "Did you score any good deals on Black Friday?",
+   "zh": "你黑色星期五有搶到什麼好康嗎？",
+   "note": "score a deal = 撿到便宜、搶到好價；score 在口語中常當「弄到、得到」。"
+  },
+  {
+   "en": "Can I return this without a receipt? It was a gift.",
+   "zh": "沒有收據可以退貨嗎？這是別人送的禮物。",
+   "note": ""
+  },
+  {
+   "en": "The dishwasher's making a weird noise again. Could you take a look?",
+   "zh": "洗碗機又發出怪聲了。你可以幫忙看一下嗎？",
+   "note": "take a look = 看一看、檢查一下。"
+  },
+  {
+   "en": "I'd love to get a dog, but I'm not sure I'm ready for that kind of commitment.",
+   "zh": "我很想養狗，但不確定自己準備好承擔那種責任了。",
+   "note": "commitment = 長期的承諾、責任。"
+  },
+  {
+   "en": "Do you mind if we swing by the post office on the way?",
+   "zh": "我們順路去一下郵局好嗎？",
+   "note": "swing by = 順道過去一下、短暫停留。"
+  },
+  {
+   "en": "I've looked everywhere for my keys. Have you seen them?",
+   "zh": "我到處找我的鑰匙都找不到。你有看到嗎？",
+   "note": ""
+  },
+  {
+   "en": "The Wi-Fi keeps dropping. I'm going to restart the router.",
+   "zh": "Wi-Fi 一直斷線。我來重開一下路由器。",
+   "note": "keep + V-ing = 一直、不斷；drop 在這裡指訊號斷掉。"
+  },
+  {
+   "en": "Let's split up so we can cover more ground.",
+   "zh": "我們分頭行動，這樣可以找得更快、範圍更廣。",
+   "note": "split up = 分開行動；cover more ground = 涵蓋更多範圍、進展更多。"
+  },
+  {
+   "en": "No spoilers, but that ending totally caught me off guard.",
+   "zh": "不爆雷，但那個結局完全出乎我意料。",
+   "note": "spoiler = 劇透、爆雷；catch someone off guard = 讓人措手不及、出其不意。"
+  }
+ ],
+ "wisdom": [
+  {
+   "en": "Gratitude is the memory of the heart.",
+   "zh": "感恩，是心的記憶。",
+   "note": "常被歸於法國教育家讓-巴蒂斯特·馬西厄（Jean-Baptiste Massieu），出處有爭議"
+  },
+  {
+   "en": "Winter is an etching, spring a watercolor, summer an oil painting, and autumn a mosaic of them all.",
+   "zh": "冬天是一幅蝕刻版畫，春天是水彩，夏天是油畫，而秋天是它們全部拼成的馬賽克。",
+   "note": "史丹利·霍洛維茲（Stanley Horowitz）"
+  },
+  {
+   "en": "Fill your paper with the breathings of your heart.",
+   "zh": "讓你的紙頁，寫滿心靈的呼吸。",
+   "note": "威廉·華茲華斯（William Wordsworth），書信"
+  },
+  {
+   "en": "A stumble may prevent a fall.",
+   "zh": "小小一絆，或許能讓你免於重重一跌。",
+   "note": "諺語（英國）"
+  },
+  {
+   "en": "The reward of a thing well done is to have done it.",
+   "zh": "把一件事做好的回報，就是你已經把它做好了。",
+   "note": "拉爾夫·沃爾多·愛默生（Ralph Waldo Emerson）"
+  }
+ ]
+}

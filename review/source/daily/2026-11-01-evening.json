@@ -1,0 +1,17 @@
+{
+  "date": "2026-11-01-evening",
+  "conversation": [
+    {"en": "Did you remember to set your clocks back? Daylight saving time ended last night.", "zh": "你記得把時鐘調回來了嗎？夏令時間昨晚結束了。", "note": "set the clocks back = 把時鐘往回調一小時。美國每年十一月第一個週日結束夏令時間，今天正好是！"},
+    {"en": "I got an extra hour of sleep, and I still feel tired.", "zh": "我多睡了一個小時，結果還是覺得好累。", "note": "an extra hour = 多出來的一小時，接著上一句的時間調整話題。"},
+    {"en": "Can you pick up some milk on your way home?", "zh": "你回家的路上可以順便買點牛奶嗎？", "note": "pick up = 順便買／拿；on your way home = 回家途中。家人之間超常用。"},
+    {"en": "I'm meal prepping for the week. Want some leftovers?", "zh": "我在準備這週的便當，要不要吃點剩菜？", "note": "meal prep = 一次備好一週的餐點，美國上班族週日晚上的日常。"},
+    {"en": "Don't stay up too late. You've got work tomorrow.", "zh": "別熬夜太晚喔，你明天還要上班。", "note": "stay up late = 熬夜；You've got = You have 的口語說法。"}
+  ],
+  "wisdom": [
+    {"en": "Each night, when I go to sleep, I die. And the next morning, when I wake up, I am reborn.", "zh": "每晚入睡，我便死去；隔天清晨醒來，我又重生。", "note": "甘地（Mahatma Gandhi）"},
+    {"en": "Write it on your heart that every day is the best day in the year.", "zh": "把這句話寫在心上：每一天都是一年中最好的一天。", "note": "愛默生（Ralph Waldo Emerson）"},
+    {"en": "Finish each day and be done with it. You have done what you could.", "zh": "結束每一天，就讓它過去吧。你已經盡力了。", "note": "愛默生（Ralph Waldo Emerson）"},
+    {"en": "Tomorrow is a new day.", "zh": "明天又是嶄新的一天。", "note": "諺語"},
+    {"en": "Early to bed and early to rise makes a man healthy, wealthy, and wise.", "zh": "早睡早起，使人健康、富有又聰明。", "note": "班傑明・富蘭克林（Benjamin Franklin），《窮理查年鑑》"}
+  ]
+}

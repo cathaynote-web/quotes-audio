@@ -1,0 +1,17 @@
+{
+  "date": "2026-11-05",
+  "conversation": [
+    {"en": "Could you turn it down a notch? I'm trying to focus.", "zh": "可以調小聲一點嗎？我正在專心做事。", "note": "turn it down a notch 是口語「調低一點」；notch 原指刻度，這裡指程度。"},
+    {"en": "I'm craving Thai food. Want to order takeout?", "zh": "我好想吃泰式料理。要不要叫外帶？", "note": "craving 表示「突然超想吃／渴望」；takeout 是美式「外帶」。"},
+    {"en": "I'll swing by around seven if that still works.", "zh": "如果時間還可以，我大概七點左右過來。", "note": "swing by 是口語「順路過來一下」；if that still works 確認對方時間是否仍方便。"},
+    {"en": "Fair enough. I see where you're coming from.", "zh": "說得也有道理。我懂你的意思了。", "note": "Fair enough 表示「好吧／可以理解」；see where you're coming from 是「理解你的立場／想法」。"},
+    {"en": "Don't wait up. I might be home late tonight.", "zh": "別等我了，今晚可能會晚點回家。", "note": "Don't wait up 常用於告訴家人／室友「別熬夜等我」。"}
+  ],
+  "wisdom": [
+    {"en": "The unexamined life is not worth living.", "zh": "未經省察的人生，不值得過。", "note": "蘇格拉底（Socrates）"},
+    {"en": "In the midst of winter, I found there was, within me, an invincible summer.", "zh": "在隆冬之中，我發現自己內心有一個無敵的夏天。", "note": "阿爾貝·卡繆（Albert Camus）"},
+    {"en": "The time is always right to do what is right.", "zh": "做對的事，時機永遠都對。", "note": "馬丁·路德·金（Martin Luther King Jr.）"},
+    {"en": "Nothing ventured, nothing gained.", "zh": "不入虎穴，焉得虎子。", "note": "諺語"},
+    {"en": "Make hay while the sun shines.", "zh": "趁著陽光好，趕緊曬乾草；把握時機。", "note": "諺語"}
+  ]
+}

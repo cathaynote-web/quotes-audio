@@ -1,0 +1,57 @@
+{
+ "date": "2026-11-24",
+ "conversation": [
+  {
+   "en": "Do you take cash, or is it card only?",
+   "zh": "你們收現金，還是只能刷卡？",
+   "note": "card only = 只收信用卡。"
+  },
+  {
+   "en": "Could you point me toward the restroom?",
+   "zh": "可以告訴我洗手間怎麼走嗎？",
+   "note": "point me toward = 幫我指個方向。"
+  },
+  {
+   "en": "That's right up my alley.",
+   "zh": "這正是我的菜。",
+   "note": "right up my alley = 正好是我擅長或喜歡的。"
+  },
+  {
+   "en": "Do you have this in a smaller size?",
+   "zh": "這個有小一號的嗎？",
+   "note": "in a smaller size = 小一號的尺寸。"
+  },
+  {
+   "en": "I'm still on the fence about it.",
+   "zh": "這件事我還在猶豫。",
+   "note": "on the fence = 還拿不定主意。"
+  }
+ ],
+ "wisdom": [
+  {
+   "en": "The real voyage of discovery consists not in seeking new landscapes, but in having new eyes.",
+   "zh": "真正的發現之旅，不在尋找新的風景，而在擁有新的眼光。",
+   "note": "馬塞爾·普魯斯特（Marcel Proust）《追憶似水年華》"
+  },
+  {
+   "en": "Time is the longest distance between two places.",
+   "zh": "時間，是兩地之間最遠的距離。",
+   "note": "田納西·威廉斯（Tennessee Williams）《玻璃動物園》"
+  },
+  {
+   "en": "It is not down in any map; true places never are.",
+   "zh": "這不在任何地圖上；真正的地方從不標出來。",
+   "note": "赫爾曼·梅爾維爾（Herman Melville）《白鯨記》"
+  },
+  {
+   "en": "There is no greater sorrow than to recall happiness in times of misery.",
+   "zh": "最大的悲傷，莫過於在困境中回想幸福。",
+   "note": "但丁《神曲·地獄篇》"
+  },
+  {
+   "en": "Grow old along with me! The best is yet to be.",
+   "zh": "與我一同變老吧！最美好的還在後頭。",
+   "note": "羅伯特·白朗寧（Robert Browning）〈Rabbi Ben Ezra〉"
+  }
+ ]
+}

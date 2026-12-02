@@ -1,0 +1,17 @@
+{
+  "date": "2026-11-11",
+  "conversation": [
+    {"en": "Long time no see! How have you been?", "zh": "好久不見！你最近好嗎？", "note": "Long time no see 是很口語的「好久不見」。"},
+    {"en": "I'm swamped at work this week, but it should calm down soon.", "zh": "我這週工作忙翻了，不過應該很快就會緩下來。", "note": "swamped 是「被工作淹沒、忙翻了」。"},
+    {"en": "Do you want to grab lunch together on Friday?", "zh": "星期五要不要一起吃個午餐？", "note": "grab lunch 是「隨意去吃個飯」，語氣輕鬆。"},
+    {"en": "No worries, take your time. I'm not in a rush.", "zh": "別擔心，慢慢來，我不趕。", "note": "No worries 表示「沒關係、不用擔心」。"},
+    {"en": "That's a bummer. I was really looking forward to it.", "zh": "真掃興，我本來好期待的。", "note": "bummer 指「令人失望的事」，是口語用法。"}
+  ],
+  "wisdom": [
+    {"en": "The journey of a thousand miles begins with a single step.", "zh": "千里之行，始於足下。", "note": "老子《道德經》"},
+    {"en": "Well done is better than well said.", "zh": "做得好勝過說得好。", "note": "富蘭克林（Benjamin Franklin）《窮理查年鑑》"},
+    {"en": "Do not go where the path may lead; go instead where there is no path and leave a trail.", "zh": "不要走向路所通往之處，要走進沒有路的地方，留下足跡。", "note": "常被歸於愛默生（Ralph Waldo Emerson），出處存疑"},
+    {"en": "Fall seven times, stand up eight.", "zh": "跌倒七次，第八次站起來。", "note": "日本諺語"},
+    {"en": "Hope is the thing with feathers that perches in the soul.", "zh": "希望是棲息在靈魂中的、長著羽毛的東西。", "note": "艾蜜莉·狄金生（Emily Dickinson）"}
+  ]
+}

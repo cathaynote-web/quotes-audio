@@ -1,0 +1,17 @@
+{
+  "date": "2026-11-07",
+  "conversation": [
+    {"en": "Rise and shine! Coffee's ready if you want some.", "zh": "起床囉！咖啡好了，想喝就來拿。", "note": "Rise and shine 是叫醒別人時的輕鬆說法，像「該起床了」；Coffee's ready 是「咖啡好了」。"},
+    {"en": "Could I get an avocado toast and an iced Americano?", "zh": "可以給我一份酪梨吐司和一杯冰美式嗎？", "note": "avocado toast 是近年美式早午餐很常見的「酪梨吐司」；iced Americano 是「冰美式」。"},
+    {"en": "There's a new café that just opened. Want to check it out?", "zh": "附近新開了一間咖啡店，要不要去看看？", "note": "check it out 是口語「去看看／試試看」，邀人一起探索新地方很常用。"},
+    {"en": "I slept in for once. It felt amazing.", "zh": "我難得睡到自然醒，感覺超棒。", "note": "sleep in 是「睡過頭／故意晚起」；for once 是「難得一次」。"},
+    {"en": "Don't forget your umbrella. It looks like rain later.", "zh": "別忘了帶傘，看起來等一下會下雨。", "note": "It looks like rain 是「看起來要下雨了」，美式口語預測天氣很自然。"}
+  ],
+  "wisdom": [
+    {"en": "The only true wisdom is in knowing you know nothing.", "zh": "真正的智慧，在於知道自己一無所知。", "note": "蘇格拉底（Socrates）"},
+    {"en": "Be yourself; everyone else is already taken.", "zh": "做你自己就好；別人的位子早就有人坐了。", "note": "奧斯卡·王爾德（Oscar Wilde）"},
+    {"en": "Autumn is a second spring when every leaf is a flower.", "zh": "秋天是第二個春天，每一片葉子都是一朵花。", "note": "阿爾貝·卡繆（Albert Camus）"},
+    {"en": "There is a crack in everything, that's how the light gets in.", "zh": "每樣東西都有裂縫，光就是從那裡進來的。", "note": "萊昂納德·科恩（Leonard Cohen），歌曲《Anthem》"},
+    {"en": "Happiness depends upon ourselves.", "zh": "幸福取決於我們自己。", "note": "亞里斯多德（Aristotle）"}
+  ]
+}

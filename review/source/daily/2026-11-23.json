@@ -1,0 +1,57 @@
+{
+  "date": "2026-11-23",
+  "conversation": [
+    {
+      "en": "I'll loop you in as soon as I hear back.",
+      "zh": "我一有消息就立刻讓你知道。",
+      "note": "loop someone in = 把某人拉進進度、同步給他。"
+    },
+    {
+      "en": "Do you happen to have a charger I could borrow?",
+      "zh": "你剛好有充電器可以借我嗎？",
+      "note": "Do you happen to… 是客氣的詢問方式。"
+    },
+    {
+      "en": "Let's pencil it in for next week.",
+      "zh": "我們先暫定下週吧。",
+      "note": "pencil in = 先暫定，之後可能再改。"
+    },
+    {
+      "en": "Could I get a receipt with that, please?",
+      "zh": "可以順便幫我開收據嗎？",
+      "note": "receipt = 收據。"
+    },
+    {
+      "en": "I'm good either way.",
+      "zh": "兩種都可以，我都行。",
+      "note": "either way = 兩種都行。"
+    }
+  ],
+  "wisdom": [
+    {
+      "en": "Nothing in the world is more flexible and yielding than water.",
+      "zh": "天下沒有比水更柔軟、更能順應的東西了。",
+      "note": "老子《道德經》（英譯）"
+    },
+    {
+      "en": "Be like a tree and let the dead leaves drop.",
+      "zh": "像棵樹一樣，讓枯葉飄落吧。",
+      "note": "常被歸於 Rumi，出處有爭議"
+    },
+    {
+      "en": "The only joy in the world is to begin.",
+      "zh": "世上唯一的快樂，就是開始。",
+      "note": "Cesare Pavese"
+    },
+    {
+      "en": "Happiness often sneaks in through a door you didn't know you left open.",
+      "zh": "幸福常從你不知道自己沒關的門悄悄溜進來。",
+      "note": "常被歸於 John Barrymore，出處有爭議"
+    },
+    {
+      "en": "What we plant in the soil of contemplation, we shall reap in the harvest of action.",
+      "zh": "我們在沉思的土壤裡播種，就會在行動的豐收中收割。",
+      "note": "Meister Eckhart（常見英譯）"
+    }
+  ]
+}

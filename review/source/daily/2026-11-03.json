@@ -1,0 +1,17 @@
+{
+  "date": "2026-11-03",
+  "conversation": [
+    {"en": "How's your Tuesday going so far?", "zh": "你這週二過得怎麼樣？", "note": "so far 是「到目前為止」，問對方今天／這週進度很自然。"},
+    {"en": "Could I get a Caesar salad with grilled chicken, please?", "zh": "可以給我一份加烤雞的凱撒沙拉嗎？", "note": "Caesar salad 是凱撒沙拉；grilled chicken 是「烤雞」，點餐時常加蛋白質。"},
+    {"en": "I need to run something by you real quick.", "zh": "我有件事想很快跟你商量一下。", "note": "run something by someone 是「先跟某人過目／徵求意見」；real quick 是口語「很快地」。"},
+    {"en": "That sounds like a plan. Let's lock it in.", "zh": "聽起來不錯，那就這麼定了。", "note": "sounds like a plan 表示「就這麼辦」；lock it in 是「敲定、確認下來」。"},
+    {"en": "Don't sweat it. We've got plenty of time.", "zh": "別緊張，我們時間很充裕。", "note": "Don't sweat it 等於「別擔心／沒關係」，安慰別人超常用。"}
+  ],
+  "wisdom": [
+    {"en": "The only constant in life is change.", "zh": "人生唯一不變的，就是改變。", "note": "赫拉克利特（Heraclitus）"},
+    {"en": "It is never too late to be what you might have been.", "zh": "成為你本來可以成為的人，永遠不會太晚。", "note": "喬治·艾略特（George Eliot）"},
+    {"en": "We know what we are, but know not what we may be.", "zh": "我們知道自己是什麼，卻不知道自己可能成為什麼。", "note": "威廉·莎士比亞（William Shakespeare）"},
+    {"en": "If you want to go fast, go alone. If you want to go far, go together.", "zh": "想走得快，就一個人走；想走得遠，就一起走。", "note": "非洲諺語"},
+    {"en": "A stitch in time saves nine.", "zh": "及時一針，可省九針。（小問題早處理，免得變大）", "note": "諺語"}
+  ]
+}
