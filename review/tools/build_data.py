@@ -40,9 +40,15 @@ Add a later lesson, then rebuild:
 
        python3 review/tools/build_data.py
 
-5. Commit the updated files under review/data/ and push to main.
-   GitHub Pages serves review/ with no build step. Do not commit the
-   mp3 files at the repo root as part of this; leave them alone.
+   That rewrites review/data and generates any missing Jenny Neural MP3s
+   in review/audio/<hash>.mp3 (en-US-JennyNeural, rate -10%). The same
+   spoken text always uses the same hash, so a later run only calls
+   edge-tts for new lines. review/tools/build_audio.py does the audio
+   step alone.
+
+5. Commit the updated files under review/data/ and review/audio/, and
+   push to main. GitHub Pages serves review/ with no extra build step.
+   Leave the quote MP3s at the repository root alone.
 """
 
 from __future__ import annotations
@@ -53,6 +59,11 @@ import json
 import re
 import sys
 from pathlib import Path
+
+TOOLS = Path(__file__).resolve().parent
+if str(TOOLS) not in sys.path:
+    sys.path.insert(0, str(TOOLS))
+import build_audio  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[2]
 SOURCE = ROOT / "review" / "source"
@@ -574,6 +585,8 @@ def main() -> int:
         "medical": medical,
         "stories": stories,
     }
+    all_rows = [row for rows in grouped.values() for row in rows]
+    audio_map = build_audio.stamp(all_rows)
     OUT.mkdir(parents=True, exist_ok=True)
     categories = []
     for cat_id, label, filename in CATEGORIES:
@@ -585,13 +598,15 @@ def main() -> int:
         )
         summary = summarize(rows)
         categories.append({"id": cat_id, "zh": label, "file": filename, **summary})
-    index = {"categories": categories, "warnings": warnings}
+    index = {"categories": categories, "warnings": warnings, "audio": len(audio_map)}
     (OUT / "index.json").write_text(
         json.dumps(index, ensure_ascii=False, indent=2) + "\n",
         encoding="utf-8",
     )
     for cat in categories:
         print(f"{cat['zh']} ({cat['id']}): {cat['count']} items, {cat['dates']} dates")
+    print(f"unique spoken lines: {len(audio_map)}")
+    failed = build_audio.generate_missing(audio_map)
     if warnings:
         print(f"\n{len(warnings)} note(s):")
         for warning in warnings:
@@ -601,6 +616,9 @@ def main() -> int:
     empty = [row for rows in grouped.values() for row in rows if not row["en"] or not row["zh"]]
     if empty:
         print(f"{len(empty)} items missing English or Chinese", file=sys.stderr)
+        return 1
+    if failed:
+        print(f"{len(failed)} MP3s failed", file=sys.stderr)
         return 1
     return 0
 

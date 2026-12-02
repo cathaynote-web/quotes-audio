@@ -129,23 +129,70 @@ function groupedDates(items) {
   return [...groups.entries()].sort((a, b) => dateKey(b[0]).localeCompare(dateKey(a[0])));
 }
 
+let activeAudio = null;
+
+function stopAudio() {
+  if (activeAudio) {
+    activeAudio.pause();
+    activeAudio.src = "";
+    activeAudio = null;
+  }
+  if (window.speechSynthesis) speechSynthesis.cancel();
+}
+
+function pickVoice() {
+  if (!window.speechSynthesis) return null;
+  const voices = speechSynthesis.getVoices();
+  const english = (voice) => /^en([-_]|$)/i.test(voice.lang || "");
+  const named = (pattern) => voices.find((voice) => english(voice) && pattern.test(voice.name || ""));
+  const samantha = named(/samantha/i);
+  if (samantha) return samantha;
+  const google = named(/google us english/i);
+  if (google) return google;
+  const jenny = named(/jenny|aria/i);
+  if (jenny) return jenny;
+  const female = voices.find(
+    (voice) => /^en-US/i.test(voice.lang || "") && /female|samantha|sara|nancy|michelle|ava|allison/i.test(voice.name || "")
+  );
+  return female || null;
+}
+
 function speak(text) {
   if (!text) return;
   if (!window.speechSynthesis || typeof SpeechSynthesisUtterance !== "function") {
     toast("這台裝置沒有英文朗讀");
     return;
   }
+  const voice = pickVoice();
+  if (!voice) {
+    toast("找不到自然的英文女聲");
+    return;
+  }
   const utter = new SpeechSynthesisUtterance(text);
-  utter.lang = "en-US";
-  utter.rate = 0.85;
-  const voices = speechSynthesis.getVoices();
-  const voice =
-    voices.find((item) => item.lang === "en-US") ||
-    voices.find((item) => item.lang && item.lang.toLowerCase().startsWith("en-us")) ||
-    voices.find((item) => item.lang && item.lang.toLowerCase().startsWith("en"));
-  if (voice) utter.voice = voice;
+  utter.lang = voice.lang || "en-US";
+  utter.rate = 0.9;
+  utter.voice = voice;
   speechSynthesis.cancel();
   speechSynthesis.speak(utter);
+}
+
+function playItem(item) {
+  const text = item.speak || item.en;
+  stopAudio();
+  if (!item.audio) {
+    speak(text);
+    return;
+  }
+  const audio = new Audio(`audio/${item.audio}.mp3`);
+  activeAudio = audio;
+  let fellBack = false;
+  const fallback = () => {
+    if (fellBack || activeAudio !== audio) return;
+    fellBack = true;
+    speak(text);
+  };
+  audio.addEventListener("error", fallback);
+  audio.play().catch(fallback);
 }
 
 function toast(message) {
@@ -163,7 +210,7 @@ function playButton(item) {
     text: "▶",
     onclick: (event) => {
       event.stopPropagation();
-      speak(item.speak || item.en);
+      playItem(item);
     },
   });
 }
@@ -480,6 +527,7 @@ function renderQuiz() {
 }
 
 function render() {
+  stopAudio();
   setTab();
   const parts = route();
   if (!state.ready) {

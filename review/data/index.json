@@ -32,5 +32,6 @@
   "warnings": [
     "build-2026-11-01.py: no SYS_ZH/SYS_EN variables; used the page title (心血管系統 / Cardiovascular System)",
     "build.py: date taken from log.txt (2026-11-02, respiratory) because the script defaults to today"
-  ]
+  ],
+  "audio": 1216
 }

@@ -1,4 +1,4 @@
-const CACHE = "review-shell-v1";
+const CACHE = "review-shell-v2";
 
 self.addEventListener("install", (event) => {
   event.waitUntil(self.skipWaiting());
@@ -17,6 +17,7 @@ self.addEventListener("fetch", (event) => {
   if (request.method !== "GET") return;
   const url = new URL(request.url);
   if (url.origin !== self.location.origin) return;
+  if (url.pathname.includes("/audio/")) return;
   event.respondWith(
     fetch(request)
       .then((response) => {
