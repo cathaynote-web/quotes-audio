@@ -2916,6 +2916,226 @@
       "ord": 4,
       "note": "英國諺語",
       "audio": "dd84785df4459446b2c7"
+    },
+    {
+      "id": "wisdom:2026-12-03:quote:a-kind-heart-is-a-fountain-of-gladness-making-ev",
+      "category": "wisdom",
+      "date": "2026-12-03",
+      "section": "quote",
+      "en": "A kind heart is a fountain of gladness, making everything in its vicinity freshen into smiles.",
+      "zh": "善良的心是喜悅的泉源，讓周遭的一切都綻放出笑容。",
+      "ord": 0,
+      "note": "華盛頓・歐文（Washington Irving）",
+      "audio": "3e5fa5acd5fc8699b48c"
+    },
+    {
+      "id": "wisdom:2026-12-03:quote:rest-is-not-idleness",
+      "category": "wisdom",
+      "date": "2026-12-03",
+      "section": "quote",
+      "en": "Rest is not idleness.",
+      "zh": "休息不是懶惰。",
+      "ord": 1,
+      "note": "約翰・盧伯克（John Lubbock），《The Use of Life》",
+      "audio": "4f8be7a3e8c24700550d"
+    },
+    {
+      "id": "wisdom:2026-12-03:quote:the-eye-of-a-master-will-do-more-work-than-both-",
+      "category": "wisdom",
+      "date": "2026-12-03",
+      "section": "quote",
+      "en": "The eye of a master will do more work than both his hands.",
+      "zh": "主人的一雙眼睛，比他的兩隻手做得更多。",
+      "ord": 2,
+      "note": "班傑明・富蘭克林（Benjamin Franklin），《窮理查年鑑》",
+      "audio": "078a23dd35b6aa14b6e5"
+    },
+    {
+      "id": "wisdom:2026-12-03:quote:what-is-done-in-love-is-done-well",
+      "category": "wisdom",
+      "date": "2026-12-03",
+      "section": "quote",
+      "en": "What is done in love is done well.",
+      "zh": "用愛去做的事，就會做得好。",
+      "ord": 3,
+      "note": "常被歸於梵谷（Vincent van Gogh），出處有爭議",
+      "audio": "b68dc0561459da7afefa"
+    },
+    {
+      "id": "wisdom:2026-12-03:quote:a-merry-heart-doeth-good-like-a-medicine",
+      "category": "wisdom",
+      "date": "2026-12-03",
+      "section": "quote",
+      "en": "A merry heart doeth good like a medicine.",
+      "zh": "喜樂的心乃是良藥。",
+      "ord": 4,
+      "note": "《聖經・箴言》17:22（欽定本）",
+      "audio": "1d2c44029e739c6a0085"
+    },
+    {
+      "id": "wisdom:2026-12-04:quote:winter-solitude-in-a-world-of-one-color-the-soun",
+      "category": "wisdom",
+      "date": "2026-12-04",
+      "section": "quote",
+      "en": "Winter solitude — in a world of one color, the sound of wind.",
+      "zh": "冬日的寂寥——在一片單色的世界裡，只有風聲。",
+      "ord": 0,
+      "note": "松尾芭蕉（Matsuo Bashō）俳句，英譯：Robert Hass",
+      "audio": "b12555d443e2e85f0426"
+    },
+    {
+      "id": "wisdom:2026-12-04:quote:the-mind-is-not-a-vessel-to-be-filled-but-a-fire",
+      "category": "wisdom",
+      "date": "2026-12-04",
+      "section": "quote",
+      "en": "The mind is not a vessel to be filled, but a fire to be kindled.",
+      "zh": "心靈不是等著被填滿的容器，而是等待被點燃的火焰。",
+      "ord": 1,
+      "note": "常被歸於普魯塔克（Plutarch），為其文句的意譯，出處有爭議",
+      "audio": "d052498810f2a0a08815"
+    },
+    {
+      "id": "wisdom:2026-12-04:quote:a-single-conversation-across-the-table-with-a-wi",
+      "category": "wisdom",
+      "date": "2026-12-04",
+      "section": "quote",
+      "en": "A single conversation across the table with a wise man is better than ten years' mere study of books.",
+      "zh": "與智者隔桌一席談，勝過十年埋首書堆。",
+      "ord": 2,
+      "note": "朗費羅（Henry Wadsworth Longfellow），《Hyperion》",
+      "audio": "fdf4bd2ef48890a6af96"
+    },
+    {
+      "id": "wisdom:2026-12-04:quote:vision-without-action-is-a-daydream-action-witho",
+      "category": "wisdom",
+      "date": "2026-12-04",
+      "section": "quote",
+      "en": "Vision without action is a daydream. Action without vision is a nightmare.",
+      "zh": "有願景沒行動，只是白日夢；有行動沒願景，則是一場惡夢。",
+      "ord": 3,
+      "note": "日本諺語",
+      "audio": "0b3ebb36b9ab01792613"
+    },
+    {
+      "id": "wisdom:2026-12-04:quote:he-who-plants-a-garden-plants-happiness",
+      "category": "wisdom",
+      "date": "2026-12-04",
+      "section": "quote",
+      "en": "He who plants a garden plants happiness.",
+      "zh": "種下一座花園的人，也種下了幸福。",
+      "ord": 4,
+      "note": "諺語（常被稱為中國諺語）",
+      "audio": "a6fd6164da4cdd1aab5f"
+    },
+    {
+      "id": "wisdom:2026-12-05:quote:no-snowflake-ever-falls-in-the-wrong-place",
+      "category": "wisdom",
+      "date": "2026-12-05",
+      "section": "quote",
+      "en": "No snowflake ever falls in the wrong place.",
+      "zh": "沒有一片雪花落錯了地方。",
+      "ord": 0,
+      "note": "禪語（佚名）",
+      "audio": "f245709e098780edb464"
+    },
+    {
+      "id": "wisdom:2026-12-05:quote:joy-is-not-in-things-it-is-in-us",
+      "category": "wisdom",
+      "date": "2026-12-05",
+      "section": "quote",
+      "en": "Joy is not in things; it is in us.",
+      "zh": "快樂不在於外物，而在我們心中。",
+      "ord": 1,
+      "note": "常被歸於華格納（Richard Wagner），出處有爭議",
+      "audio": "4c6c3d97a95cb4464d0e"
+    },
+    {
+      "id": "wisdom:2026-12-05:quote:the-north-wind-made-the-vikings",
+      "category": "wisdom",
+      "date": "2026-12-05",
+      "section": "quote",
+      "en": "The north wind made the Vikings.",
+      "zh": "是北風造就了維京人。",
+      "ord": 2,
+      "note": "諺語（斯堪地那維亞）；意指艱困環境鍛鍊出堅強的人",
+      "audio": "b14a89ee8c0883a8af1e"
+    },
+    {
+      "id": "wisdom:2026-12-05:quote:nothing-in-the-world-is-softer-than-water-yet-no",
+      "category": "wisdom",
+      "date": "2026-12-05",
+      "section": "quote",
+      "en": "Nothing in the world is softer than water, yet nothing is better at overcoming the hard and strong.",
+      "zh": "天下莫柔弱於水，而攻堅強者莫之能勝。",
+      "ord": 3,
+      "note": "老子《道德經》第七十八章（英文為意譯）",
+      "audio": "ed0cc665fa694abad584"
+    },
+    {
+      "id": "wisdom:2026-12-05:quote:be-like-the-bird-that-pausing-in-her-flight-awhi",
+      "category": "wisdom",
+      "date": "2026-12-05",
+      "section": "quote",
+      "en": "Be like the bird that, pausing in her flight awhile on boughs too slight, feels them give way beneath her, and yet sings, knowing she has wings.",
+      "zh": "要像那隻鳥兒：飛行途中暫歇在過於纖細的枝頭，感覺枝條在腳下彎垂，卻依然歌唱，因為她知道自己有翅膀。",
+      "ord": 4,
+      "note": "常被歸於雨果（Victor Hugo），出處有爭議",
+      "audio": "d0c2ef804b654c9c26e5"
+    },
+    {
+      "id": "wisdom:2026-12-06:quote:forever-is-composed-of-nows",
+      "category": "wisdom",
+      "date": "2026-12-06",
+      "section": "quote",
+      "en": "Forever is composed of nows.",
+      "zh": "永恆，是由無數個「現在」組成的。",
+      "ord": 0,
+      "note": "艾蜜莉·狄金生（Emily Dickinson）",
+      "audio": "de4e54b1e9fa7b7c308f"
+    },
+    {
+      "id": "wisdom:2026-12-06:quote:what-we-have-done-for-ourselves-alone-dies-with-",
+      "category": "wisdom",
+      "date": "2026-12-06",
+      "section": "quote",
+      "en": "What we have done for ourselves alone dies with us; what we have done for others and the world remains and is immortal.",
+      "zh": "只為自己做的事，會隨我們一同逝去；為他人與世界所做的事，則會留存下來，永垂不朽。",
+      "ord": 1,
+      "note": "艾伯特·派克（Albert Pike）",
+      "audio": "60b7ee6ca803b5c7723e"
+    },
+    {
+      "id": "wisdom:2026-12-06:quote:where-there-are-friends-there-is-wealth",
+      "category": "wisdom",
+      "date": "2026-12-06",
+      "section": "quote",
+      "en": "Where there are friends, there is wealth.",
+      "zh": "有朋友的地方，就有財富。",
+      "ord": 2,
+      "note": "拉丁諺語（Ubi amici, ibi opes）",
+      "audio": "f008052cda51dbb5afd2"
+    },
+    {
+      "id": "wisdom:2026-12-06:quote:when-eating-a-fruit-remember-the-one-who-planted",
+      "category": "wisdom",
+      "date": "2026-12-06",
+      "section": "quote",
+      "en": "When eating a fruit, remember the one who planted the tree.",
+      "zh": "吃果子時，別忘了種樹的人。（飲水思源）",
+      "ord": 3,
+      "note": "越南諺語",
+      "audio": "c0f1993bfd11b0b9e270"
+    },
+    {
+      "id": "wisdom:2026-12-06:quote:deep-rivers-flow-in-silence-shallow-brooks-are-n",
+      "category": "wisdom",
+      "date": "2026-12-06",
+      "section": "quote",
+      "en": "Deep rivers flow in silence; shallow brooks are noisy.",
+      "zh": "深河靜靜流淌，淺溪才會喧嘩。",
+      "ord": 4,
+      "note": "諺語",
+      "audio": "c899eda7d0578e3d392d"
     }
   ]
 }

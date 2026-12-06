@@ -1,0 +1,82 @@
+{
+ "date": "2026-12-05",
+ "conversation": [
+  {
+   "en": "Could we push our meeting to Thursday? Something came up at work.",
+   "zh": "我們的會面可以延到星期四嗎？工作上臨時有事。",
+   "note": "push＝延後；something came up＝臨時有事（不用解釋細節的好用說法）"
+  },
+  {
+   "en": "Is early check-in an option, or should we just leave our bags at the front desk?",
+   "zh": "可以提早入住嗎？還是我們先把行李寄放在櫃台就好？",
+   "note": "Is ... an option?＝可以…嗎？（禮貌詢問有沒有這個選項）"
+  },
+  {
+   "en": "Does this medicine make you drowsy? I have to drive later.",
+   "zh": "這個藥吃了會想睡嗎？我等一下要開車。",
+   "note": "drowsy＝昏昏欲睡（藥品說明常見字）"
+  },
+  {
+   "en": "They're calling for snow tonight, so the roads might be icy tomorrow.",
+   "zh": "氣象預報說今晚會下雪，所以明天路面可能會結冰。",
+   "note": "They're calling for…＝氣象預報說會…（they 指氣象預報）"
+  },
+  {
+   "en": "This recipe says to let the dough rest for an hour. Who has that kind of patience?",
+   "zh": "這食譜說要讓麵糰靜置一小時。誰有那種耐心啊？",
+   "note": "Who has that kind of…?＝反問句，帶點幽默的抱怨"
+  },
+  {
+   "en": "Your new glasses look great on you. Very professional.",
+   "zh": "你的新眼鏡戴起來很好看，很有專業感。",
+   "note": "look great on you＝（衣服、配件）在你身上很好看"
+  },
+  {
+   "en": "I'm going to binge the whole season this weekend. Zero regrets.",
+   "zh": "這個週末我要把整季一口氣追完，絕不後悔。",
+   "note": "binge (watch)＝一口氣狂追（劇）；Zero regrets＝完全不後悔"
+  },
+  {
+   "en": "Who's winning? I haven't checked the score all afternoon.",
+   "zh": "誰贏了？我整個下午都沒看比分。",
+   "note": "Who's winning?＝比賽進行中問戰況的最自然說法"
+  },
+  {
+   "en": "Could you text me the address? I'll just plug it into my GPS.",
+   "zh": "可以把地址傳給我嗎？我直接輸入導航就好。",
+   "note": "plug it into＝輸入到（裝置、系統）裡"
+  },
+  {
+   "en": "Thanks for helping me move last weekend. I owe you one.",
+   "zh": "謝謝你上週末幫我搬家，我欠你一次人情。",
+   "note": "I owe you one＝我欠你一次（人情），下次換我幫你"
+  }
+ ],
+ "wisdom": [
+  {
+   "en": "No snowflake ever falls in the wrong place.",
+   "zh": "沒有一片雪花落錯了地方。",
+   "note": "禪語（佚名）"
+  },
+  {
+   "en": "Joy is not in things; it is in us.",
+   "zh": "快樂不在於外物，而在我們心中。",
+   "note": "常被歸於華格納（Richard Wagner），出處有爭議"
+  },
+  {
+   "en": "The north wind made the Vikings.",
+   "zh": "是北風造就了維京人。",
+   "note": "諺語（斯堪地那維亞）；意指艱困環境鍛鍊出堅強的人"
+  },
+  {
+   "en": "Nothing in the world is softer than water, yet nothing is better at overcoming the hard and strong.",
+   "zh": "天下莫柔弱於水，而攻堅強者莫之能勝。",
+   "note": "老子《道德經》第七十八章（英文為意譯）"
+  },
+  {
+   "en": "Be like the bird that, pausing in her flight awhile on boughs too slight, feels them give way beneath her, and yet sings, knowing she has wings.",
+   "zh": "要像那隻鳥兒：飛行途中暫歇在過於纖細的枝頭，感覺枝條在腳下彎垂，卻依然歌唱，因為她知道自己有翅膀。",
+   "note": "常被歸於雨果（Victor Hugo），出處有爭議"
+  }
+ ]
+}
