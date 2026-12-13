@@ -8474,7 +8474,7 @@
       "en": "Cornea",
       "zh": "角膜",
       "ord": 0,
-      "heading": "第 11 課 · 眼睛（Eye）",
+      "heading": "第 11 課 · 眼睛（Eye） · 上篇",
       "audio": "8a293a580091f6ab6736"
     },
     {
@@ -8485,7 +8485,7 @@
       "en": "Iris",
       "zh": "虹膜",
       "ord": 1,
-      "heading": "第 11 課 · 眼睛（Eye）",
+      "heading": "第 11 課 · 眼睛（Eye） · 上篇",
       "audio": "65003c7a186430e894ca"
     },
     {
@@ -8496,7 +8496,7 @@
       "en": "Pupil",
       "zh": "瞳孔",
       "ord": 2,
-      "heading": "第 11 課 · 眼睛（Eye）",
+      "heading": "第 11 課 · 眼睛（Eye） · 上篇",
       "audio": "7573b5724c5ea8fa3671"
     },
     {
@@ -8507,7 +8507,7 @@
       "en": "Lens",
       "zh": "水晶體",
       "ord": 3,
-      "heading": "第 11 課 · 眼睛（Eye）",
+      "heading": "第 11 課 · 眼睛（Eye） · 上篇",
       "audio": "4317a99a9ceae2936c78"
     },
     {
@@ -8518,7 +8518,7 @@
       "en": "Retina",
       "zh": "視網膜",
       "ord": 4,
-      "heading": "第 11 課 · 眼睛（Eye）",
+      "heading": "第 11 課 · 眼睛（Eye） · 上篇",
       "audio": "f1e3c467f5e93cb5d7bf"
     },
     {
@@ -8529,7 +8529,7 @@
       "en": "Macula",
       "zh": "黃斑部",
       "ord": 5,
-      "heading": "第 11 課 · 眼睛（Eye）",
+      "heading": "第 11 課 · 眼睛（Eye） · 上篇",
       "audio": "a9e7d4d6076e36abe8a4"
     },
     {
@@ -8540,7 +8540,7 @@
       "en": "Optic nerve",
       "zh": "視神經",
       "ord": 6,
-      "heading": "第 11 課 · 眼睛（Eye）",
+      "heading": "第 11 課 · 眼睛（Eye） · 上篇",
       "audio": "2c14959c42f6d35905d5"
     },
     {
@@ -8551,7 +8551,7 @@
       "en": "Vitreous body",
       "zh": "玻璃體",
       "ord": 7,
-      "heading": "第 11 課 · 眼睛（Eye）",
+      "heading": "第 11 課 · 眼睛（Eye） · 上篇",
       "audio": "c65168029c69f170c7f5"
     },
     {
@@ -8563,7 +8563,7 @@
       "zh": "白內障",
       "ord": 8,
       "note": "/ˈkætərækt/\n眼睛裡的水晶體變混濁，看東西霧霧的、怕光、夜間眩光，老化是最常見原因。手術把混濁的水晶體打碎吸出、換上人工水晶體（IOL），效果通常很好。\n字根：cata- 向下、-ract 衝下（希臘文「瀑布、落下的閘門」）",
-      "heading": "第 11 課 · 眼睛（Eye）",
+      "heading": "第 11 課 · 眼睛（Eye） · 上篇",
       "audio": "5ccbd34a34811652e574"
     },
     {
@@ -8575,7 +8575,7 @@
       "zh": "診斷：雙眼老年性白內障；右眼已接受超音波乳化術及人工水晶體植入。",
       "ord": 9,
       "note": "Cataract 白內障",
-      "heading": "第 11 課 · 眼睛（Eye）",
+      "heading": "第 11 課 · 眼睛（Eye） · 上篇",
       "audio": "97f6fc6a0b7208f8384b"
     },
     {
@@ -8587,7 +8587,7 @@
       "zh": "青光眼",
       "ord": 10,
       "note": "/ɡlɔːˈkoʊmə/\n視神經慢慢受損、視野從周邊開始缺損，常和眼壓偏高有關。最常見的是隅角開放型（POAG），初期幾乎沒症狀，需要長期點眼藥水控制眼壓；已失去的視野無法恢復。\n字根：glauc/o 灰藍色、-oma 病狀（這裡不是腫瘤）",
-      "heading": "第 11 課 · 眼睛（Eye）",
+      "heading": "第 11 課 · 眼睛（Eye） · 上篇",
       "audio": "33c111aa5de5e863d2df"
     },
     {
@@ -8599,7 +8599,7 @@
       "zh": "診斷：雙眼原發性隅角開放型青光眼；以眼藥水控制眼壓中。",
       "ord": 11,
       "note": "Glaucoma 青光眼",
-      "heading": "第 11 課 · 眼睛（Eye）",
+      "heading": "第 11 課 · 眼睛（Eye） · 上篇",
       "audio": "09bdc570930c92a7479c"
     },
     {
@@ -8611,7 +8611,7 @@
       "zh": "糖尿病視網膜病變",
       "ord": 12,
       "note": "/ˌdaɪəˈbɛtɪk ˌrɛtɪˈnɑːpəθi/（DR）\n長期血糖高傷害視網膜的小血管，造成出血、滲出。分成非增殖性（NPDR）和增殖性（PDR）；增殖性會長出脆弱的新生血管，可能玻璃體出血或視網膜剝離。合併黃斑部水腫時視力會變差。\n字根：diabet/o 糖尿病、-ic …的、retin/o 視網膜、-pathy 病變",
-      "heading": "第 11 課 · 眼睛（Eye）",
+      "heading": "第 11 課 · 眼睛（Eye） · 上篇",
       "audio": "6bb784edc22b5a1b8f5a"
     },
     {
@@ -8623,7 +8623,7 @@
       "zh": "眼底：雙眼中度非增殖性糖尿病視網膜病變，無黃斑部水腫。",
       "ord": 13,
       "note": "Diabetic retinopathy 糖尿病視網膜病變",
-      "heading": "第 11 課 · 眼睛（Eye）",
+      "heading": "第 11 課 · 眼睛（Eye） · 上篇",
       "audio": "ed1e8da035aae98cda7e"
     },
     {
@@ -8635,7 +8635,7 @@
       "zh": "老年性黃斑部病變",
       "ord": 14,
       "note": "/eɪdʒ rɪˈleɪtɪd ˈmækjələr dɪˌdʒɛnəˈreɪʃən/（AMD）\n視網膜中心負責看清楚的黃斑部老化退化，看東西中間模糊、直線變彎曲。分乾性（較常見、進展慢）和濕性（長出脈絡膜新生血管，需要眼內注射抗 VEGF 藥物）。\n字根：macul/o 斑點、-ar …的、de- 向下、離開、gener/o 產生、-ation 過程",
-      "heading": "第 11 課 · 眼睛（Eye）",
+      "heading": "第 11 課 · 眼睛（Eye） · 上篇",
       "audio": "c86c7eaa855e4c4c9f6f"
     },
     {
@@ -8647,7 +8647,7 @@
       "zh": "印象：左眼新生血管型（濕性）老年性黃斑部病變；建議玻璃體內注射抗血管內皮生長因子藥物。",
       "ord": 15,
       "note": "Age-related macular degeneration 老年性黃斑部病變",
-      "heading": "第 11 課 · 眼睛（Eye）",
+      "heading": "第 11 課 · 眼睛（Eye） · 上篇",
       "audio": "be66ab5e3fa819be28ef"
     },
     {
@@ -8659,7 +8659,7 @@
       "zh": "高度近視",
       "ord": 16,
       "note": "/haɪ maɪˈoʊpiə/\n近視度數很深，通常指 600 度以上（-6.00 D；也有定義用 500 度）。眼軸被拉長、視網膜變薄，比較容易發生視網膜裂孔或剝離、近視性黃斑部病變和青光眼。台灣很常見。\n字根：my/o 閉眼、瞇眼（希臘文 myein）、-opia 視力的狀況",
-      "heading": "第 11 課 · 眼睛（Eye）",
+      "heading": "第 11 課 · 眼睛（Eye） · 上篇",
       "audio": "3b8e32dd0693ea002249"
     },
     {
@@ -8671,7 +8671,7 @@
       "zh": "評估：雙眼高度近視（-8.00 D，即約 800 度），伴近視性眼底變化。",
       "ord": 17,
       "note": "High myopia 高度近視",
-      "heading": "第 11 課 · 眼睛（Eye）",
+      "heading": "第 11 課 · 眼睛（Eye） · 上篇",
       "audio": "c48c4dc75e2150dc0fcb"
     },
     {
@@ -8683,7 +8683,7 @@
       "zh": "視網膜剝離",
       "ord": 18,
       "note": "/ˈrɛtɪnəl dɪˈtætʃmənt/（RD）\n視網膜從眼球後壁掀起來。常先出現飛蚊突然變多、閃光，接著像有窗簾遮住一部分視野。這是眼科急症，要儘快雷射或手術；高度近視的人風險較高。\n字根：retin/o 視網膜、-al …的、de- 分開、tach 附著、-ment 狀態",
-      "heading": "第 11 課 · 眼睛（Eye）",
+      "heading": "第 11 課 · 眼睛（Eye） · 上篇",
       "audio": "b855388d457e8f39b74c"
     },
     {
@@ -8695,7 +8695,7 @@
       "zh": "診斷：右眼視網膜剝離，黃斑部未剝離；已接受玻璃體切除術及氣體填塞。",
       "ord": 19,
       "note": "Retinal detachment 視網膜剝離",
-      "heading": "第 11 課 · 眼睛（Eye）",
+      "heading": "第 11 課 · 眼睛（Eye） · 上篇",
       "audio": "382c7f99a66e69506a51"
     },
     {
@@ -8707,7 +8707,7 @@
       "zh": "眼內壓（眼壓）",
       "ord": 20,
       "note": "/ˌɪntrəˈɑːkjələr ˈprɛʃər/\n字根：intra- 在…裡面、ocul/o 眼睛、-ar …的",
-      "heading": "第 11 課 · 眼睛（Eye）",
+      "heading": "第 11 課 · 眼睛（Eye） · 上篇",
       "audio": "0604acf14c3dabed42ee"
     },
     {
@@ -8719,7 +8719,7 @@
       "zh": "眼壓：右眼 24 mmHg，左眼 23 mmHg（正常約 10–21 mmHg）。",
       "ord": 21,
       "note": "Intraocular pressure (IOP) 眼內壓（眼壓）",
-      "heading": "第 11 課 · 眼睛（Eye）",
+      "heading": "第 11 課 · 眼睛（Eye） · 上篇",
       "audio": "4fad3bf332ecb34e6628"
     },
     {
@@ -8731,7 +8731,7 @@
       "zh": "杯盤比（視神經盤中央凹陷的比例）",
       "ord": 22,
       "note": "/kʌp tə dɪsk ˈreɪʃioʊ/\n字根：cup 杯（中央凹陷）、disc 盤（視神經盤）、ratio 比例",
-      "heading": "第 11 課 · 眼睛（Eye）",
+      "heading": "第 11 課 · 眼睛（Eye） · 上篇",
       "audio": "583974fa79f55169221d"
     },
     {
@@ -8743,7 +8743,7 @@
       "zh": "眼底：杯盤比右眼 0.7、左眼 0.4；右眼疑似青光眼。",
       "ord": 23,
       "note": "Cup-to-disc ratio (C/D ratio) 杯盤比（視神經盤中央凹陷的比例）",
-      "heading": "第 11 課 · 眼睛（Eye）",
+      "heading": "第 11 課 · 眼睛（Eye） · 上篇",
       "audio": "3f0fab346b3847492c37"
     },
     {
@@ -8756,7 +8756,7 @@
       "ord": 24,
       "note": "/oʊ diː / oʊ ɛs / oʊ juː/\n字根：OD = oculus dexter 右眼、OS = oculus sinister 左眼、OU = oculus uterque 雙眼",
       "speak": "O D, O S, O U",
-      "heading": "第 11 課 · 眼睛（Eye）",
+      "heading": "第 11 課 · 眼睛（Eye） · 上篇",
       "audio": "da45ef3580467a564caf"
     },
     {
@@ -8768,7 +8768,7 @@
       "zh": "水晶體：雙眼核性白內障，左眼較濃。",
       "ord": 25,
       "note": "OD / OS / OU 右眼／左眼／雙眼（拉丁文縮寫）",
-      "heading": "第 11 課 · 眼睛（Eye）",
+      "heading": "第 11 課 · 眼睛（Eye） · 上篇",
       "audio": "ac668335fca96b10046d"
     },
     {
@@ -8781,7 +8781,7 @@
       "ord": 26,
       "note": "例：catabolism 分解代謝",
       "speak": "catta",
-      "heading": "第 11 課 · 眼睛（Eye）",
+      "heading": "第 11 課 · 眼睛（Eye） · 上篇",
       "audio": "b240bc809fabb3faa7c2"
     },
     {
@@ -8793,7 +8793,7 @@
       "zh": "分解代謝",
       "ord": 27,
       "note": "字根 cata- 向下",
-      "heading": "第 11 課 · 眼睛（Eye）",
+      "heading": "第 11 課 · 眼睛（Eye） · 上篇",
       "audio": "9ec254bf3d043fbfb9f6"
     },
     {
@@ -8806,7 +8806,7 @@
       "ord": 28,
       "note": "例：retinoblastoma 視網膜母細胞瘤",
       "speak": "retino",
-      "heading": "第 11 課 · 眼睛（Eye）",
+      "heading": "第 11 課 · 眼睛（Eye） · 上篇",
       "audio": "9049942977357eae7e78"
     },
     {
@@ -8818,7 +8818,7 @@
       "zh": "視網膜母細胞瘤",
       "ord": 29,
       "note": "字根 retin/o 視網膜",
-      "heading": "第 11 課 · 眼睛（Eye）",
+      "heading": "第 11 課 · 眼睛（Eye） · 上篇",
       "audio": "37aeb878cb47a7866d12"
     },
     {
@@ -8831,7 +8831,7 @@
       "ord": 30,
       "note": "例：neuropathy 神經病變",
       "speak": "pathee",
-      "heading": "第 11 課 · 眼睛（Eye）",
+      "heading": "第 11 課 · 眼睛（Eye） · 上篇",
       "audio": "d2fb0c991084bbba2c65"
     },
     {
@@ -8843,7 +8843,7 @@
       "zh": "神經病變",
       "ord": 31,
       "note": "字根 -pathy 病變",
-      "heading": "第 11 課 · 眼睛（Eye）",
+      "heading": "第 11 課 · 眼睛（Eye） · 上篇",
       "audio": "a96f33551f9de39af1ba"
     },
     {
@@ -8856,7 +8856,7 @@
       "ord": 32,
       "note": "例：macule 斑疹（平的斑點）",
       "speak": "mackyoolo",
-      "heading": "第 11 課 · 眼睛（Eye）",
+      "heading": "第 11 課 · 眼睛（Eye） · 上篇",
       "audio": "b26c161318177db72300"
     },
     {
@@ -8868,7 +8868,7 @@
       "zh": "斑疹（平的斑點）",
       "ord": 33,
       "note": "字根 macul/o 斑點",
-      "heading": "第 11 課 · 眼睛（Eye）",
+      "heading": "第 11 課 · 眼睛（Eye） · 上篇",
       "audio": "cddad2cb099bbf8006dd"
     },
     {
@@ -8881,7 +8881,7 @@
       "ord": 34,
       "note": "例：dehydration 脫水",
       "speak": "dee",
-      "heading": "第 11 課 · 眼睛（Eye）",
+      "heading": "第 11 課 · 眼睛（Eye） · 上篇",
       "audio": "e7834034bd059ecf00b0"
     },
     {
@@ -8893,7 +8893,7 @@
       "zh": "脫水",
       "ord": 35,
       "note": "字根 de- 向下、離開、分開",
-      "heading": "第 11 課 · 眼睛（Eye）",
+      "heading": "第 11 課 · 眼睛（Eye） · 上篇",
       "audio": "9f91500a3e3c3a2161f6"
     },
     {
@@ -8906,7 +8906,7 @@
       "ord": 36,
       "note": "例：regenerate 再生",
       "speak": "jenero",
-      "heading": "第 11 課 · 眼睛（Eye）",
+      "heading": "第 11 課 · 眼睛（Eye） · 上篇",
       "audio": "eb9cb7c744ddbe77d8cf"
     },
     {
@@ -8918,7 +8918,7 @@
       "zh": "再生",
       "ord": 37,
       "note": "字根 gener/o 產生",
-      "heading": "第 11 課 · 眼睛（Eye）",
+      "heading": "第 11 課 · 眼睛（Eye） · 上篇",
       "audio": "459ba967bb5a71d628aa"
     },
     {
@@ -8931,7 +8931,7 @@
       "ord": 38,
       "note": "例：hyperopia 遠視",
       "speak": "oh pee uh",
-      "heading": "第 11 課 · 眼睛（Eye）",
+      "heading": "第 11 課 · 眼睛（Eye） · 上篇",
       "audio": "2efde63fb5457cfe0304"
     },
     {
@@ -8943,7 +8943,7 @@
       "zh": "遠視",
       "ord": 39,
       "note": "字根 -opia 視力的狀況",
-      "heading": "第 11 課 · 眼睛（Eye）",
+      "heading": "第 11 課 · 眼睛（Eye） · 上篇",
       "audio": "62a1213518271865a473"
     },
     {
@@ -8956,7 +8956,7 @@
       "ord": 40,
       "note": "例：intravenous 靜脈內的",
       "speak": "intra",
-      "heading": "第 11 課 · 眼睛（Eye）",
+      "heading": "第 11 課 · 眼睛（Eye） · 上篇",
       "audio": "f1b6e4559f919732a665"
     },
     {
@@ -8968,7 +8968,7 @@
       "zh": "靜脈內的",
       "ord": 41,
       "note": "字根 intra- 在…裡面",
-      "heading": "第 11 課 · 眼睛（Eye）",
+      "heading": "第 11 課 · 眼睛（Eye） · 上篇",
       "audio": "428b9bd04a560a241ec2"
     },
     {
@@ -8981,7 +8981,7 @@
       "ord": 42,
       "note": "例：ocular 眼睛的",
       "speak": "ockyoolo",
-      "heading": "第 11 課 · 眼睛（Eye）",
+      "heading": "第 11 課 · 眼睛（Eye） · 上篇",
       "audio": "7d2a22011714abe32910"
     },
     {
@@ -8993,7 +8993,7 @@
       "zh": "眼睛的",
       "ord": 43,
       "note": "字根 ocul/o 眼睛",
-      "heading": "第 11 課 · 眼睛（Eye）",
+      "heading": "第 11 課 · 眼睛（Eye） · 上篇",
       "audio": "f354b08c8de9e3543c30"
     },
     {
@@ -9006,7 +9006,7 @@
       "ord": 44,
       "note": "例：visual 視覺的",
       "speak": "al",
-      "heading": "第 11 課 · 眼睛（Eye）",
+      "heading": "第 11 課 · 眼睛（Eye） · 上篇",
       "audio": "63518250301558366648"
     },
     {
@@ -9018,8 +9018,1125 @@
       "zh": "視覺的",
       "ord": 45,
       "note": "字根 -al …的",
-      "heading": "第 11 課 · 眼睛（Eye）",
+      "heading": "第 11 課 · 眼睛（Eye） · 上篇",
       "audio": "a5961f3f5ac8a594d1c0"
+    },
+    {
+      "id": "medical:2026-12-08:anatomy:optic-disc",
+      "category": "medical",
+      "date": "2026-12-08",
+      "section": "anatomy",
+      "en": "Optic disc",
+      "zh": "視神經盤",
+      "ord": 0,
+      "heading": "第 11 課 · 眼睛（Eye） · 下篇",
+      "audio": "6f6b788e73300452da95"
+    },
+    {
+      "id": "medical:2026-12-08:anatomy:optic-cup",
+      "category": "medical",
+      "date": "2026-12-08",
+      "section": "anatomy",
+      "en": "Optic cup",
+      "zh": "視杯",
+      "ord": 1,
+      "heading": "第 11 課 · 眼睛（Eye） · 下篇",
+      "audio": "8b877feb9fd8e6cdb3b4"
+    },
+    {
+      "id": "medical:2026-12-08:anatomy:neuroretinal-rim",
+      "category": "medical",
+      "date": "2026-12-08",
+      "section": "anatomy",
+      "en": "Neuroretinal rim",
+      "zh": "神經視網膜邊緣",
+      "ord": 2,
+      "heading": "第 11 課 · 眼睛（Eye） · 下篇",
+      "audio": "ad0fce5130e5b9dd6d5a"
+    },
+    {
+      "id": "medical:2026-12-08:anatomy:fovea",
+      "category": "medical",
+      "date": "2026-12-08",
+      "section": "anatomy",
+      "en": "Fovea",
+      "zh": "中央小凹",
+      "ord": 3,
+      "heading": "第 11 課 · 眼睛（Eye） · 下篇",
+      "audio": "c964f3b4efb7e1e6df9f"
+    },
+    {
+      "id": "medical:2026-12-08:anatomy:retinal-artery",
+      "category": "medical",
+      "date": "2026-12-08",
+      "section": "anatomy",
+      "en": "Retinal artery",
+      "zh": "視網膜動脈",
+      "ord": 4,
+      "heading": "第 11 課 · 眼睛（Eye） · 下篇",
+      "audio": "b1391cfd5ca654a1c5ca"
+    },
+    {
+      "id": "medical:2026-12-08:anatomy:retinal-vein",
+      "category": "medical",
+      "date": "2026-12-08",
+      "section": "anatomy",
+      "en": "Retinal vein",
+      "zh": "視網膜靜脈",
+      "ord": 5,
+      "heading": "第 11 課 · 眼睛（Eye） · 下篇",
+      "audio": "d8d5c6d6344b6de54505"
+    },
+    {
+      "id": "medical:2026-12-08:anatomy:arteriovenous-crossing",
+      "category": "medical",
+      "date": "2026-12-08",
+      "section": "anatomy",
+      "en": "Arteriovenous crossing",
+      "zh": "動靜脈交叉",
+      "ord": 6,
+      "heading": "第 11 課 · 眼睛（Eye） · 下篇",
+      "audio": "a1436058810fd86e0e85"
+    },
+    {
+      "id": "medical:2026-12-08:anatomy:peripheral-retina",
+      "category": "medical",
+      "date": "2026-12-08",
+      "section": "anatomy",
+      "en": "Peripheral retina",
+      "zh": "周邊視網膜",
+      "ord": 7,
+      "heading": "第 11 課 · 眼睛（Eye） · 下篇",
+      "audio": "d0f7656a5333403ab886"
+    },
+    {
+      "id": "medical:2026-12-08:term:dry-eye-disease",
+      "category": "medical",
+      "date": "2026-12-08",
+      "section": "term",
+      "en": "Dry eye disease",
+      "zh": "乾眼症",
+      "ord": 8,
+      "note": "/draɪ aɪ dɪˈziːz/（DED）\n淚液分泌不夠或蒸發太快，眼睛乾澀、有異物感、怕光、容易累。長時間看螢幕、戴隱形眼鏡、更年期、乾燥症（Sjögren 症候群）都常見，多用人工淚液改善。\n字根：dry 乾、eye 眼、dis- 不、ease 舒適、自在",
+      "heading": "第 11 課 · 眼睛（Eye） · 下篇",
+      "audio": "1491dd6a9badc3600fef"
+    },
+    {
+      "id": "medical:2026-12-08:sentence:assessment-dry-eye-disease-ou-schirmer-test-4-mm",
+      "category": "medical",
+      "date": "2026-12-08",
+      "section": "sentence",
+      "en": "Assessment: Dry eye disease OU; Schirmer test 4 mm/5 min. Artificial tears prescribed.",
+      "zh": "評估：雙眼乾眼症；淚液分泌試驗 5 分鐘 4 毫米。開立人工淚液。",
+      "ord": 9,
+      "note": "Dry eye disease 乾眼症",
+      "heading": "第 11 課 · 眼睛（Eye） · 下篇",
+      "audio": "dcc57e5ba7bc5364effe"
+    },
+    {
+      "id": "medical:2026-12-08:term:pterygium",
+      "category": "medical",
+      "date": "2026-12-08",
+      "section": "term",
+      "en": "Pterygium",
+      "zh": "翼狀胬肉",
+      "ord": 10,
+      "note": "/təˈrɪdʒiəm/\n眼白上的結膜組織增生，像一片三角形的翅膀慢慢長進黑眼珠（角膜），多在靠鼻子那側；和長期紫外線、風沙有關。長到瞳孔附近會影響視力，可以手術切除，但有機會復發。注意：字首的 p 不發音。\n字根：pteryg/o 翅膀、-ium 構造、組織",
+      "heading": "第 11 課 · 眼睛（Eye） · 下篇",
+      "audio": "e4fe3e5a77c19d4788a8"
+    },
+    {
+      "id": "medical:2026-12-08:sentence:diagnosis-nasal-pterygium-right-eye-s-p-excision",
+      "category": "medical",
+      "date": "2026-12-08",
+      "section": "sentence",
+      "en": "Diagnosis: Nasal pterygium, right eye; s/p excision with conjunctival autograft.",
+      "zh": "診斷：右眼鼻側翼狀胬肉；已接受切除及自體結膜移植。",
+      "ord": 11,
+      "note": "Pterygium 翼狀胬肉",
+      "heading": "第 11 課 · 眼睛（Eye） · 下篇",
+      "audio": "a4f9bf780dfd2f03d864"
+    },
+    {
+      "id": "medical:2026-12-08:term:retinal-vein-occlusion",
+      "category": "medical",
+      "date": "2026-12-08",
+      "section": "term",
+      "en": "Retinal vein occlusion",
+      "zh": "視網膜靜脈阻塞",
+      "ord": 12,
+      "note": "/ˈrɛtɪnəl veɪn əˈkluːʒən/（RVO）\n視網膜的靜脈被血栓堵住，血流不出去，造成出血和黃斑部水腫、視力變差。分支型（BRVO）常發生在動靜脈交叉處，中央型（CRVO）堵在視神經盤附近。高血壓、糖尿病、高血脂是主要危險因子，常用眼內注射抗 VEGF 藥物治療。\n字根：retin/o 視網膜、-al …的、oc- 對著、阻擋、clus 關閉、-ion 狀態",
+      "heading": "第 11 課 · 眼睛（Eye） · 下篇",
+      "audio": "e62350fea7ebf74e39ee"
+    },
+    {
+      "id": "medical:2026-12-08:sentence:impression-branch-retinal-vein-occlusion-brvo-le",
+      "category": "medical",
+      "date": "2026-12-08",
+      "section": "sentence",
+      "en": "Impression: Branch retinal vein occlusion (BRVO), left eye, with macular edema.",
+      "zh": "印象：左眼分支視網膜靜脈阻塞，合併黃斑部水腫。",
+      "ord": 13,
+      "note": "Retinal vein occlusion 視網膜靜脈阻塞",
+      "heading": "第 11 課 · 眼睛（Eye） · 下篇",
+      "audio": "802205ed32de296dcdf6"
+    },
+    {
+      "id": "medical:2026-12-08:term:uveitis",
+      "category": "medical",
+      "date": "2026-12-08",
+      "section": "term",
+      "en": "Uveitis",
+      "zh": "葡萄膜炎",
+      "ord": 14,
+      "note": "/ˌjuːviˈaɪtɪs/\n眼球中間那層「葡萄膜」（虹膜、睫狀體、脈絡膜）發炎，常見眼紅、痛、怕光、視力模糊。前葡萄膜炎最常見，和僵直性脊椎炎（HLA-B27）等自體免疫疾病有關，用類固醇眼藥治療，容易復發。\n字根：uve/o 葡萄膜（像葡萄皮的眼球中層）、-itis 發炎",
+      "heading": "第 11 課 · 眼睛（Eye） · 下篇",
+      "audio": "39daf2f3573ad0555460"
+    },
+    {
+      "id": "medical:2026-12-08:sentence:diagnosis-acute-anterior-uveitis-right-eye-hla-b",
+      "category": "medical",
+      "date": "2026-12-08",
+      "section": "sentence",
+      "en": "Diagnosis: Acute anterior uveitis, right eye; HLA-B27 positive.",
+      "zh": "診斷：右眼急性前葡萄膜炎；HLA-B27 陽性。",
+      "ord": 15,
+      "note": "Uveitis 葡萄膜炎",
+      "heading": "第 11 課 · 眼睛（Eye） · 下篇",
+      "audio": "41a0d4fe564a1973d8c9"
+    },
+    {
+      "id": "medical:2026-12-08:term:amblyopia",
+      "category": "medical",
+      "date": "2026-12-08",
+      "section": "term",
+      "en": "Amblyopia",
+      "zh": "弱視",
+      "ord": 16,
+      "note": "/ˌæmbliˈoʊpiə/\n小時候視覺發育期，一眼（或雙眼）一直看不清楚（例如斜視、兩眼度數差很多），大腦沒學會用這隻眼睛看，所以就算戴上眼鏡，矯正後視力還是不好。越早治療（配鏡、遮蓋好眼）效果越好，最好在學齡前後就開始。\n字根：ambly/o 遲鈍、模糊、-opia 視力的狀況",
+      "heading": "第 11 課 · 眼睛（Eye） · 下篇",
+      "audio": "329a1faee03253425d6a"
+    },
+    {
+      "id": "medical:2026-12-08:sentence:assessment-anisometropic-amblyopia-left-eye-bcva",
+      "category": "medical",
+      "date": "2026-12-08",
+      "section": "sentence",
+      "en": "Assessment: Anisometropic amblyopia, left eye; BCVA 0.4. Patching therapy started.",
+      "zh": "評估：左眼不等視性弱視；最佳矯正視力 0.4。開始遮眼治療。",
+      "ord": 17,
+      "note": "Amblyopia 弱視",
+      "heading": "第 11 課 · 眼睛（Eye） · 下篇",
+      "audio": "7a02c73aedc5eafb585b"
+    },
+    {
+      "id": "medical:2026-12-08:term:posterior-vitreous-detachment",
+      "category": "medical",
+      "date": "2026-12-08",
+      "section": "term",
+      "en": "Posterior vitreous detachment",
+      "zh": "後玻璃體剝離（飛蚊症常見原因）",
+      "ord": 18,
+      "note": "/pɑːˈstɪriər ˈvɪtriəs dɪˈtætʃmənt/（PVD）\n年紀漸長，眼球裡果凍狀的玻璃體變稀、從視網膜表面分開，會突然覺得飛蚊變多或看到閃光。大多是良性老化，高度近視的人會比較早發生；但需要散瞳檢查，排除拉出視網膜裂孔。\n字根：poster/o 後面、-ior 較…的、vitre/o 玻璃、-ous …的、de- 分開、tach 附著、-ment 狀態",
+      "heading": "第 11 課 · 眼睛（Eye） · 下篇",
+      "audio": "c0e8411ba9f59d5c6eaf"
+    },
+    {
+      "id": "medical:2026-12-08:sentence:fundus-posterior-vitreous-detachment-od-no-retin",
+      "category": "medical",
+      "date": "2026-12-08",
+      "section": "sentence",
+      "en": "Fundus: Posterior vitreous detachment OD; no retinal tear or detachment.",
+      "zh": "眼底：右眼後玻璃體剝離；無視網膜裂孔或剝離。",
+      "ord": 19,
+      "note": "Posterior vitreous detachment 後玻璃體剝離（飛蚊症常見原因）",
+      "heading": "第 11 課 · 眼睛（Eye） · 下篇",
+      "audio": "67c557f0e7931305b313"
+    },
+    {
+      "id": "medical:2026-12-08:report:best-corrected-visual-acuity-bcva",
+      "category": "medical",
+      "date": "2026-12-08",
+      "section": "report",
+      "en": "Best-corrected visual acuity (BCVA)",
+      "zh": "最佳矯正視力",
+      "ord": 20,
+      "note": "/bɛst kəˈrɛktɪd ˈvɪʒuəl əˈkjuːəti/\n字根：cor- 完全、rect 直、正、vis/u 看、-al …的、acu 尖銳、清楚、-ity 程度",
+      "heading": "第 11 課 · 眼睛（Eye） · 下篇",
+      "audio": "54bd5254aefc3347562e"
+    },
+    {
+      "id": "medical:2026-12-08:sentence:bcva-1-0-od-0-6-os-decimal",
+      "category": "medical",
+      "date": "2026-12-08",
+      "section": "sentence",
+      "en": "BCVA: 1.0 OD, 0.6 OS (decimal).",
+      "zh": "最佳矯正視力：右眼 1.0，左眼 0.6（小數視力）。",
+      "ord": 21,
+      "note": "Best-corrected visual acuity (BCVA) 最佳矯正視力",
+      "heading": "第 11 課 · 眼睛（Eye） · 下篇",
+      "audio": "34bda5edeb3f6d749592"
+    },
+    {
+      "id": "medical:2026-12-08:report:optical-coherence-tomography-oct",
+      "category": "medical",
+      "date": "2026-12-08",
+      "section": "report",
+      "en": "Optical coherence tomography (OCT)",
+      "zh": "光學同調斷層掃描",
+      "ord": 22,
+      "note": "/ˈɑːptɪkəl koʊˈhɪrəns toʊˈmɑːɡrəfi/\n字根：opt/o 視覺、光、co- 一起、her 黏著、-ence 性質、tom/o 切面、-graphy 記錄、攝影",
+      "heading": "第 11 課 · 眼睛（Eye） · 下篇",
+      "audio": "338412fce7d2cf4cd9f6"
+    },
+    {
+      "id": "medical:2026-12-08:sentence:oct-cystoid-macular-edema-left-eye-central-macul",
+      "category": "medical",
+      "date": "2026-12-08",
+      "section": "sentence",
+      "en": "OCT: Cystoid macular edema, left eye; central macular thickness 420 μm.",
+      "zh": "光學同調斷層掃描：左眼囊狀黃斑部水腫；黃斑部中心厚度 420 微米。",
+      "ord": 23,
+      "note": "Optical coherence tomography (OCT) 光學同調斷層掃描",
+      "heading": "第 11 課 · 眼睛（Eye） · 下篇",
+      "audio": "ce45555d42f47bd8da7d"
+    },
+    {
+      "id": "medical:2026-12-08:report:drusen",
+      "category": "medical",
+      "date": "2026-12-08",
+      "section": "report",
+      "en": "Drusen",
+      "zh": "隱結（玻璃膜疣）",
+      "ord": 24,
+      "note": "/ˈdruːzən/\n字根：Druse 晶洞、小結石（德文）、-n 複數",
+      "heading": "第 11 課 · 眼睛（Eye） · 下篇",
+      "audio": "8d67155b5a65f4c51fa2"
+    },
+    {
+      "id": "medical:2026-12-08:sentence:fundus-multiple-soft-drusen-at-the-macula-ou-con",
+      "category": "medical",
+      "date": "2026-12-08",
+      "section": "sentence",
+      "en": "Fundus: Multiple soft drusen at the macula OU, consistent with early dry AMD.",
+      "zh": "眼底：雙眼黃斑部多顆軟性隱結，符合早期乾性老年性黃斑部病變。",
+      "ord": 25,
+      "note": "Drusen 隱結（玻璃膜疣）",
+      "heading": "第 11 課 · 眼睛（Eye） · 下篇",
+      "audio": "5ea6740bc9a65c139bf7"
+    },
+    {
+      "id": "medical:2026-12-08:root:pteryg-o",
+      "category": "medical",
+      "date": "2026-12-08",
+      "section": "root",
+      "en": "pteryg/o",
+      "zh": "翅膀",
+      "ord": 26,
+      "note": "例：pterygoid process （顱骨）翼突",
+      "speak": "terigo",
+      "heading": "第 11 課 · 眼睛（Eye） · 下篇",
+      "audio": "cbf7d3860c06b53352ca"
+    },
+    {
+      "id": "medical:2026-12-08:sentence:pterygoid-process",
+      "category": "medical",
+      "date": "2026-12-08",
+      "section": "sentence",
+      "en": "pterygoid process",
+      "zh": "（顱骨）翼突",
+      "ord": 27,
+      "note": "字根 pteryg/o 翅膀",
+      "heading": "第 11 課 · 眼睛（Eye） · 下篇",
+      "audio": "1ff20b0b4d824035b72d"
+    },
+    {
+      "id": "medical:2026-12-08:root:uve-o",
+      "category": "medical",
+      "date": "2026-12-08",
+      "section": "root",
+      "en": "uve/o",
+      "zh": "葡萄膜",
+      "ord": 28,
+      "note": "例：uveal melanoma 葡萄膜黑色素瘤",
+      "speak": "uveo",
+      "heading": "第 11 課 · 眼睛（Eye） · 下篇",
+      "audio": "7a7211996cc243200989"
+    },
+    {
+      "id": "medical:2026-12-08:sentence:uveal-melanoma",
+      "category": "medical",
+      "date": "2026-12-08",
+      "section": "sentence",
+      "en": "uveal melanoma",
+      "zh": "葡萄膜黑色素瘤",
+      "ord": 29,
+      "note": "字根 uve/o 葡萄膜",
+      "heading": "第 11 課 · 眼睛（Eye） · 下篇",
+      "audio": "ede99943920dbffceafe"
+    },
+    {
+      "id": "medical:2026-12-08:root:ambly-o",
+      "category": "medical",
+      "date": "2026-12-08",
+      "section": "root",
+      "en": "ambly/o",
+      "zh": "遲鈍、模糊",
+      "ord": 30,
+      "note": "例：amblyopic eye 弱視眼",
+      "speak": "amblyo",
+      "heading": "第 11 課 · 眼睛（Eye） · 下篇",
+      "audio": "0ed5ea3516864fe98749"
+    },
+    {
+      "id": "medical:2026-12-08:sentence:amblyopic-eye",
+      "category": "medical",
+      "date": "2026-12-08",
+      "section": "sentence",
+      "en": "amblyopic eye",
+      "zh": "弱視眼",
+      "ord": 31,
+      "note": "字根 ambly/o 遲鈍、模糊",
+      "heading": "第 11 課 · 眼睛（Eye） · 下篇",
+      "audio": "31729c092eb1e6c97bcd"
+    },
+    {
+      "id": "medical:2026-12-08:root:opia",
+      "category": "medical",
+      "date": "2026-12-08",
+      "section": "root",
+      "en": "-opia",
+      "zh": "視力的狀況",
+      "ord": 32,
+      "note": "例：hyperopia 遠視",
+      "speak": "opia",
+      "heading": "第 11 課 · 眼睛（Eye） · 下篇",
+      "audio": "2c82de23d53b95eb095b"
+    },
+    {
+      "id": "medical:2026-12-08:sentence:hyperopia",
+      "category": "medical",
+      "date": "2026-12-08",
+      "section": "sentence",
+      "en": "hyperopia",
+      "zh": "遠視",
+      "ord": 33,
+      "note": "字根 -opia 視力的狀況",
+      "heading": "第 11 課 · 眼睛（Eye） · 下篇",
+      "audio": "62a1213518271865a473"
+    },
+    {
+      "id": "medical:2026-12-08:root:poster-o",
+      "category": "medical",
+      "date": "2026-12-08",
+      "section": "root",
+      "en": "poster/o",
+      "zh": "後面",
+      "ord": 34,
+      "note": "例：posterior wall 後壁",
+      "speak": "postero",
+      "heading": "第 11 課 · 眼睛（Eye） · 下篇",
+      "audio": "33d9a171933ae22f58cf"
+    },
+    {
+      "id": "medical:2026-12-08:sentence:posterior-wall",
+      "category": "medical",
+      "date": "2026-12-08",
+      "section": "sentence",
+      "en": "posterior wall",
+      "zh": "後壁",
+      "ord": 35,
+      "note": "字根 poster/o 後面",
+      "heading": "第 11 課 · 眼睛（Eye） · 下篇",
+      "audio": "68a487f8607d443ffab2"
+    },
+    {
+      "id": "medical:2026-12-08:root:vitre-o",
+      "category": "medical",
+      "date": "2026-12-08",
+      "section": "root",
+      "en": "vitre/o",
+      "zh": "玻璃體",
+      "ord": 36,
+      "note": "例：vitrectomy 玻璃體切除術",
+      "speak": "vitreo",
+      "heading": "第 11 課 · 眼睛（Eye） · 下篇",
+      "audio": "66dedd67137a6fb3f097"
+    },
+    {
+      "id": "medical:2026-12-08:sentence:vitrectomy",
+      "category": "medical",
+      "date": "2026-12-08",
+      "section": "sentence",
+      "en": "vitrectomy",
+      "zh": "玻璃體切除術",
+      "ord": 37,
+      "note": "字根 vitre/o 玻璃體",
+      "heading": "第 11 課 · 眼睛（Eye） · 下篇",
+      "audio": "891b5d791ee104204f25"
+    },
+    {
+      "id": "medical:2026-12-08:root:clus",
+      "category": "medical",
+      "date": "2026-12-08",
+      "section": "root",
+      "en": "clus",
+      "zh": "關閉",
+      "ord": 38,
+      "note": "例：occlusion 阻塞",
+      "heading": "第 11 課 · 眼睛（Eye） · 下篇",
+      "audio": "32e96fabc59e313d56fb"
+    },
+    {
+      "id": "medical:2026-12-08:sentence:occlusion",
+      "category": "medical",
+      "date": "2026-12-08",
+      "section": "sentence",
+      "en": "occlusion",
+      "zh": "阻塞",
+      "ord": 39,
+      "note": "字根 clus 關閉",
+      "heading": "第 11 課 · 眼睛（Eye） · 下篇",
+      "audio": "fbae3cfa08eace6d256b"
+    },
+    {
+      "id": "medical:2026-12-08:root:tom-o",
+      "category": "medical",
+      "date": "2026-12-08",
+      "section": "root",
+      "en": "tom/o",
+      "zh": "切面",
+      "ord": 40,
+      "note": "例：computed tomography 電腦斷層",
+      "speak": "tomo",
+      "heading": "第 11 課 · 眼睛（Eye） · 下篇",
+      "audio": "b2a62fb52fedc6c9ef2d"
+    },
+    {
+      "id": "medical:2026-12-08:sentence:computed-tomography",
+      "category": "medical",
+      "date": "2026-12-08",
+      "section": "sentence",
+      "en": "computed tomography",
+      "zh": "電腦斷層",
+      "ord": 41,
+      "note": "字根 tom/o 切面",
+      "heading": "第 11 課 · 眼睛（Eye） · 下篇",
+      "audio": "d4953cd85ee70b334053"
+    },
+    {
+      "id": "medical:2026-12-08:root:graphy",
+      "category": "medical",
+      "date": "2026-12-08",
+      "section": "root",
+      "en": "-graphy",
+      "zh": "記錄、攝影",
+      "ord": 42,
+      "note": "例：angiography 血管攝影",
+      "speak": "graphy",
+      "heading": "第 11 課 · 眼睛（Eye） · 下篇",
+      "audio": "09ee86176e124689ab3a"
+    },
+    {
+      "id": "medical:2026-12-08:sentence:angiography",
+      "category": "medical",
+      "date": "2026-12-08",
+      "section": "sentence",
+      "en": "angiography",
+      "zh": "血管攝影",
+      "ord": 43,
+      "note": "字根 -graphy 記錄、攝影",
+      "heading": "第 11 課 · 眼睛（Eye） · 下篇",
+      "audio": "82df6ad7546946357a12"
+    },
+    {
+      "id": "medical:2026-12-08:root:acu",
+      "category": "medical",
+      "date": "2026-12-08",
+      "section": "root",
+      "en": "acu",
+      "zh": "尖銳",
+      "ord": 44,
+      "note": "例：acute 急性的",
+      "heading": "第 11 課 · 眼睛（Eye） · 下篇",
+      "audio": "1dfd7284f5770a9f4672"
+    },
+    {
+      "id": "medical:2026-12-08:sentence:acute",
+      "category": "medical",
+      "date": "2026-12-08",
+      "section": "sentence",
+      "en": "acute",
+      "zh": "急性的",
+      "ord": 45,
+      "note": "字根 acu 尖銳",
+      "heading": "第 11 課 · 眼睛（Eye） · 下篇",
+      "audio": "edb18f1a1d5884f245c4"
+    },
+    {
+      "id": "medical:2026-12-12:anatomy:frontal-sinus",
+      "category": "medical",
+      "date": "2026-12-12",
+      "section": "anatomy",
+      "en": "Frontal sinus",
+      "zh": "額竇",
+      "ord": 0,
+      "heading": "第 12 課 · 耳鼻喉（Ear, Nose and Throat (ENT)）",
+      "audio": "df9817724d88e6af876a"
+    },
+    {
+      "id": "medical:2026-12-12:anatomy:maxillary-sinus",
+      "category": "medical",
+      "date": "2026-12-12",
+      "section": "anatomy",
+      "en": "Maxillary sinus",
+      "zh": "上頷竇",
+      "ord": 1,
+      "heading": "第 12 課 · 耳鼻喉（Ear, Nose and Throat (ENT)）",
+      "audio": "d9f604ef85ebea984350"
+    },
+    {
+      "id": "medical:2026-12-12:anatomy:nasal-septum",
+      "category": "medical",
+      "date": "2026-12-12",
+      "section": "anatomy",
+      "en": "Nasal septum",
+      "zh": "鼻中隔",
+      "ord": 2,
+      "heading": "第 12 課 · 耳鼻喉（Ear, Nose and Throat (ENT)）",
+      "audio": "657cab33b7e39bb049f2"
+    },
+    {
+      "id": "medical:2026-12-12:anatomy:external-auditory-canal",
+      "category": "medical",
+      "date": "2026-12-12",
+      "section": "anatomy",
+      "en": "External auditory canal",
+      "zh": "外耳道",
+      "ord": 3,
+      "heading": "第 12 課 · 耳鼻喉（Ear, Nose and Throat (ENT)）",
+      "audio": "1d865d0871148274f8a5"
+    },
+    {
+      "id": "medical:2026-12-12:anatomy:tympanic-membrane",
+      "category": "medical",
+      "date": "2026-12-12",
+      "section": "anatomy",
+      "en": "Tympanic membrane",
+      "zh": "鼓膜",
+      "ord": 4,
+      "heading": "第 12 課 · 耳鼻喉（Ear, Nose and Throat (ENT)）",
+      "audio": "71aef5cf42308de58139"
+    },
+    {
+      "id": "medical:2026-12-12:anatomy:middle-ear",
+      "category": "medical",
+      "date": "2026-12-12",
+      "section": "anatomy",
+      "en": "Middle ear",
+      "zh": "中耳",
+      "ord": 5,
+      "heading": "第 12 課 · 耳鼻喉（Ear, Nose and Throat (ENT)）",
+      "audio": "859c271311b2690a7788"
+    },
+    {
+      "id": "medical:2026-12-12:anatomy:cochlea",
+      "category": "medical",
+      "date": "2026-12-12",
+      "section": "anatomy",
+      "en": "Cochlea",
+      "zh": "耳蝸",
+      "ord": 6,
+      "heading": "第 12 課 · 耳鼻喉（Ear, Nose and Throat (ENT)）",
+      "audio": "9969f80d4384008b3160"
+    },
+    {
+      "id": "medical:2026-12-12:anatomy:eustachian-tube",
+      "category": "medical",
+      "date": "2026-12-12",
+      "section": "anatomy",
+      "en": "Eustachian tube",
+      "zh": "耳咽管",
+      "ord": 7,
+      "heading": "第 12 課 · 耳鼻喉（Ear, Nose and Throat (ENT)）",
+      "audio": "4918228fba1bc3f7c2a6"
+    },
+    {
+      "id": "medical:2026-12-12:anatomy:nasopharynx",
+      "category": "medical",
+      "date": "2026-12-12",
+      "section": "anatomy",
+      "en": "Nasopharynx",
+      "zh": "鼻咽",
+      "ord": 8,
+      "heading": "第 12 課 · 耳鼻喉（Ear, Nose and Throat (ENT)）",
+      "audio": "e860ed1d9abfea1fb94b"
+    },
+    {
+      "id": "medical:2026-12-12:term:chronic-rhinosinusitis",
+      "category": "medical",
+      "date": "2026-12-12",
+      "section": "term",
+      "en": "Chronic rhinosinusitis",
+      "zh": "慢性鼻竇炎（慢性鼻炎鼻竇炎）",
+      "ord": 9,
+      "note": "/ˈkrɑːnɪk ˌraɪnoʊˌsaɪnəˈsaɪtɪs/（CRS）\n鼻子和鼻竇黏膜發炎超過 12 週，鼻塞、黃綠鼻涕、臉頰脹痛、嗅覺變差。有些人會長鼻息肉；藥物控制不好時可做功能性內視鏡鼻竇手術（FESS）。\n字根：chron/o 時間（長期）、-ic …的、rhin/o 鼻、sinus 竇（骨頭裡的空腔）、-itis 發炎",
+      "heading": "第 12 課 · 耳鼻喉（Ear, Nose and Throat (ENT)）",
+      "audio": "e21a87635701f917098a"
+    },
+    {
+      "id": "medical:2026-12-12:sentence:ct-of-paranasal-sinuses-mucosal-thickening-of-bi",
+      "category": "medical",
+      "date": "2026-12-12",
+      "section": "sentence",
+      "en": "CT of paranasal sinuses: Mucosal thickening of bilateral maxillary and ethmoid sinuses, consistent with chronic rhinosinusitis.",
+      "zh": "鼻竇電腦斷層：雙側上頷竇與篩竇黏膜增厚，符合慢性鼻竇炎。",
+      "ord": 10,
+      "note": "Chronic rhinosinusitis 慢性鼻竇炎（慢性鼻炎鼻竇炎）",
+      "heading": "第 12 課 · 耳鼻喉（Ear, Nose and Throat (ENT)）",
+      "audio": "b0c705a5736e9bf55d5b"
+    },
+    {
+      "id": "medical:2026-12-12:term:allergic-rhinitis",
+      "category": "medical",
+      "date": "2026-12-12",
+      "section": "term",
+      "en": "Allergic rhinitis",
+      "zh": "過敏性鼻炎",
+      "ord": 11,
+      "note": "/əˈlɜːrdʒɪk raɪˈnaɪtɪs/（AR）\n對塵蟎、花粉、動物毛屑等過敏，一直打噴嚏、流清鼻水、鼻塞、鼻子癢。台灣非常常見，多用鼻噴類固醇和抗組織胺控制，本身是良性的慢性病。\n字根：all/o 其他、異常、erg/o 作用、反應、-ic …的、rhin/o 鼻、-itis 發炎",
+      "heading": "第 12 課 · 耳鼻喉（Ear, Nose and Throat (ENT)）",
+      "audio": "6e444c28c040680be9ff"
+    },
+    {
+      "id": "medical:2026-12-12:sentence:diagnosis-perennial-allergic-rhinitis-on-intrana",
+      "category": "medical",
+      "date": "2026-12-12",
+      "section": "sentence",
+      "en": "Diagnosis: Perennial allergic rhinitis; on intranasal corticosteroid spray.",
+      "zh": "診斷：常年性過敏性鼻炎；使用鼻噴類固醇治療中。",
+      "ord": 12,
+      "note": "Allergic rhinitis 過敏性鼻炎",
+      "heading": "第 12 課 · 耳鼻喉（Ear, Nose and Throat (ENT)）",
+      "audio": "859c2862611d814156f0"
+    },
+    {
+      "id": "medical:2026-12-12:term:nasopharyngeal-carcinoma",
+      "category": "medical",
+      "date": "2026-12-12",
+      "section": "term",
+      "en": "Nasopharyngeal carcinoma",
+      "zh": "鼻咽癌",
+      "ord": 13,
+      "note": "/ˌneɪzoʊfəˈrɪndʒiəl ˌkɑːrsɪˈnoʊmə/（NPC）\n長在鼻腔後方「鼻咽」的癌症，和 EB 病毒（Epstein-Barr virus）有關，台灣和華南地區較常見。早期常見單側耳悶（中耳積水）、頸部腫塊、鼻涕帶血絲；主要用放射治療（常合併化療）。\n字根：nas/o 鼻、pharyng/o 咽、-eal …的、carcin/o 癌、-oma 腫瘤",
+      "heading": "第 12 課 · 耳鼻喉（Ear, Nose and Throat (ENT)）",
+      "audio": "770b3d0c1153cf236dab"
+    },
+    {
+      "id": "medical:2026-12-12:sentence:pathology-nasopharynx-biopsy-non-keratinizing-ca",
+      "category": "medical",
+      "date": "2026-12-12",
+      "section": "sentence",
+      "en": "Pathology: Nasopharynx, biopsy — non-keratinizing carcinoma, EBER-positive.",
+      "zh": "病理：鼻咽切片──非角化型癌，EBER（EB 病毒原位雜交）陽性。",
+      "ord": 14,
+      "note": "Nasopharyngeal carcinoma 鼻咽癌",
+      "heading": "第 12 課 · 耳鼻喉（Ear, Nose and Throat (ENT)）",
+      "audio": "3ce5afd5da805d8568c9"
+    },
+    {
+      "id": "medical:2026-12-12:term:chronic-otitis-media",
+      "category": "medical",
+      "date": "2026-12-12",
+      "section": "term",
+      "en": "Chronic otitis media",
+      "zh": "慢性中耳炎",
+      "ord": 15,
+      "note": "/ˈkrɑːnɪk oʊˈtaɪtɪs ˈmiːdiə/（COM）\n中耳長期發炎，常合併鼓膜穿孔、反覆耳朵流膿、聽力下降。可用鼓室成形術（tympanoplasty）修補鼓膜；若有膽脂瘤（cholesteatoma）會破壞骨頭，需要手術清除。\n字根：ot/o 耳、-itis 發炎、media 中間（中耳）",
+      "heading": "第 12 課 · 耳鼻喉（Ear, Nose and Throat (ENT)）",
+      "audio": "827a4d377a8ae76ada63"
+    },
+    {
+      "id": "medical:2026-12-12:sentence:diagnosis-chronic-otitis-media-with-tympanic-mem",
+      "category": "medical",
+      "date": "2026-12-12",
+      "section": "sentence",
+      "en": "Diagnosis: Chronic otitis media with tympanic membrane perforation, left ear; s/p tympanoplasty.",
+      "zh": "診斷：左耳慢性中耳炎合併鼓膜穿孔；已接受鼓室成形術。",
+      "ord": 16,
+      "note": "Chronic otitis media 慢性中耳炎",
+      "heading": "第 12 課 · 耳鼻喉（Ear, Nose and Throat (ENT)）",
+      "audio": "6ecb926f84c61d47c164"
+    },
+    {
+      "id": "medical:2026-12-12:term:sensorineural-hearing-loss",
+      "category": "medical",
+      "date": "2026-12-12",
+      "section": "term",
+      "en": "Sensorineural hearing loss",
+      "zh": "感音神經性聽力損失（感音性聽損）",
+      "ord": 17,
+      "note": "/ˌsɛnsəriˈnʊrəl ˈhɪrɪŋ lɔːs/（SNHL）\n問題出在內耳（耳蝸）或聽神經，通常是永久性的，老年性聽損、噪音性聽損都屬於這一類，嚴重時配戴助聽器或人工電子耳。另一類「傳導性聽損」（conductive）出在外耳或中耳，常可治療。\n字根：sens/o 感覺、-ory …的、neur/o 神經、-al …的",
+      "heading": "第 12 課 · 耳鼻喉（Ear, Nose and Throat (ENT)）",
+      "audio": "e1aa759100676868ca69"
+    },
+    {
+      "id": "medical:2026-12-12:sentence:pure-tone-audiometry-bilateral-moderate-sensorin",
+      "category": "medical",
+      "date": "2026-12-12",
+      "section": "sentence",
+      "en": "Pure-tone audiometry: Bilateral moderate sensorineural hearing loss, worse at high frequencies.",
+      "zh": "純音聽力檢查：雙側中度感音神經性聽力損失，高頻較嚴重。",
+      "ord": 18,
+      "note": "Sensorineural hearing loss 感音神經性聽力損失（感音性聽損）",
+      "heading": "第 12 課 · 耳鼻喉（Ear, Nose and Throat (ENT)）",
+      "audio": "c00b13b1c1c16ba0add3"
+    },
+    {
+      "id": "medical:2026-12-12:term:deviated-nasal-septum",
+      "category": "medical",
+      "date": "2026-12-12",
+      "section": "term",
+      "en": "Deviated nasal septum",
+      "zh": "鼻中隔彎曲",
+      "ord": 19,
+      "note": "/ˈdiːvieɪtɪd ˈneɪzəl ˈsɛptəm/（DNS）\n分隔左右鼻腔的鼻中隔歪向一邊，造成單側鼻塞、打鼾。很多人有輕微彎曲沒症狀；嚴重時做鼻中隔矯正手術（septoplasty），常和下鼻甲手術一起做。\n字根：de- 離開、via 道路、-ate 動作、nas/o 鼻、-al …的、sept/o 隔牆",
+      "heading": "第 12 課 · 耳鼻喉（Ear, Nose and Throat (ENT)）",
+      "audio": "188bbefd72c64a3a0fc0"
+    },
+    {
+      "id": "medical:2026-12-12:sentence:impression-deviated-nasal-septum-to-the-right-wi",
+      "category": "medical",
+      "date": "2026-12-12",
+      "section": "sentence",
+      "en": "Impression: Deviated nasal septum to the right with bilateral inferior turbinate hypertrophy; septoplasty suggested.",
+      "zh": "印象：鼻中隔向右彎曲，合併雙側下鼻甲肥厚；建議鼻中隔矯正手術。",
+      "ord": 20,
+      "note": "Deviated nasal septum 鼻中隔彎曲",
+      "heading": "第 12 課 · 耳鼻喉（Ear, Nose and Throat (ENT)）",
+      "audio": "adb982545dceee196338"
+    },
+    {
+      "id": "medical:2026-12-12:report:mucosal-thickening",
+      "category": "medical",
+      "date": "2026-12-12",
+      "section": "report",
+      "en": "Mucosal thickening",
+      "zh": "黏膜增厚",
+      "ord": 21,
+      "note": "/mjuːˈkoʊsəl ˈθɪkənɪŋ/\n字根：mucos/o 黏膜、-al …的、thicken 變厚、-ing 狀態",
+      "heading": "第 12 課 · 耳鼻喉（Ear, Nose and Throat (ENT)）",
+      "audio": "509f2a3aec4c007e9d9c"
+    },
+    {
+      "id": "medical:2026-12-12:sentence:mild-mucosal-thickening-in-the-right-maxillary-s",
+      "category": "medical",
+      "date": "2026-12-12",
+      "section": "sentence",
+      "en": "Mild mucosal thickening in the right maxillary sinus.",
+      "zh": "右側上頷竇輕度黏膜增厚。",
+      "ord": 22,
+      "note": "Mucosal thickening 黏膜增厚",
+      "heading": "第 12 課 · 耳鼻喉（Ear, Nose and Throat (ENT)）",
+      "audio": "6860ad21e2f0cb77a032"
+    },
+    {
+      "id": "medical:2026-12-12:report:air-fluid-level",
+      "category": "medical",
+      "date": "2026-12-12",
+      "section": "report",
+      "en": "Air-fluid level",
+      "zh": "氣液平面（空氣和液體的交界面）",
+      "ord": 23,
+      "note": "/ɛr ˈfluːɪd ˈlɛvəl/\n字根：air 空氣、fluid 液體、level 水平面",
+      "heading": "第 12 課 · 耳鼻喉（Ear, Nose and Throat (ENT)）",
+      "audio": "8ac591e0fc9d740d4651"
+    },
+    {
+      "id": "medical:2026-12-12:sentence:air-fluid-level-in-the-left-maxillary-sinus-sugg",
+      "category": "medical",
+      "date": "2026-12-12",
+      "section": "sentence",
+      "en": "Air-fluid level in the left maxillary sinus, suggestive of acute sinusitis.",
+      "zh": "左側上頷竇有氣液平面，疑似急性鼻竇炎。",
+      "ord": 24,
+      "note": "Air-fluid level 氣液平面（空氣和液體的交界面）",
+      "heading": "第 12 課 · 耳鼻喉（Ear, Nose and Throat (ENT)）",
+      "audio": "bc430f420109a65a26b2"
+    },
+    {
+      "id": "medical:2026-12-12:report:perforation",
+      "category": "medical",
+      "date": "2026-12-12",
+      "section": "report",
+      "en": "Perforation",
+      "zh": "穿孔",
+      "ord": 25,
+      "note": "/ˌpɜːrfəˈreɪʃən/\n字根：per- 穿過、forat 鑽孔、-ion 狀態",
+      "heading": "第 12 課 · 耳鼻喉（Ear, Nose and Throat (ENT)）",
+      "audio": "6a68ae19dfdf4f4d25d2"
+    },
+    {
+      "id": "medical:2026-12-12:sentence:otoscopy-central-perforation-of-the-right-tympan",
+      "category": "medical",
+      "date": "2026-12-12",
+      "section": "sentence",
+      "en": "Otoscopy: Central perforation of the right tympanic membrane, dry.",
+      "zh": "耳鏡檢查：右側鼓膜中央穿孔，乾燥（無分泌物）。",
+      "ord": 26,
+      "note": "Perforation 穿孔",
+      "heading": "第 12 課 · 耳鼻喉（Ear, Nose and Throat (ENT)）",
+      "audio": "6a92592a68f5e810dbcc"
+    },
+    {
+      "id": "medical:2026-12-12:root:rhin-o",
+      "category": "medical",
+      "date": "2026-12-12",
+      "section": "root",
+      "en": "rhin/o",
+      "zh": "鼻",
+      "ord": 27,
+      "note": "例：rhinoplasty 鼻整形手術",
+      "speak": "rhino",
+      "heading": "第 12 課 · 耳鼻喉（Ear, Nose and Throat (ENT)）",
+      "audio": "2d5d6ea604fd79420784"
+    },
+    {
+      "id": "medical:2026-12-12:sentence:rhinoplasty",
+      "category": "medical",
+      "date": "2026-12-12",
+      "section": "sentence",
+      "en": "rhinoplasty",
+      "zh": "鼻整形手術",
+      "ord": 28,
+      "note": "字根 rhin/o 鼻",
+      "heading": "第 12 課 · 耳鼻喉（Ear, Nose and Throat (ENT)）",
+      "audio": "e3679018e0ce9d999be8"
+    },
+    {
+      "id": "medical:2026-12-12:root:nas-o",
+      "category": "medical",
+      "date": "2026-12-12",
+      "section": "root",
+      "en": "nas/o",
+      "zh": "鼻",
+      "ord": 29,
+      "note": "例：nasogastric tube 鼻胃管",
+      "speak": "nayzo",
+      "heading": "第 12 課 · 耳鼻喉（Ear, Nose and Throat (ENT)）",
+      "audio": "fca8cd72d655344e01a0"
+    },
+    {
+      "id": "medical:2026-12-12:sentence:nasogastric-tube",
+      "category": "medical",
+      "date": "2026-12-12",
+      "section": "sentence",
+      "en": "nasogastric tube",
+      "zh": "鼻胃管",
+      "ord": 30,
+      "note": "字根 nas/o 鼻",
+      "heading": "第 12 課 · 耳鼻喉（Ear, Nose and Throat (ENT)）",
+      "audio": "2041dbc5990ba5425bfd"
+    },
+    {
+      "id": "medical:2026-12-12:root:pharyng-o",
+      "category": "medical",
+      "date": "2026-12-12",
+      "section": "root",
+      "en": "pharyng/o",
+      "zh": "咽",
+      "ord": 31,
+      "note": "例：pharyngitis 咽炎",
+      "speak": "fa ring go",
+      "heading": "第 12 課 · 耳鼻喉（Ear, Nose and Throat (ENT)）",
+      "audio": "3be94e747be60c134f34"
+    },
+    {
+      "id": "medical:2026-12-12:sentence:pharyngitis",
+      "category": "medical",
+      "date": "2026-12-12",
+      "section": "sentence",
+      "en": "pharyngitis",
+      "zh": "咽炎",
+      "ord": 32,
+      "note": "字根 pharyng/o 咽",
+      "heading": "第 12 課 · 耳鼻喉（Ear, Nose and Throat (ENT)）",
+      "audio": "b77e83875df3ccc8c656"
+    },
+    {
+      "id": "medical:2026-12-12:root:ot-o",
+      "category": "medical",
+      "date": "2026-12-12",
+      "section": "root",
+      "en": "ot/o",
+      "zh": "耳",
+      "ord": 33,
+      "note": "例：otoscope 耳鏡",
+      "speak": "oto",
+      "heading": "第 12 課 · 耳鼻喉（Ear, Nose and Throat (ENT)）",
+      "audio": "5b9267b43b40b8ba3e54"
+    },
+    {
+      "id": "medical:2026-12-12:sentence:otoscope",
+      "category": "medical",
+      "date": "2026-12-12",
+      "section": "sentence",
+      "en": "otoscope",
+      "zh": "耳鏡",
+      "ord": 34,
+      "note": "字根 ot/o 耳",
+      "heading": "第 12 課 · 耳鼻喉（Ear, Nose and Throat (ENT)）",
+      "audio": "0b607216173bfb4b41e6"
+    },
+    {
+      "id": "medical:2026-12-12:root:tympan-o",
+      "category": "medical",
+      "date": "2026-12-12",
+      "section": "root",
+      "en": "tympan/o",
+      "zh": "鼓膜、鼓室",
+      "ord": 35,
+      "note": "例：tympanometry 鼓室圖檢查（測中耳壓力）",
+      "speak": "timpano",
+      "heading": "第 12 課 · 耳鼻喉（Ear, Nose and Throat (ENT)）",
+      "audio": "4eeed783fd4b60096a07"
+    },
+    {
+      "id": "medical:2026-12-12:sentence:tympanometry",
+      "category": "medical",
+      "date": "2026-12-12",
+      "section": "sentence",
+      "en": "tympanometry",
+      "zh": "鼓室圖檢查（測中耳壓力）",
+      "ord": 36,
+      "note": "字根 tympan/o 鼓膜、鼓室",
+      "heading": "第 12 課 · 耳鼻喉（Ear, Nose and Throat (ENT)）",
+      "audio": "58869d11ee5ea60f190f"
+    },
+    {
+      "id": "medical:2026-12-12:root:sept-o",
+      "category": "medical",
+      "date": "2026-12-12",
+      "section": "root",
+      "en": "sept/o",
+      "zh": "隔、隔牆",
+      "ord": 37,
+      "note": "例：septoplasty 鼻中隔矯正手術",
+      "speak": "septo",
+      "heading": "第 12 課 · 耳鼻喉（Ear, Nose and Throat (ENT)）",
+      "audio": "e3eb13889fc9e8f39a9b"
+    },
+    {
+      "id": "medical:2026-12-12:sentence:septoplasty",
+      "category": "medical",
+      "date": "2026-12-12",
+      "section": "sentence",
+      "en": "septoplasty",
+      "zh": "鼻中隔矯正手術",
+      "ord": 38,
+      "note": "字根 sept/o 隔、隔牆",
+      "heading": "第 12 課 · 耳鼻喉（Ear, Nose and Throat (ENT)）",
+      "audio": "c535a17725dc532df4dd"
+    },
+    {
+      "id": "medical:2026-12-12:root:plasty",
+      "category": "medical",
+      "date": "2026-12-12",
+      "section": "root",
+      "en": "-plasty",
+      "zh": "成形、修補手術",
+      "ord": 39,
+      "note": "例：tympanoplasty 鼓室成形術",
+      "speak": "plasty",
+      "heading": "第 12 課 · 耳鼻喉（Ear, Nose and Throat (ENT)）",
+      "audio": "befcf71fee12c1d30b72"
+    },
+    {
+      "id": "medical:2026-12-12:sentence:tympanoplasty",
+      "category": "medical",
+      "date": "2026-12-12",
+      "section": "sentence",
+      "en": "tympanoplasty",
+      "zh": "鼓室成形術",
+      "ord": 40,
+      "note": "字根 -plasty 成形、修補手術",
+      "heading": "第 12 課 · 耳鼻喉（Ear, Nose and Throat (ENT)）",
+      "audio": "8535ed83c2d3b6ba8fa8"
+    },
+    {
+      "id": "medical:2026-12-12:root:neur-o",
+      "category": "medical",
+      "date": "2026-12-12",
+      "section": "root",
+      "en": "neur/o",
+      "zh": "神經",
+      "ord": 41,
+      "note": "例：neuralgia 神經痛",
+      "speak": "nooro",
+      "heading": "第 12 課 · 耳鼻喉（Ear, Nose and Throat (ENT)）",
+      "audio": "842e5a0709a8f7af194a"
+    },
+    {
+      "id": "medical:2026-12-12:sentence:neuralgia",
+      "category": "medical",
+      "date": "2026-12-12",
+      "section": "sentence",
+      "en": "neuralgia",
+      "zh": "神經痛",
+      "ord": 42,
+      "note": "字根 neur/o 神經",
+      "heading": "第 12 課 · 耳鼻喉（Ear, Nose and Throat (ENT)）",
+      "audio": "8ada536ea90599721119"
+    },
+    {
+      "id": "medical:2026-12-12:root:carcin-o",
+      "category": "medical",
+      "date": "2026-12-12",
+      "section": "root",
+      "en": "carcin/o",
+      "zh": "癌",
+      "ord": 43,
+      "note": "例：carcinogen 致癌物",
+      "speak": "carcino",
+      "heading": "第 12 課 · 耳鼻喉（Ear, Nose and Throat (ENT)）",
+      "audio": "41104509b6633ceffabc"
+    },
+    {
+      "id": "medical:2026-12-12:sentence:carcinogen",
+      "category": "medical",
+      "date": "2026-12-12",
+      "section": "sentence",
+      "en": "carcinogen",
+      "zh": "致癌物",
+      "ord": 44,
+      "note": "字根 carcin/o 癌",
+      "heading": "第 12 課 · 耳鼻喉（Ear, Nose and Throat (ENT)）",
+      "audio": "0fbdb72a9cfc1d78db85"
+    },
+    {
+      "id": "medical:2026-12-12:root:per",
+      "category": "medical",
+      "date": "2026-12-12",
+      "section": "root",
+      "en": "per-",
+      "zh": "穿過",
+      "ord": 45,
+      "note": "例：percutaneous 經皮的",
+      "speak": "per",
+      "heading": "第 12 課 · 耳鼻喉（Ear, Nose and Throat (ENT)）",
+      "audio": "b427c3dec9045990213c"
+    },
+    {
+      "id": "medical:2026-12-12:sentence:percutaneous",
+      "category": "medical",
+      "date": "2026-12-12",
+      "section": "sentence",
+      "en": "percutaneous",
+      "zh": "經皮的",
+      "ord": 46,
+      "note": "字根 per- 穿過",
+      "heading": "第 12 課 · 耳鼻喉（Ear, Nose and Throat (ENT)）",
+      "audio": "74f88b14690b8fb19fa3"
     },
     {
       "id": "medical:2026-11-02:anatomy:nasal-cavity",

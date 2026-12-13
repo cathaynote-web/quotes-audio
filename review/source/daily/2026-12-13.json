@@ -1,0 +1,82 @@
+{
+ "date": "2026-12-13",
+ "conversation": [
+  {
+   "en": "Did you catch the game last night?",
+   "zh": "你昨晚有看比賽嗎？",
+   "note": "catch＝(碰巧)看到；catch the game 是常見的閒聊開場"
+  },
+  {
+   "en": "I'm going to grab a quick bite before the meeting.",
+   "zh": "開會前我要去簡單吃點東西。",
+   "note": "grab a bite＝隨便吃點東西"
+  },
+  {
+   "en": "Could you point me to the nearest pharmacy?",
+   "zh": "可以告訴我最近的藥局在哪嗎？",
+   "note": "point me to＝指引我到…；pharmacy 是美式常用說法"
+  },
+  {
+   "en": "My phone is about to die. Do you have a charger?",
+   "zh": "我的手機快沒電了，你有充電器嗎？",
+   "note": "about to die＝快沒電（口語）"
+  },
+  {
+   "en": "I've been feeling a little under the weather lately.",
+   "zh": "我最近覺得有點不舒服。",
+   "note": "under the weather＝身體微恙，不嚴重的不適"
+  },
+  {
+   "en": "Let's split the bill down the middle.",
+   "zh": "我們把帳單平分吧。",
+   "note": "split the bill＝分帳；down the middle＝對半"
+  },
+  {
+   "en": "Do you happen to know if this bus goes downtown?",
+   "zh": "你知道這班公車有到市中心嗎？",
+   "note": "Do you happen to know…＝客氣的詢問句型"
+  },
+  {
+   "en": "I'm so glad you could make it!",
+   "zh": "好高興你能來！",
+   "note": "make it＝成功赴約、趕到"
+  },
+  {
+   "en": "That totally slipped my mind. I'm so sorry!",
+   "zh": "我完全忘了，真的很抱歉！",
+   "note": "slip one's mind＝一時忘記"
+  },
+  {
+   "en": "Is it okay if I leave a little early today?",
+   "zh": "今天我可以早點走嗎？",
+   "note": "Is it okay if I…＝禮貌地請求許可"
+  }
+ ],
+ "wisdom": [
+  {
+   "en": "The journey of a thousand miles begins beneath one's feet.",
+   "zh": "千里之行，始於足下。",
+   "note": "出處：老子《道德經》"
+  },
+  {
+   "en": "Nothing is particularly hard if you divide it into small jobs.",
+   "zh": "把事情分成小工作，就沒有什麼特別困難。",
+   "note": "出處：常被歸於 Henry Ford，出處有爭議"
+  },
+  {
+   "en": "Water does not resist. Water flows.",
+   "zh": "水不抵抗，水只是流動。",
+   "note": "出處：Margaret Atwood《The Handmaid's Tale》"
+  },
+  {
+   "en": "No one can make you feel inferior without your consent.",
+   "zh": "沒有你的同意，沒人能讓你覺得低人一等。",
+   "note": "出處：常被歸於 Eleanor Roosevelt，出處有爭議"
+  },
+  {
+   "en": "Be gentle with yourself; you are a child of the universe.",
+   "zh": "對自己溫柔一點，你是宇宙的孩子。",
+   "note": "出處：Max Ehrmann《Desiderata》"
+  }
+ ]
+}

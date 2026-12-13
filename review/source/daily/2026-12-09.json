@@ -1,0 +1,82 @@
+{
+ "date": "2026-12-09",
+ "conversation": [
+  {
+   "en": "My library books are overdue again. I keep forgetting to renew them online.",
+   "zh": "我借的圖書館的書又逾期了，我老是忘記在網路上續借。",
+   "note": "overdue＝逾期未還；renew＝續借"
+  },
+  {
+   "en": "Could I get twenty dollars on pump three, please?",
+   "zh": "三號加油機幫我加二十美元，謝謝。",
+   "note": "美國自助加油站常這樣說「金額＋pump（加油機）號碼」"
+  },
+  {
+   "en": "Is today trash day or recycling day? I always mix them up.",
+   "zh": "今天是收垃圾的日子，還是回收日？我老是搞混。",
+   "note": "trash day＝垃圾清運日；mix them up＝把兩者搞混"
+  },
+  {
+   "en": "I hit snooze way too many times this morning, so now I'm eating breakfast in the car.",
+   "zh": "我今天早上按太多次貪睡鍵，所以現在只能在車上吃早餐。",
+   "note": "hit snooze＝按鬧鐘的貪睡鍵；way too many＝太多太多"
+  },
+  {
+   "en": "Is this salsa pretty spicy, or is it on the mild side?",
+   "zh": "這莎莎醬很辣嗎，還是偏溫和？",
+   "note": "on the mild side＝偏不辣、比較溫和"
+  },
+  {
+   "en": "Have you made any New Year's resolutions yet, or are you skipping it this year?",
+   "zh": "你訂好新年新希望了嗎，還是今年不打算訂？",
+   "note": "New Year's resolution＝新年新希望、新年立下的目標；skip＝跳過、不做"
+  },
+  {
+   "en": "The ATM ate my card! Now I have to call the bank.",
+   "zh": "提款機把我的卡吞掉了！我現在得打電話給銀行。",
+   "note": "ate my card＝（機器）吞卡，很口語的說法"
+  },
+  {
+   "en": "The power went out for two minutes, and now every clock in the house is blinking.",
+   "zh": "停電才兩分鐘，家裡每個時鐘現在都在閃。",
+   "note": "power went out＝停電；blinking＝閃爍（數位時鐘停電後常會閃 12:00）"
+  },
+  {
+   "en": "Would you like sparkling water or still water?",
+   "zh": "您要氣泡水還是一般的水？",
+   "note": "sparkling＝有氣泡的；still＝無氣泡的（餐廳服務生常這樣問）"
+  },
+  {
+   "en": "I signed up for a pottery class next month. Want to join me?",
+   "zh": "我報名了下個月的陶藝課，要不要一起來？",
+   "note": "sign up for＝報名參加"
+  }
+ ],
+ "wisdom": [
+  {
+   "en": "Be joyful though you have considered all the facts.",
+   "zh": "即使你已經看清了所有事實，仍然要喜樂。",
+   "note": "溫德爾・貝里（Wendell Berry）詩作〈Manifesto: The Mad Farmer Liberation Front〉"
+  },
+  {
+   "en": "Instructions for living a life: Pay attention. Be astonished. Tell about it.",
+   "zh": "人生指南：用心留意。心懷驚嘆。把它說出來。",
+   "note": "瑪麗・奧利佛（Mary Oliver）詩作〈Sometimes〉第四節"
+  },
+  {
+   "en": "O snail, climb Mount Fuji, but slowly, slowly!",
+   "zh": "蝸牛啊，爬上富士山吧，不過慢慢來，慢慢來！",
+   "note": "小林一茶（Kobayashi Issa）俳句，英譯：R. H. Blyth"
+  },
+  {
+   "en": "The moon is a friend for the lonesome to talk to.",
+   "zh": "月亮是孤單的人可以傾訴的朋友。",
+   "note": "卡爾・桑德堡（Carl Sandburg）詩作〈The Moon〉"
+  },
+  {
+   "en": "No winter lasts forever; no spring skips its turn.",
+   "zh": "沒有一個冬天會永遠持續，也沒有一個春天會錯過它的輪替。",
+   "note": "哈爾・博蘭（Hal Borland），1956 年《紐約時報》社論〈April's End〉"
+  }
+ ]
+}
